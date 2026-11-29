@@ -506,7 +506,7 @@ export const morePapers: Paper[] = [
           "Find EVERY class midpoint from {{(\"lower\" + \"upper\") / 2}} separately because the widths are {{4, 6, 10, 20}}.",
         ],
         modelAnswer:
-          "The cumulative frequencies are 10, 20, 40, and 50; for 50 visitors the 25th and 25.5th positions lie between 20 and 40, so the median class is 10 <= t < 20. Computing each midpoint individually gives 2, 7, 15, and 30. Then sum fx = 10(2) + 10(7) + 20(15) + 10(30) = 20 + 70 + 300 + 300 = 690, and dividing by total frequency 50 gives estimated mean = 690 / 50 = 13.8 minutes. Assuming evenly spaced midpoints fails because the class widths are different (4, 6, 10, and 20 minutes), so each midpoint must be calculated separately from its own boundaries.",
+          "The cumulative frequencies are 10, 20, 40, and 50; for 50 visitors the 25th and 26th values lie between 20 and 40, so the median class is 10 <= t < 20. Computing each midpoint individually gives 2, 7, 15, and 30. Then sum fx = 10(2) + 10(7) + 20(15) + 10(30) = 20 + 70 + 300 + 300 = 690, and dividing by total frequency 50 gives estimated mean = 690 / 50 = 13.8 minutes. Assuming evenly spaced midpoints fails because the class widths are different (4, 6, 10, and 20 minutes), so each midpoint must be calculated separately from its own boundaries.",
         markScheme: [
           {
             point: "Identifies the median class as 10 <= t < 20 via cumulative frequencies (25th/25.5th value)",

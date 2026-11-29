@@ -740,7 +740,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Picture swinging the second side like a compass arc around the top vertex.",
-          "That arc can cut the base line in TWO different places, forming one acute and one obtuse triangle!",
+          "That arc can cut the base line in TWO different places, forming two different triangles (the angle where the arc meets the base is acute in one and obtuse in the other)!",
         ],
         explanation:
           "With a non-included acute angle, the swinging side can meet the base at two distinct points, producing two non-congruent triangles with the exact same side-side-angle measurements.",

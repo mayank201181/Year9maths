@@ -419,7 +419,7 @@ export const morePapers: Paper[] = [
           "Picture drawing the {{9 cm}} side with a {{30°}} ray at one end and swinging a {{6 cm}} compass arc from the other end — how many times can the arc cut the ray?",
         ],
         modelAnswer:
-          "The student is wrong because the 30° angle is NOT included between the 6 cm and 9 cm sides — it is the invalid ASS (or SSA) configuration, not SAS. Geometrically, if you draw a 9 cm segment with a 30° ray from one end and swing a 6 cm compass arc from the other end, the arc intersects the ray at two points, creating two different non-congruent triangles (one acute-angled and one obtuse-angled).",
+          "The student is wrong because the 30° angle is NOT included between the 6 cm and 9 cm sides — it is the invalid ASS (or SSA) configuration, not SAS. Geometrically, if you draw a 9 cm segment with a 30° ray from one end and swing a 6 cm compass arc from the other end, the arc intersects the ray at two points, creating two different non-congruent triangles (in one the angle opposite the 9 cm side is acute, about 48.6°; in the other it is obtuse, about 131.4°).",
         markScheme: [
           {
             point: "Identifies that the 30° angle is not included between the two sides (ASS/SSA rather than SAS)",
@@ -430,7 +430,7 @@ export const morePapers: Paper[] = [
             keywords: ["two different", "two triangles", "two distinct", "ambiguous"],
           },
           {
-            point: "Gives the geometric reason (swinging the 6 cm arc cuts the ray at two points, forming an acute and an obtuse triangle)",
+            point: "Gives the geometric reason (swinging the 6 cm arc cuts the ray at two points, giving an acute or an obtuse angle opposite the 9 cm side)",
             keywords: ["arc", "two points", "obtuse", "acute", "swing"],
           },
         ],

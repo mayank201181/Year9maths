@@ -426,7 +426,7 @@ export const mcqPapers: Paper[] = [
           "Which negative integer is smallest: −4, −5 or −6?",
         ],
         explanation:
-          "Since {{ -6 < -5 < -4 }}, {{6.2 * 10^(-6)}} (= `0.0000062`) is ten times smaller than anything with {{10^(-5)}} and over twenty times smaller than {{1.4 * 10^(-4)}}.",
+          "Since {{ -6 < -5 < -4 }}, {{6.2 * 10^(-6)}} (= `0.0000062`) is smaller than anything with {{10^(-5)}} (over three times smaller than {{2.1 * 10^(-5)}}) and over twenty times smaller than {{1.4 * 10^(-4)}}.",
       },
       {
         id: "indices-standard-form-m2-q09",
@@ -631,7 +631,7 @@ export const mcqPapers: Paper[] = [
           "Multiply by {{x^2}} to get {{16x^14}} on top, then divide by {{4x^5}}.",
         ],
         explanation:
-          "Numerator = {{16x^12 * x^2 = 16x^14}}. Dividing by {{4x^5}} gives {{(16/4) * x^(14-5) = 4x^9}}. Forgetting to raise 2 to the 4th power wrongly leads to {{2x^9}}.",
+          "Numerator = {{16x^12 * x^2 = 16x^14}}. Dividing by {{4x^5}} gives {{(16/4) * x^(14-5) = 4x^9}}. Multiplying {{2 * 4 = 8}} instead of raising 2 to the 4th power wrongly leads to {{2x^9}}.",
       },
       {
         id: "indices-standard-form-m3-q02",
@@ -766,7 +766,7 @@ export const mcqPapers: Paper[] = [
           "Rewrite {{24 = 2.4 * 10^1}} and compute {{1 + (-9)}} carefully!",
         ],
         explanation:
-          "{{24 * 10^(-9) = (2.4 * 10^1) * 10^(-9) = 2.4 * 10^(-8)}}. A classic trap is writing {{10^(-10)}} because adding +1 to −9 moves UP the number line from −9 to −8!",
+          "{{24 * 10^(-9) = (2.4 * 10^1) * 10^(-9) = 2.4 * 10^(-8)}}. A classic trap is writing {{10^(-10)}}: adding +1 to −9 moves UP the number line to −8, not down to −10!",
       },
       {
         id: "indices-standard-form-m3-q11",
@@ -1846,7 +1846,7 @@ export const mcqPapers: Paper[] = [
           "Find {{x + y = 3.6 * 10^4}} and {{x - y = 2.4 * 10^4}}, then divide and simplify.",
         ],
         explanation:
-          "{{x + y = 3.6 * 10^4}} and {{x - y = 2.4 * 10^4}}, so {{(x + y) / (x - y) = 3.6 / 2.4 = 36 / 24 = 3/2}}. Inverting the fraction gives {{2/3}}, while ignoring the different powers of 10 wrongly gives {{(3 + 6)/(6 - 3) = 3}}.",
+          "{{x + y = 3.6 * 10^4}} and {{x - y = 2.4 * 10^4}}, so {{(x + y) / (x - y) = 3.6 / 2.4 = 36 / 24 = 3/2}}. Inverting the fraction gives {{2/3}}, while ignoring the different powers of 10 wrongly gives {{(3 + 6)/(3 - 6) = -3}}, and dropping the sign gives 3.",
       },
     ],
   },

@@ -713,7 +713,7 @@ export const mcqPapers: Paper[] = [
           "Test powers of 1.1: {{1.1^3 = 1.331}}, {{1.1^4 = 1.4641}}, and check {{1.1^5}}.",
         ],
         explanation:
-          "{{1.1^4 = 1.4641}} (still under 1.5), whereas {{1.1^5 = 1.61051 > 1.5}}. Therefore it takes at least **5 years** — checking simple interest (5 × 10% = 50%) happens to match 5 only by coincidence, while 4 years falls slightly short.",
+          "{{1.1^4 = 1.4641}} (still under 1.5), whereas {{1.1^5 = 1.61051 > 1.5}}. Therefore it takes at least **5 years**, as 4 years falls slightly short. Simple interest would only reach exactly 1.5 times (5 × 10% = 50%) after 5 years, without exceeding it.",
       },
       {
         id: "fdp-ratio-fractions-m3-q07",
@@ -1875,7 +1875,7 @@ export const mcqPapers: Paper[] = [
           "Factorise {{x^2 - 36 = (x - 6)(x + 6)}}, then cancel {{(x - 6)}} and simplify {{4/(2x)}}.",
         ],
         explanation:
-          "{{Length = ((x - 6)(x + 6))/(2x) * 4/(x - 6) = (4(x + 6))/(2x) = (2(x + 6))/x}}. Getting {{(x + 6)/(8x)}} multiplies by {{(x - 6)/4}} without flipping, or cancels 4 with 2 in the wrong direction.",
+          "{{Length = ((x - 6)(x + 6))/(2x) * 4/(x - 6) = (4(x + 6))/(2x) = (2(x + 6))/x}}. Getting {{(x + 6)/(8x)}} divides by 4 instead of multiplying by 4 after cancelling {{(x - 6)}}.",
       },
     ],
   },

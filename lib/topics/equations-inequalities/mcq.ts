@@ -1067,7 +1067,7 @@ export const mcqPapers: Paper[] = [
           "Substitute {{L = 2W + 5}} into {{L + W = 20}} to find {{W}} and {{L}}, then multiply {{L * W}}.",
         ],
         explanation:
-          "Halving the perimeter gives {{L + W = 20}}. Substituting {{L = 2W + 5}} gives {{3W + 5 = 20 => 3W = 15 => W = 5}} cm, so {{L = 2(5) + 5 = 15}} cm. Check perimeter: {{2(15 + 5) = 40}} cm. The area is {{15 * 5 = 75}} {{cm^2}}. Dropping the {{+5}} from {{L = 2W + 5}} gives {{50}} {{cm^2}}, while doubling the final area gives {{150}} {{cm^2}}.",
+          "Halving the perimeter gives {{L + W = 20}}. Substituting {{L = 2W + 5}} gives {{3W + 5 = 20 => 3W = 15 => W = 5}} cm, so {{L = 2(5) + 5 = 15}} cm. Check perimeter: {{2(15 + 5) = 40}} cm. The area is {{15 * 5 = 75}} {{cm^2}}. Finding {{W = 5}} but then dropping the {{+5}} so that {{L = 2W = 10}} gives {{50}} {{cm^2}}, while doubling the final area gives {{150}} {{cm^2}}.",
       },
       {
         id: "equations-inequalities-m3-q19",

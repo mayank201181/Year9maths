@@ -324,7 +324,7 @@ export const mcqPapers: Paper[] = [
           "Find the row with the highest frequency, and write the **class interval** itself — not the frequency number!",
         ],
         explanation:
-          "The highest frequency is {{19}}, which belongs to the interval {{30 <= m < 60}}. Writing {{19}} gives the frequency instead of the class interval, while {{60 <= m < 90}} is the median class rather than the modal class.",
+          "The highest frequency is {{19}}, which belongs to the interval {{30 <= m < 60}}. Writing {{19}} gives the frequency instead of the class interval, while {{60 <= m < 90}} has only the second-highest frequency ({{15}}).",
       },
       {
         id: "probability-statistics-m1-q19",
@@ -1104,7 +1104,7 @@ export const mcqPapers: Paper[] = [
           "List every factor of {{12}} systematically in factor pairs — don't forget {{1}} and {{12}} themselves!",
         ],
         explanation:
-          "The factors of {{12}} are {{1, 2, 3, 4, 6, 12}} — that is {{6}} favourable outcomes out of {{12}}, so {{P = 6/12 = 1/2}}. Forgetting {{1}} or {{12}} wrongly drops the numerator to {{5/12}} or {{4/12 = 1/3}}.",
+          "The factors of {{12}} are {{1, 2, 3, 4, 6, 12}} — that is {{6}} favourable outcomes out of {{12}}, so {{P = 6/12 = 1/2}}. Forgetting {{1}} or {{12}} wrongly drops the numerator to {{5/12}}, and forgetting both gives {{4/12 = 1/3}}.",
       },
       {
         id: "probability-statistics-m4-q02",

@@ -649,7 +649,7 @@ export const mcqPapers: Paper[] = [
           "An open party hat has curved surface area {{pi r l}} only (no circular base).",
         ],
         explanation:
-          "Radius {{r = 9 cm}} and slant height {{l = sqrt(81 + 144) = 15 cm}}, so {{\"CSA\" = pi * 9 * 15 = 135pi cm^2}}. Using perpendicular height {{12}} wrongly gives {{108pi}}, adding a base gives {{216pi}}, and forgetting to halve the diameter doubles the answer to {{270pi}}.",
+          "Radius {{r = 9 cm}} and slant height {{l = sqrt(81 + 144) = 15 cm}}, so {{\"CSA\" = pi * 9 * 15 = 135pi cm^2}}. Using perpendicular height {{12}} wrongly gives {{108pi}}, adding a base gives {{216pi}}, and using {{r = 18}} (the diameter) with {{l = 15}} gives {{270pi}}.",
       },
       {
         id: "surface-area-volume-m2-q19",
@@ -922,7 +922,7 @@ export const mcqPapers: Paper[] = [
           "Use the perimeter formula {{2(L + W)}} with both upper bounds.",
         ],
         explanation:
-          "Upper bounds are {{7.5 cm}} and {{4.5 cm}}, so upper bound of perimeter = {{2(7.5 + 4.5) = 2 * 12 = 24 cm}}. Adding {{0.5}} only once to {{22 cm}} wrongly gives {{22.5 cm}} or {{23 cm}}.",
+          "Upper bounds are {{7.5 cm}} and {{4.5 cm}}, so upper bound of perimeter = {{2(7.5 + 4.5) = 2 * 12 = 24 cm}}. Using the measured values gives {{22 cm}}, while using the upper bound of only one side ({{2(7.5 + 4) = 23}}) wrongly gives {{23 cm}}.",
       },
       {
         id: "surface-area-volume-m3-q15",

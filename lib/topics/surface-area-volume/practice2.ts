@@ -21,7 +21,7 @@ export const morePapers: Paper[] = [
           "Add both straight radii ({{2 * 18}}) to close the shape, and think about whether a {{pi}}-term and a plain number are like terms.",
         ],
         modelAnswer:
-          "First simplify {{100/360 = 5/18}}. The exact arc length is {{(5/18) * 2 * pi * 18 = 10pi cm}}. Adding both straight radii ({{18 + 18 = 36 cm}}) gives the exact total perimeter {{10pi + 36 cm}}. This cannot be combined into a single multiple of {{pi}} because {{10pi}} (an irrational multiple of {{pi}}) and {{36}} (a rational constant) are unlike terms.",
+          "First simplify {{100/360 = 5/18}}. The exact arc length is {{(5/18) * 2 * pi * 18 = 10pi cm}}. Adding both straight radii ({{18 + 18 = 36 cm}}) gives the exact total perimeter {{10pi + 36 cm}}. This cannot be combined into a single multiple of {{pi}} because {{10pi}} (an irrational number) and {{36}} (a rational constant) are unlike terms.",
         markScheme: [
           {
             point: "Simplifies {{100/360 = 5/18}} and calculates exact arc length {{10pi cm}}",
@@ -532,7 +532,7 @@ export const morePapers: Paper[] = [
         guideRef: "prisms-cylinders",
         marks: 4,
         question:
-          "A solid wooden trough is shaped like an **open-topped** trapezoidal prism of length {{20 cm}}. Its trapezoidal ends have bottom base {{10 cm}}, open top width {{16 cm}}, vertical height {{4 cm}}, and two equal sloping sides each of length {{5 cm}}. Calculate (a) its **volume** in {{cm^3}}, and (b) its total **external surface area** in {{cm^2}}.",
+          "A thin-walled wooden trough is shaped like an **open-topped** trapezoidal prism of length {{20 cm}}. Its trapezoidal ends have bottom base {{10 cm}}, open top width {{16 cm}}, vertical height {{4 cm}}, and two equal sloping sides each of length {{5 cm}}. Calculate (a) its **volume** in {{cm^3}}, and (b) its total **external surface area** in {{cm^2}}.",
         hints: [
           "Trapezium area = {{(1/2)(a + b)h}} using the parallel sides {{10 cm}} and {{16 cm}} and perpendicular height {{4 cm}}.",
           "Because the top is **open**, do NOT include the {{16 cm * 20 cm}} rectangular opening in the surface area—only the bottom, two sloping sides, and two trapezoidal ends!",

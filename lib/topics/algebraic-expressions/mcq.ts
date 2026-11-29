@@ -2107,7 +2107,7 @@ export const mcqPapers: Paper[] = [
           "Subtract EVERY term of the fountain area from the courtyard area.",
         ],
         explanation:
-          "Paved area {{= (8x^2 + 28x + 12) - (x^2 + 4x + 4) = 7x^2 + 24x + 8}} {{m^2}}. Omitting the middle term of {{(x + 2)^2}} leaves {{7x^2 + 28x + 8}}, and forgetting to subtract the {{4}} gives {{7x^2 + 24x + 16}}.",
+          "Paved area {{= (8x^2 + 28x + 12) - (x^2 + 4x + 4) = 7x^2 + 24x + 8}} {{m^2}}. Omitting the middle term of {{(x + 2)^2}} leaves {{7x^2 + 28x + 8}}, and adding the {{4}} instead of subtracting it gives {{7x^2 + 24x + 16}}.",
       },
       {
         id: "algebraic-expressions-m6-q09",
@@ -2136,7 +2136,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "geometric-algebra",
         question:
-          "An isosceles triangle has two equal sloping sides each of length {{(2x + 3)}} cm and a base of length {{(2x - 2)}} cm. If its perpendicular height is {{(x + 4)}} cm, what is the difference: **Area minus Perimeter** (numerically, ignoring units)?",
+          "A triangle has a base of length {{(2x - 2)}} cm and perpendicular height {{(x + 4)}} cm, and its other two sides have a total length of {{(4x + 6)}} cm. What is the difference: **Area minus Perimeter** (numerically, ignoring units)?",
         options: [
           "{{x^2 - 3x - 8}}",
           "{{x^2 - 3x}}",
@@ -2146,11 +2146,11 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Find Area {{= (1/2)(2x - 2)(x + 4) = (x - 1)(x + 4) = x^2 + 3x - 4}}.",
-          "Find Perimeter by adding ALL three sides: {{2(2x + 3) + (2x - 2) = 6x + 4}}.",
+          "Find Perimeter by adding ALL three sides: {{(4x + 6) + (2x - 2) = 6x + 4}}.",
           "Subtract with brackets: {{(x^2 + 3x - 4) - (6x + 4)}}.",
         ],
         explanation:
-          "Area {{= (x - 1)(x + 4) = x^2 + 3x - 4}} and Perimeter {{= 2(2x + 3) + (2x - 2) = 6x + 4}}. Subtracting gives {{x^2 + 3x - 4 - 6x - 4 = x^2 - 3x - 8}}. Forgetting to negate {{+4}} gives {{x^2 - 3x}}, while omitting the {{1/2}} in triangle area yields {{2x^2 - 12}}.",
+          "Area {{= (x - 1)(x + 4) = x^2 + 3x - 4}} and Perimeter {{= (4x + 6) + (2x - 2) = 6x + 4}}. Subtracting gives {{x^2 + 3x - 4 - 6x - 4 = x^2 - 3x - 8}}. Forgetting to negate {{+4}} gives {{x^2 - 3x}}, while omitting the {{1/2}} in triangle area yields {{2x^2 - 12}}.",
       },
       {
         id: "algebraic-expressions-m6-q11",

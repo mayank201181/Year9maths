@@ -1345,7 +1345,7 @@ export const mcqPapers: Paper[] = [
           "What happens to the factor of {{4}} when you form the ratio {{(4A) / (4H)}}?",
         ],
         explanation:
-          "Enlarging multiplies both {{A}} and {{H}} by {{4}}, so the {{4}} cancels in {{(4A) / (4H) = A / H = 0.6}} — trig ratios stay identical across all similar triangles! Choosing {{2.4}} mistakenly multiplies {{0.6 * 4}} (which also impossible exceeds {{1}} for cosine!).",
+          "Enlarging multiplies both {{A}} and {{H}} by {{4}}, so the {{4}} cancels in {{(4A) / (4H) = A / H = 0.6}} — trig ratios stay identical across all similar triangles! Choosing {{2.4}} mistakenly multiplies {{0.6 * 4}} (which also impossibly exceeds {{1}} for cosine!).",
       },
       {
         id: "pythagoras-trigonometry-m5-q04",
@@ -1929,7 +1929,7 @@ export const mcqPapers: Paper[] = [
           "Double your unrounded half-diagonal to find the full shorter diagonal!",
         ],
         explanation:
-          "Halving the {{64°}} angle gives {{32°}} in each right-angled quarter-triangle. Half of the shorter diagonal is {{16 * sin(32°) = 8.4787... cm}}, so the full shorter diagonal is {{2 * 8.4787... = 16.957... = 17.0 cm}} (to {{1}} d.p.). Choosing {{8.5 cm}} forgets to double the half-diagonal, {{27.1 cm}} finds the longer diagonal ({{2 * 16 * cos(32°)}}), and {{14.4 cm}} forgets to halve {{64°}}.",
+          "Halving the {{64°}} angle gives {{32°}} in each right-angled quarter-triangle. Half of the shorter diagonal is {{16 * sin(32°) = 8.4787... cm}}, so the full shorter diagonal is {{2 * 8.4787... = 16.957... = 17.0 cm}} (to {{1}} d.p.). Choosing {{8.5 cm}} forgets to double the half-diagonal, {{27.1 cm}} finds the longer diagonal ({{2 * 16 * cos(32°)}}), and {{14.4 cm}} uses {{16 * sin(64°)}} (forgetting both to halve {{64°}} and to double the result).",
       },
       {
         id: "pythagoras-trigonometry-m6-q20",
