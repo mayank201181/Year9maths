@@ -49,8 +49,8 @@ const parseTab = (v: string | null): TopicTab => {
   return TABS.some((t) => t.id === v) ? (v as TopicTab) : "learn";
 };
 
-/** Sticky site header height (h-14 + 1px border). */
-const HEADER_OFFSET = 57;
+/** Sticky site header height (h-6 greeting row + h-14 + 1px border). */
+const HEADER_OFFSET = 81;
 
 const STRAND_STYLE: Record<string, { text: string; soft: string; border: string; bar: string }> = {
   "Number & Ratio": { text: "text-s-number", soft: "bg-s-number/10", border: "border-s-number/30", bar: "bg-s-number" },
@@ -664,7 +664,7 @@ export function TopicView({
       </header>
 
       <div ref={anchorRef} aria-hidden />
-      <div className="no-print sticky top-[57px] z-20 -mx-4 mt-4 border-b border-line bg-bg/95 px-4 backdrop-blur">
+      <div className="no-print sticky top-[81px] z-20 -mx-4 mt-4 border-b border-line bg-bg/95 px-4 backdrop-blur">
         <div ref={tabListRef} role="tablist" aria-label="Topic sections" className="relative -mb-px flex flex-wrap gap-1">
           {TABS.map((t, i) => {
             const active = t.id === tab;

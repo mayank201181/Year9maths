@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useStore } from "@/lib/store";
+import { ChangeNameLink, VisitorGreeting, useVisitorName } from "./NameGate";
 import { rankFor } from "@/lib/learning";
 import { addDaysISO, todayISO } from "@/lib/dates";
 
@@ -36,6 +37,8 @@ function active(path: string, href: string) {
 
 export function SiteHeader() {
   const { data, activeProfile, mode, account, accountsAvailable, switchProfile, logout, leaveGuest } = useStore();
+  const visitorName = useVisitorName();
+  const shownName = activeProfile?.name ?? visitorName ?? "Guest";
   const path = usePathname() ?? "/";
   const [openAt, setOpenAt] = useState<string | null>(null);
   const open = openAt === path;
@@ -62,6 +65,10 @@ export function SiteHeader() {
 
   return (
     <header className="no-print sticky top-0 z-30 border-b border-line bg-surface/90 backdrop-blur">
+      <div className="mx-auto flex h-6 max-w-5xl items-end gap-2 px-4">
+        <VisitorGreeting name={activeProfile?.name} className="text-xs" />
+        {mode === "guest" ? <ChangeNameLink className="shrink-0 text-xs text-ink-2 underline underline-offset-2 hover:text-ink" /> : null}
+      </div>
       <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4">
         <Link href="/" className="flex items-center gap-2 font-black tracking-tight">
           <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-brand-2 text-lg text-white" aria-hidden>
@@ -107,13 +114,13 @@ export function SiteHeader() {
               onClick={() => setOpenAt(open ? null : path)}
               aria-expanded={open}
               aria-haspopup="menu"
-              aria-label={`${activeProfile?.name ?? "Vanshika"} menu`}
+              aria-label={`${shownName} menu`}
               className="flex h-10 items-center gap-1 rounded-xl px-2 hover:bg-surface-2"
             >
               <span className="text-2xl" aria-hidden>
                 {activeProfile?.avatar ?? "📐"}
               </span>
-              <span className="hidden max-w-[8rem] truncate text-sm font-bold sm:inline">{activeProfile?.name ?? "Vanshika"}</span>
+              <span className="hidden max-w-[8rem] truncate text-sm font-bold sm:inline">{shownName}</span>
             </button>
 
             {open ? (

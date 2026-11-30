@@ -2,11 +2,13 @@
 // Optional cloud sign-in modal (only opened when the learner explicitly taps "Sign in / create account" — never blocks the dashboard).
 import { useEffect, useState } from "react";
 import { useStore } from "@/lib/store";
+import { useVisitorName } from "./NameGate";
 
 type Tab = "welcome" | "login" | "signup";
 
 export function AuthGate() {
   const { login, signup, closeSignIn, accountsAvailable } = useStore();
+  const visitorName = useVisitorName();
   const [tab, setTab] = useState<Tab>("welcome");
   const [name, setName] = useState("");
   const [password, setPassword] = useState("");
@@ -57,14 +59,14 @@ export function AuthGate() {
           </div>
           <h2 className="mt-3 text-2xl font-black tracking-tight">Optional Family Cloud Sync</h2>
           <p className="mt-1 text-sm text-ink-2">
-            Your progress is already saved automatically on this device for Vanshika. Sign in only if you want cross-device cloud sync.
+            Your progress is already saved automatically on this device{visitorName ? ` for ${visitorName}` : ""}. Sign in only if you want cross-device cloud sync.
           </p>
         </div>
 
         {tab === "welcome" ? (
           <div className="mt-6 space-y-3">
             <button type="button" className="btn btn-primary w-full" onClick={closeSignIn}>
-              Continue as Vanshika on this device
+              {visitorName ? `Continue as ${visitorName} on this device` : "Continue on this device"}
             </button>
             {accountsAvailable ? (
               <>

@@ -22,6 +22,7 @@ import { emptyProgress, mergeProgress, normalizeProgress, progressDelta, samePro
 import { createProgressSaveQueue, withProgressTimeout, type ProgressSaveSnapshot } from "./progressSaveQueue";
 import { DRILL_STAR_CAP, nextSrs, skillLevel, slipKey, starsFor, updateSkill } from "./learning";
 import { todayISO } from "./dates";
+import { readVisitorName, subscribeVisitorName } from "./visitor";
 
 export type Status = "loading" | "anon" | "no-profile" | "ready" | "load-error";
 export type Mode = "cloud" | "guest";
@@ -32,7 +33,9 @@ const IDLE_MS = 120000;
 const INPUT_EVENTS = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"] as const;
 /** Browsers cap request bodies that may outlive the page (keepalive) at 64 KiB. */
 const KEEPALIVE_MAX = 60000;
-const GUEST_PROFILE: Profile = { id: "guest", name: "Vanshika", avatar: "📐", createdAt: 0 };
+const GUEST_PROFILE: Profile = { id: "guest", name: "Guest", avatar: "📐", createdAt: 0 };
+/** The guest learner, shown under the visitor's own first name. The id (and so every storage key) stays "guest". */
+const guestProfile = (): Profile => ({ ...GUEST_PROFILE, name: readVisitorName() ?? GUEST_PROFILE.name });
 
 const k = {
   cache: (acc: string, pid: string) => `y9maths.cache:${acc}:${pid}`,
@@ -225,6 +228,18 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [aiAvailable, setAiAvailable] = useState(false);
   const [account, setAccount] = useState<Account | null>(null);
   const [activeProfile, setActiveProfile] = useState<Profile | null>(null);
+  // Keep the guest learner's display name in step with the visitor name (first visit, hub link, "Change name").
+  useEffect(
+    () =>
+      subscribeVisitorName(() => {
+        setActiveProfile((cur) => {
+          if (!cur || cur.id !== GUEST_PROFILE.id) return cur;
+          const next = guestProfile();
+          return next.name === cur.name ? cur : next;
+        });
+      }),
+    [],
+  );
   const [data, setData] = useState<ProgressDoc>(() => emptyProgress(0));
   const [signInOpen, setSignInOpen] = useState(false);
 
@@ -331,7 +346,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     doc = { ...doc, analytics: pushLog({ ...doc, analytics: { ...doc.analytics, sessionCount: doc.analytics.sessionCount + 1 } }, "start") };
     setMode("guest");
     setAccount(null);
-    setActiveProfile(GUEST_PROFILE);
+    setActiveProfile(guestProfile());
     setData(doc);
     lsSet(k.mode, "guest");
     canSaveRef.current = true;
