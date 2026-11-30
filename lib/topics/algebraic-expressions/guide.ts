@@ -663,7 +663,7 @@ To make a letter the **subject**, isolate it on one side using **inverse operati
         title: "Physics Formula Rearranging",
         emoji: "⚡",
         detail:
-          "Engineers constantly rearrange laws like kinetic energy {{E = (1/2)mv^2}} into {{v = sqrt(2E/m)}} or Ohm's and motion formulae {{v = u + at}} into {{t = (v - u)/a}}.",
+          "Engineers constantly rearrange laws like kinetic energy {{E = (1/2)mv^2}} into {{v = sqrt(2E/m)}} or the motion formula {{v = u + at}} into {{t = (v - u)/a}}.",
       },
       {
         title: "Mental Arithmetic Shortcuts",

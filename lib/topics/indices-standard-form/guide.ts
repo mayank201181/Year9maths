@@ -7,7 +7,7 @@ export const guide: TopicGuide = {
   icon: "🚀",
   summary: "Tame huge and tiny numbers with index laws, zero & negative powers, base changes and standard form.",
   intro:
-    "How do astronomers weigh galaxies ({{2 * 10^30}} kg) and biologists measure viruses ({{3 * 10^(-8)}} m) without drowning in rows of zeros? The secret is **powers (indices)**. Once you understand how index laws emerge directly from counting repeated factors, zero powers, negative powers, changing bases and standard form all click together into one remarkably compact system.",
+    "How do astronomers weigh stars like the Sun ({{2 * 10^30}} kg) and biologists measure viruses ({{3 * 10^(-8)}} m) without drowning in rows of zeros? The secret is **powers (indices)**. Once you understand how index laws emerge directly from counting repeated factors, zero powers, negative powers, changing bases and standard form all click together into one remarkably compact system.",
 
   guide: [
     // =========================================================================
@@ -235,7 +235,7 @@ export const guide: TopicGuide = {
         problem:
           "Earth is about 150,000,000 km from the Sun, and a red blood cell is about 0.0000075 m wide. How can scientists write both numbers compactly so you can compare the sizes of two huge or tiny numbers in one glance?",
         idea:
-          "Separate every number into its **leading digits** (a number {{A}} strictly between 1 and 10) and its **scale** (a power of 10, {{10^n}}): {{1.5 * 10^8}} km and {{7.5 * 10^(-6)}} m. Because {{A}} is always between 1 and 10, the exponent {{n}} instantly tells you the order of magnitude!",
+          "Separate every number into its **leading digits** (a number {{A}} from 1 up to, but not including, 10) and its **scale** (a power of 10, {{10^n}}): {{1.5 * 10^8}} km and {{7.5 * 10^(-6)}} m. Because {{A}} is always at least 1 and less than 10, the exponent {{n}} instantly tells you the order of magnitude!",
       },
       body:
         "A number is in **standard form** (scientific notation) when written as:\n" +
@@ -507,7 +507,7 @@ export const guide: TopicGuide = {
       {
         title: "Chemistry & Avogadro's Constant",
         emoji: "⚗️",
-        detail: "One mole of water molecules contains {{6.02 * 10^23}} molecules, and a single carbon atom weighs roughly {{1.99 * 10^(-23)}} g — multiplying their exponents cancels {{10^23 * 10^(-23) = 10^0 = 1}}!",
+        detail: "One mole of carbon atoms contains {{6.02 * 10^23}} atoms, and a single carbon atom weighs roughly {{1.99 * 10^(-23)}} g — multiplying the two numbers ADDS the exponents, so the powers of 10 cancel ({{10^23 * 10^(-23) = 10^0 = 1}}), leaving about 12 g!",
       },
     ],
     videos: [

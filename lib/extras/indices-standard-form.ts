@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
       svg:
         '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logarithmic powers of ten ruler from nanometre DNA to Earth Sun distance">' +
         '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>' +
-        '<text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Cosmic-to-Quantum Ruler (Each Tick = × 1000)</text>' +
+        '<text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Cosmic-to-Quantum Ruler (Powers of 10)</text>' +
         '<line x1="36" y1="126" x2="524" y2="126" stroke="var(--brand)" stroke-width="3.5" stroke-linecap="round"/>' +
         '<circle cx="52" cy="126" r="6" fill="var(--bad)"/><text x="52" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">10⁻⁹ m</text><text x="52" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">DNA</text><text x="52" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(nano)</text>' +
         '<circle cx="132" cy="126" r="6" fill="var(--bad)"/><text x="132" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">10⁻⁶ m</text><text x="132" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Blood Cell</text><text x="132" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(micro)</text>' +
@@ -56,7 +56,7 @@ export const extras: TopicExtras = {
         '<text x="280" y="198" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">Standard form squeezes 20 orders of magnitude onto one ruler!</text>' +
         '<text x="280" y="217" text-anchor="middle" font-size="11" fill="var(--ink-2)">Earth–Sun ÷ DNA width ≈ (1.5 × 10¹¹) ÷ (2.5 × 10⁻⁹) = 6 × 10¹⁹ times wider.</text>' +
         '</svg>',
-      caption: "Exponents turn multiplicative jumps of 1,000 into equal visual steps on a logarithmic scale.",
+      caption: "Exponents turn huge multiplicative jumps (×1,000 or more) into short visual steps on a logarithmic scale.",
     },
     {
       title: "The Base-2 Power Family Tree",

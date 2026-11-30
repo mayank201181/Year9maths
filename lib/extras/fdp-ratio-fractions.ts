@@ -96,6 +96,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Simon Stevin & the 1585 Decimal Revolution",
     story:
-      "Before 1585, European merchants and astronomers wrestled with awkward fractions like {{7/24}} and sexagesimal (base-60) parts whenever they calculated interest or tax. In that year, Flemish engineer Simon Stevin published a slim 36-page booklet called *De Thiende* ('The Tenth'), arguing that all fractions, measurements and money should be written in base-10 decimals. Although his notation looked quirky (writing `3.14` as `3⓪1①4②`), his insight that decimal arithmetic turns fractional scaling into ordinary whole-number multiplication paved the way for modern decimal multipliers, compound interest tables and metric ratios worldwide.",
+      "Before 1585, European merchants and astronomers wrestled with awkward fractions like {{7/24}} and sexagesimal (base-60) parts whenever they calculated interest or tax. In that year, Flemish engineer Simon Stevin published a slim booklet called *De Thiende* ('The Tenth'), arguing that all fractions, measurements and money should be written in base-10 decimals. Although his notation looked quirky (writing `3.14` as `3⓪1①4②`), his insight that decimal arithmetic turns fractional scaling into ordinary whole-number multiplication paved the way for modern decimal multipliers, compound interest tables and metric ratios worldwide.",
   },
 };

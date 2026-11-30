@@ -656,7 +656,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
       },
       {
         wrong: "Adding {{6pi + 12}} to get {{18pi}}.",
-        right: "Keep {{6pi + 12}} separate: {{6pi}} is an irrational multiple of {{pi}} and {{12}} is a plain number, so they are unlike terms.",
+        right: "Keep {{6pi + 12}} separate: {{6pi}} is a multiple of {{pi}} (an irrational number) and {{12}} is a plain number, so they are unlike terms.",
       },
       {
         wrong: "Forgetting to halve the diameter and plugging {{d}} straight into {{pi r^2}}.",

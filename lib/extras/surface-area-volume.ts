@@ -1,7 +1,7 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "Why does rolling a single sheet of paper the short way hold **twice** as much popcorn as rolling the exact same sheet the tall way—and why did Archimedes ask for a cylinder and sphere to be carved on his tombstone?",
+  hook: "Why does rolling a single sheet of paper the short way hold **over 40% more** popcorn than rolling the exact same sheet the tall way—and why did Archimedes ask for a cylinder and sphere to be carved on his tombstone?",
   didYouKnow: [
     "If you cut a soda can's label and lay it flat, it is a perfect rectangle whose width is {{2pi r}}—and real beverage companies choose the height-to-radius ratio carefully to save thousands of tonnes of aluminium every year.",
     "One **cubic metre** of water ({{1 m^3 = 1,000 \"litres\"}}) weighs **one metric tonne** ({{1,000 kg}})! That is why rooftop swimming pools require massive steel beams underneath.",

@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
     "The inclusive symbols {{<=}} and {{>=}} were invented a full century later, in 1734, by French mathematician Pierre Bouguer.",
     "Chinese mathematicians solved systems of THREE and FOUR simultaneous linear equations using bamboo counting rods arranged in tables around 200 BCE — nearly 2,000 years before European textbooks called the method 'Gaussian elimination'!",
     "A linear system of two equations can ONLY have **0**, **1**, or **infinitely many** solutions — it can NEVER have exactly 2 solutions because two distinct straight lines can cross at most once.",
-    "The 'plus-or-minus' symbol {{+-}} was introduced in 1628 by Albert Girard specifically to keep track of BOTH roots when solving quadratic equations.",
+    "The 'plus-or-minus' symbol {{+-}} was first used in print in 1626 by Albert Girard, and is now used to keep track of BOTH roots when solving quadratic equations.",
   ],
   activities: [
     {

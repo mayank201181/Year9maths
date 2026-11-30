@@ -42,7 +42,7 @@ export const extras: TopicExtras = {
         "Count how many of the {{36}} squares give each difference: {{0}} has {{6}}, **{{1}} has {{10}}**, {{2}} has {{8}}, {{3}} has {{6}}, {{4}} has {{4}}, and {{5}} has only {{2}}!",
       ],
       maths:
-        "Horse **1** has probability {{10/36 = 5/18}}—nearly twice as likely as horse {{0}} ({{6/36}}) and five times as likely as horse {{5}} ({{2/36}}). Listing the full sample space turns a surprising paradox into an instant visual proof!",
+        "Horse **1** has probability {{10/36 = 5/18}}—well over one and a half times as likely as horse {{0}} ({{6/36}}) and five times as likely as horse {{5}} ({{2/36}}). Listing the full sample space turns a surprising paradox into an instant visual proof!",
     },
   ],
   bonusDiagrams: [

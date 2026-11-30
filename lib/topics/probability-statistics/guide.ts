@@ -530,7 +530,7 @@ A stem-and-leaf diagram displays every exact data value while showing the shape 
       diagramCaption:
         "Identify direction and strength of correlation, ignore outliers when balancing a line of best fit, and beware unreliable extrapolation outside the data range.",
       whyItWorks:
-        "A linear model works locally because many curved real-world relationships look nearly straight over a short interval (interpolation). Push too far outside the measured data (extrapolation) and physical limits take over—for example, a child's height grows roughly linearly from age 4 to 12, yet extrapolating that straight line to age 40 would predict a 4-metre-tall giant!",
+        "A linear model works locally because many curved real-world relationships look nearly straight over a short interval (interpolation). Push too far outside the measured data (extrapolation) and physical limits take over—for example, a child's height grows roughly linearly from age 4 to 12, yet extrapolating that straight line to age 40 would predict a giant more than 3 metres tall!",
       keyPoints: [
         "State **both** type of correlation AND the **relationship in context** (e.g. 'Positive correlation: as revision hours increase, exam scores tend to increase').",
         "A line of best fit is a single straight line balanced through the middle of the points—it does **not** need to start at {{(0, 0)}} and should **ignore outliers**.",
