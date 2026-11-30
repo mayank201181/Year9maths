@@ -250,7 +250,7 @@ export const drills: Drill[] = [
         }
         const speed = rng.int(4, 16) * 5;
         const hrs = rng.pick([1.5, 2, 2.5, 3, 4]);
-        const dist = Math.round(speed * hrs);
+        const dist = speed * hrs;
         return {
           prompt: `A distance–time graph rises in a straight line from {{(0, 0)}} to {{(${hrs}, ${dist})}} (hours, km). Find the speed in km/h.`,
           answer: { type: "number", value: speed, display: `${speed} km/h` },

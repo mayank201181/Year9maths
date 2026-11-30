@@ -225,14 +225,20 @@ export const drills: Drill[] = [
       const n = isPent ? 5 : 6;
       const targetSum = (n - 2) * 180;
       const base = isPent ? 108 : 120;
-      const known: number[] = [];
+      let known: number[] = [];
       let partial = 0;
-      for (let i = 0; i < n - 1; i++) {
-        const v = base + rng.int(-24, 24);
-        known.push(v);
-        partial += v;
-      }
-      const missing = targetSum - partial;
+      let missing = 0;
+      // Redraw until the missing angle is a sensible interior angle (not tiny, not a straight angle).
+      do {
+        known = [];
+        partial = 0;
+        for (let i = 0; i < n - 1; i++) {
+          const v = base + rng.int(-24, 24);
+          known.push(v);
+          partial += v;
+        }
+        missing = targetSum - partial;
+      } while (missing < 30 || missing === 180);
       const name = isPent ? "pentagon" : "hexagon";
       return {
         prompt: `The other {{${n - 1}}} interior angles of an irregular ${name} are ${known.map((v) => `{{${v}°}}`).join(", ")}. Calculate the missing interior angle in degrees.`,

@@ -61,7 +61,7 @@ export const extras: TopicExtras = {
     {
       title: "The Base-2 Power Family Tree",
       svg:
-        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Change of base family tree showing 4, 8, 16 and 1/4 all expressing as powers of 2">' +
+        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Change of base family tree showing 4, 8, 16 and 1/8 all expressing as powers of 2">' +
         '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>' +
         '<text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Change of Base: One Prime Trunk (Base 2)</text>' +
         '<rect x="215" y="42" width="130" height="40" rx="10" fill="var(--brand)" />' +

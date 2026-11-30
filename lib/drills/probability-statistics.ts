@@ -282,8 +282,8 @@ export const drills: Drill[] = [
         // 4 equal-width classes 0-10, 10-20, 20-30, 30-40 with total frequency 20 or 25 (clean decimal!)
         const totalF = rng.pick([20, 25] as const);
         const f1 = rng.int(2, 7);
-        const f2 = rng.int(3, 8);
-        const f3 = rng.int(3, 8);
+        const f2 = rng.int(3, 6);
+        const f3 = rng.int(3, 6);
         const f4 = totalF - f1 - f2 - f3;
         const sumFx = f1 * 5 + f2 * 15 + f3 * 25 + f4 * 35;
         const mean = clean(sumFx / totalF);

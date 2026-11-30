@@ -86,7 +86,7 @@ export const guide: TopicGuide = {
     <line x1="24" y1="24" x2="120" y2="24" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
     <line x1="120" y1="24" x2="120" y2="72" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
     <text x="72" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">+4 right</text>
-    <text x="148" y="52" font-size="11" font-weight="700" fill="var(--bad)">−2 down</text>
+    <text x="148" y="52" font-size="11" font-weight="700" fill="var(--bad)">2 down</text>
     <!-- Direct vector arrow -->
     <line x1="72" y1="72" x2="164" y2="118" stroke="var(--ink)" stroke-width="2"/>
     <polygon points="168,120 158,119 162,112" fill="var(--ink)"/>
