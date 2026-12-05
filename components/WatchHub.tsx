@@ -42,7 +42,7 @@ export function WatchHub({ topics }: { topics: WatchTopicItem[] }) {
             <p className="text-sm text-ink-2 sm:text-base">
               {SITCOM_EPISODES.length
                 ? "Binge animated episodes covering every Year 9 topic — complete with visual board explanations, Mark-Saver traps, and interactive pause challenges!"
-                : "Narrated Year 9 sitcom episodes and vertical Concept Shorts are queued for studio rendering. In the meantime, jump straight into any topic's interactive guide, Exam Cram sheet, or practice papers below!"}
+                : "Video coming soon — jump straight into any topic's interactive guide, Exam Cram sheet, or practice papers below!"}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <Link href="/episodes" className="btn btn-primary">
@@ -60,6 +60,7 @@ export function WatchHub({ topics }: { topics: WatchTopicItem[] }) {
             <div className="md:col-span-5">
               <Image
                 src={heroPoster}
+                unoptimized={heroPoster.startsWith("http")}
                 alt="Totally Raotional: Year 9 Maths"
                 width={960}
                 height={540}
@@ -91,7 +92,7 @@ export function WatchHub({ topics }: { topics: WatchTopicItem[] }) {
             <article key={t.id} className="card flex flex-col justify-between gap-3 overflow-hidden p-0">
               {ep ? (
                 <Link href={`/topic/${t.id}?tab=watch`} className="relative block">
-                  <Image src={ep.poster} alt={ep.title} width={640} height={360} className="aspect-video w-full object-cover" />
+                  <Image src={ep.poster} alt={ep.title} unoptimized={ep.poster.startsWith("http")} width={640} height={360} className="aspect-video w-full object-cover" />
                   <span className="absolute right-2 bottom-2 rounded-md bg-black/75 px-2 py-0.5 text-xs font-bold text-white">
                     {formatDuration(ep.durationSec)}
                   </span>
@@ -106,7 +107,7 @@ export function WatchHub({ topics }: { topics: WatchTopicItem[] }) {
                     <span className="chip text-xs">
                       {t.icon} Ep {String(t.num).padStart(2, "0")} · {t.strand}
                     </span>
-                    {epDone[t.id] ? <span className="chip border-0 bg-good-soft text-good">📺✓</span> : !ep ? <span className="chip text-xs">🎬 Queued</span> : null}
+                    {epDone[t.id] ? <span className="chip border-0 bg-good-soft text-good">📺✓</span> : !ep ? <span className="chip text-xs">🎬 Video coming soon</span> : null}
                   </div>
                   <h2 className="mt-2 text-lg font-extrabold">{ep ? `“${ep.title}”` : t.title}</h2>
                   <p className="mt-1 text-xs font-bold text-brand">{t.title}</p>

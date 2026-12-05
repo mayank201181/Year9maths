@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { SITCOM_EPISODES } from "@/lib/sitcom";
-import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { EpisodePlayer, formatDuration, markEpisodeWatched, useWatchedEpisodes } from "./EpisodePlayer";
 
 export function EpisodesHub() {
   const router = useRouter();
@@ -22,7 +22,7 @@ export function EpisodesHub() {
   const totalMin = Math.round(eps.reduce((s, e) => s + e.durationSec, 0) / 60);
 
   if (!current) {
-    return <p className="card p-6 text-ink-2">Episodes are on their way — check back soon.</p>;
+    return <p className="card p-6 text-ink-2">Video coming soon.</p>;
   }
 
   const pick = (num: number, play: boolean) => {
@@ -62,6 +62,11 @@ export function EpisodesHub() {
             {current.logline ? <p className="text-sm text-ink-2">{current.logline}</p> : null}
           </div>
           <div className="flex flex-wrap gap-2">
+            {current.youtubeId && !watched[current.topicId] ? (
+              <button type="button" className="btn btn-secondary btn-sm" onClick={() => markEpisodeWatched(current.topicId)}>
+                ✓ Mark watched
+              </button>
+            ) : null}
             <Link href={`/topic/${current.topicId}?tab=practise`} className="btn btn-secondary btn-sm">
               ✏️ Practise this topic
             </Link>
@@ -87,7 +92,7 @@ export function EpisodesHub() {
               }`}
             >
               <div className="relative">
-                <Image src={e.poster} alt="" width={640} height={360} className="aspect-video w-full object-cover" />
+                <Image src={e.poster} alt="" width={640} height={360} unoptimized={e.poster.startsWith("http")} className="aspect-video w-full object-cover" />
                 <span className="absolute right-2 bottom-2 rounded-md bg-black/75 px-1.5 py-0.5 text-xs font-bold text-white">
                   {formatDuration(e.durationSec)}
                 </span>

@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Topic } from "@/lib/types";
 import { useStore } from "@/lib/store";
 import { sitcomEpisodeFor } from "@/lib/sitcom";
-import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { EpisodePlayer, formatDuration, markEpisodeWatched, useWatchedEpisodes } from "./EpisodePlayer";
 
 export function WatchTab({
   topic,
@@ -46,9 +46,16 @@ export function WatchTab({
                 </p>
               </div>
             </div>
-            <Link href={`/episodes?ep=${episode.num}`} className="btn btn-secondary btn-sm">
-              📺 Binge Playlist
-            </Link>
+            <div className="flex flex-wrap items-center gap-2">
+              {episode.youtubeId && !episodeDone ? (
+                <button type="button" onClick={() => markEpisodeWatched(topic.id)} className="btn btn-secondary btn-sm">
+                  ✓ Mark watched
+                </button>
+              ) : null}
+              <Link href={`/episodes?ep=${episode.num}`} className="btn btn-secondary btn-sm">
+                📺 Binge Playlist
+              </Link>
+            </div>
           </div>
 
           <div className="card overflow-hidden p-1 sm:p-2">
@@ -58,7 +65,8 @@ export function WatchTab({
         </>
       ) : (
         <div className="card p-6 text-center text-ink-2">
-          <p className="font-bold">Sitcom episode queued for studio rendering — explore the Learn, Cram, and Practise tabs while episodes are being produced!</p>
+          <p className="font-bold text-ink">Video coming soon</p>
+          <p className="mt-1 text-sm">Explore the Learn, Cram, and Practise tabs for this topic in the meantime.</p>
         </div>
       )}
 
