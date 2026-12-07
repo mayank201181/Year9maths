@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Right Angle, Wrong Side",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.976,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.24,
+     "cap": "Room M5, Singapore. Monday morning. Four right-angled triangle emergencies flash red on the Year 9 geometry board.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 9.54,
+     "end": 19.375,
+     "cap": "**Zoe:** Wait — this roof triangle sits flat, so the bottom side is the **adjacent**, right? And **√(3² + 4²) = 3 + 4 = 7**!",
+     "who": "zoe"
+    },
+    {
+     "id": "trig1",
+     "start": 19.675,
+     "end": 28.891,
+     "cap": "**Trig:** Shoot an arrow from the **90°** peak: that bottom side is the **hypotenuse**! And square first, add second, root last: **√(9 + 16) = √25 = 5**!",
+     "who": "trig"
+    },
+    {
+     "id": "quad1",
+     "start": 29.191,
+     "end": 38.129,
+     "cap": "**Quad:** And on a **shorter leg**, you **added** squares instead of subtracting — then forgot to halve an isosceles triangle's **12 cm** base to **6 cm**!",
+     "who": "quad"
+    },
+    {
+     "id": "slope1",
+     "start": 38.429,
+     "end": 47.923,
+     "cap": "**Slope:** Plus your calculator is stuck in **RAD** instead of **DEG**, and you got hypotenuse **5.2 cm** from **9 × sin 35°** — shorter than leg **9 cm**!",
+     "who": "slope"
+    },
+    {
+     "id": "goh1",
+     "start": 48.223,
+     "end": 58.249,
+     "cap": "**Mr Goh:** Right-angled triangles are geometry's hidden skeleton. Today we master **Pythagoras' theorem** for three sides, and **SOH CAH TOA** for sides and angles!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 58.549,
+     "end": 62.176,
+     "cap": "**FACTOR FICTION** — Episode 8: Right Angle, Wrong Side.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "labels",
+   "title": "Labelling H, O & A",
+   "short": "H, O & A",
+   "card": true,
+   "start": 63.976,
+   "end": 161.724,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 65.776,
+     "end": 77.893,
+     "cap": "**Trig:** Triangle **ABC** has **∠B = 90°**, **AB = 8**, **BC = 6**, **AC = 10 cm**. From **∠A**, **BC** is opposite and **AB** is adjacent; switch to **∠C**, and they **swap** — while **AC = 10 cm** stays fixed!",
+     "who": "trig"
+    },
+    {
+     "id": "proto",
+     "start": 78.193,
+     "end": 92.273,
+     "cap": "**Mr Goh:** Always label in 3 steps: 1. **Hypotenuse (H)** — opposite the **90°** box. 2. **Opposite (O)** — across from acute angle **θ**. 3. **Adjacent (A)** — next to **θ**, joining **θ** to **90°**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "whyh",
+     "start": 92.573,
+     "end": 104.584,
+     "cap": "**Slope:** Why is **H** always longest? Triangle angles sum to **180°**, so the two acute angles are **complementary** (sum to **90°**, each under **90°**). Largest angle always faces longest side!",
+     "who": "slope"
+    },
+    {
+     "id": "roof",
+     "start": 104.884,
+     "end": 114.335,
+     "cap": "**Zoe:** That's why my roof gable failed! Never guess 'bottom' or 'slanted' on a tilted triangle — rotate your page and trace from **90°** first!",
+     "who": "zoe"
+    },
+    {
+     "id": "perp",
+     "start": 114.635,
+     "end": 128.075,
+     "cap": "**Mr Goh:** The two legs meeting at **90°** are **perpendicular** (**⊥**). Drop a **perpendicular height** in an isosceles triangle or trapezium to build right-angled triangles on the spot!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "work1",
+     "start": 128.375,
+     "end": 144.14,
+     "cap": "**Trig:** Rotated triangle **PQR**: **∠Q = 90°**, **PQ = 5**, **QR = 12**, **PR = 13 cm**. From **∠R**: opposite **Q** is **H = 13**, across from **R** is **O = 5**, beside **R** is **A = 12 cm**!",
+     "who": "trig"
+    },
+    {
+     "id": "work2",
+     "start": 144.44,
+     "end": 160.824,
+     "cap": "**Quad:** In a **7, 24, 25 cm** triangle, **θ** lies between **24** and **25**: **H = 25**, **A = 24**, **O = 7**. Switch to acute angle **φ** between **7** and **25** — now **A = 7** and **O = 24**!",
+     "who": "quad"
+    }
+   ]
+  },
+  {
+   "id": "pythag",
+   "title": "Pythagoras: add or subtract?",
+   "short": "Pythagoras",
+   "card": true,
+   "start": 161.724,
+   "end": 272.848,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 163.524,
+     "end": 176.729,
+     "cap": "**Trig:** Build squares outwards on a **3, 4, 5 cm** right triangle! Areas are **3² = 9**, **4² = 16**, and **5² = 25 cm²** — and **9 + 16 = 25**, giving **a² + b² = c²**!",
+     "who": "trig"
+    },
+    {
+     "id": "proof",
+     "start": 177.029,
+     "end": 193.285,
+     "cap": "**Mr Goh:** Why does **a² + b² = c²** always work? Pack four **(a, b, c)** triangles inside an **(a + b)** square: the centre hole is **c²**. Slide them into two **a × b** rectangles — the hole splits into **a²** and **b²**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "addsub",
+     "start": 193.585,
+     "end": 206.599,
+     "cap": "**Slope:** **Hypotenuse is Huge → Add · Shorter Side → Subtract**! Longest side **c = √(a² + b²)**; shorter leg **a = √(c² − b²)** — and NEVER forget the square root!",
+     "who": "slope"
+    },
+    {
+     "id": "myth",
+     "start": 206.899,
+     "end": 222.536,
+     "cap": "**Zoe:** Never write **c = a + b** or **√(3² + 4²) = 7**! Square FIRST, add SECOND, root LAST: **√(9 + 16) = 5** — cutting across a diagonal always beats walking round the corner!",
+     "who": "zoe"
+    },
+    {
+     "id": "triples",
+     "start": 222.836,
+     "end": 237.257,
+     "cap": "**Quad:** Spot four **Pythagorean triples** — exact whole-number right triangles: **(3, 4, 5)**, **(5, 12, 13)**, **(8, 15, 17)**, **(7, 24, 25)** — plus multiples **(9, 12, 15)** and **(10, 24, 26)**!",
+     "who": "quad"
+    },
+    {
+     "id": "workhyp",
+     "start": 237.557,
+     "end": 255.605,
+     "cap": "**Mr Goh:** Legs **5 cm** and **9 cm**, find **c** to **1** d.p. Add squares: **c² = 25 + 81 = 106**. Root last: **c = √106 = 10.2956… = 10.3 cm**! Check: **10.3 > 9 ✓**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "converse",
+     "start": 255.905,
+     "end": 271.948,
+     "cap": "**Trig:** The **Converse of Pythagoras** tests for **90°**: compare **a² + b²** with longest **c²**! **6² + 8² = 100 = 10²** → right-angled! **5² + 6² = 61 ≠ 8² (64)** → NOT right-angled!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "title": "Pythagoras in 2D problems",
+   "short": "2D problems",
+   "card": true,
+   "start": 272.848,
+   "end": 362.339,
+   "lines": [
+    {
+     "id": "isos1",
+     "start": 274.648,
+     "end": 290.051,
+     "cap": "**Mr Goh:** An **isosceles triangle** has equal sides **10 cm** and base **12 cm**. Find height **h** and area! Drop perpendicular **h** to **HALVE the base** first: **12 ÷ 2 = 6 cm** — never square **12**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "isos2",
+     "start": 290.351,
+     "end": 306.351,
+     "cap": "**Zoe:** Each right half has hypotenuse **10 cm** and leg **6 cm**. Subtract: **h² = 10² − 6² = 100 − 36 = 64**, so **h = 8 cm**! Area **= ½ × 12 × 8 = 48 cm²**!",
+     "who": "zoe"
+    },
+    {
+     "id": "coord1",
+     "start": 306.651,
+     "end": 318.981,
+     "cap": "**Slope:** Distance between **(x₁, y₁)** and **(x₂, y₂)**? Build horizontal leg **dx = |x₂ − x₁|** and vertical leg **dy = |y₂ − y₁|**, then apply Pythagoras: **d = √(dx² + dy²)**!",
+     "who": "slope"
+    },
+    {
+     "id": "coord2",
+     "start": 319.281,
+     "end": 334.513,
+     "cap": "**Quad:** From **A(1, 2)** to **B(7, 10)**: **dx = 7 − 1 = 6**, **dy = 10 − 2 = 8**, so **d = √(6² + 8²) = √100 = 10**! Games run this exact formula for blast-radius hitboxes!",
+     "who": "quad"
+    },
+    {
+     "id": "shapes",
+     "start": 334.813,
+     "end": 349.235,
+     "cap": "**Trig:** Works on ladders, rectangles, and rhombuses too! Hypotenuse **15 cm**, leg **9 cm**? Subtract: **√(15² − 9²) = √(225 − 81) = √144 = 12 cm** — and always **halve** rhombus diagonals!",
+     "who": "trig"
+    },
+    {
+     "id": "prec",
+     "start": 349.535,
+     "end": 361.439,
+     "cap": "**Mr Goh:** Golden 2D habit: circle hypotenuse **c** first, check **c** is strictly biggest, and keep full calculator precision until the very final step before rounding!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "sohcahtoa",
+   "title": "Similarity & SOH · CAH · TOA",
+   "short": "SOH CAH TOA",
+   "card": true,
+   "start": 362.339,
+   "end": 478.092,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 364.139,
+     "end": 378.795,
+     "cap": "**Trig:** My favourite part! Three right triangles all share a **30°** angle: **H = 4, O = 2**; **H = 6, O = 3**; **H = 10, O = 5**. Divide **O ÷ H**: **2/4 = 3/6 = 5/10 = 0.5** — ALWAYS!",
+     "who": "trig"
+    },
+    {
+     "id": "scale",
+     "start": 379.095,
+     "end": 395.095,
+     "cap": "**Mr Goh:** Every **30°** right triangle has angles **30°, 60°, 90°**, so all are **similar** (AAA). Enlarge by scale factor **k**: **(kO)/(kH)** cancels **k** cleanly — locking **sin 30° = 0.5** forever!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "ratios",
+     "start": 395.395,
+     "end": 408.664,
+     "cap": "**Trig:** Sing **SOH · CAH · TOA**! **Sine**: **sin θ = O ÷ H**; **Cosine**: **cos θ = A ÷ H**; **Tangent**: **tan θ = O ÷ A** — three universal ratios linking acute angle **θ** to sides!",
+     "who": "trig"
+    },
+    {
+     "id": "bounds",
+     "start": 408.964,
+     "end": 428.015,
+     "cap": "**Slope:** Since **H** is longest, acute **sin θ** and **cos θ** ALWAYS stay between **0** and **1**! **tan θ = O/A** can be **< 1**, **= 1** (at **45°**), or **> 1**. Benchmarks: **sin 30° = cos 60° = 0.5**, **tan 45° = 1**, and **sin θ = cos(90° − θ)**!",
+     "who": "slope"
+    },
+    {
+     "id": "exact",
+     "start": 428.315,
+     "end": 446.405,
+     "cap": "**Quad:** Exact ratios in a **5, 12, 13** triangle (**θ** opposite **5**): **H = 13**, **O = 5**, **A = 12**. So **sin θ = 5/13**, **cos θ = 12/13**, **tan θ = 5/12** — exact simplified fractions, no calculator needed!",
+     "who": "quad"
+    },
+    {
+     "id": "pick",
+     "start": 446.705,
+     "end": 460.807,
+     "cap": "**Zoe:** Angle **38°**, adjacent **A = 14 cm**, unknown opposite **O = x**. Tick the two sides involved — **O** and **A**, no hypotenuse! That picks **TOA**: **tan 38° = x / 14**!",
+     "who": "zoe"
+    },
+    {
+     "id": "world",
+     "start": 461.107,
+     "end": 477.192,
+     "cap": "**Mr Goh:** Real-world trig: architects cut roof rafters with **tan θ**, airliners fly a **3°** glide slope with **sin 3°** and **tan 3°**, and Mount Everest was measured in **1852** with **theodolites** without climbing it!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "trigcalc",
+   "title": "Missing lengths & inverse trig",
+   "short": "Using trig",
+   "card": true,
+   "start": 478.092,
+   "end": 607.372,
+   "lines": [
+    {
+     "id": "deg",
+     "start": 479.892,
+     "end": 490.153,
+     "cap": "**Mr Goh:** First check **D** or **DEG** (Degrees) on your calculator screen — NEVER **RAD** or **GRAD**! And always close the bracket around the angle!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "disc",
+     "start": 490.453,
+     "end": 508.16,
+     "cap": "**Trig:** Using **sin 30° = 0.5**: **sin 30° = x / 10** → **x = 10 × 0.5 = 5**; **sin 30° = 10 / y** → **y = 10 ÷ 0.5 = 20**! **High → Multiply · Low → Divide (Swap & Go!)**",
+     "who": "trig"
+    },
+    {
+     "id": "topex",
+     "start": 508.46,
+     "end": 527.297,
+     "cap": "**Zoe:** Hypotenuse **14 cm**, angle **32°**, find opposite **x**: **sin 32° = x / 14**. **x** is high on top → multiply: **x = 14 × sin(32°) = 7.4 cm** (1 d.p.). Check: **7.4 < 14 ✓**!",
+     "who": "zoe"
+    },
+    {
+     "id": "botex",
+     "start": 527.597,
+     "end": 545.901,
+     "cap": "**Slope:** Opposite **9 cm**, **35°**, find hypotenuse **y**: **sin 35° = 9 / y** → **y · sin 35° = 9** → **y = 9 ÷ sin(35°) = 15.7 cm**! Zoe's **5.2 cm** fails instantly — a hypotenuse must beat **9**!",
+     "who": "slope"
+    },
+    {
+     "id": "tanex",
+     "start": 546.201,
+     "end": 561.561,
+     "cap": "**Quad:** Opposite to **31°** is **8 cm**, find adjacent **a** to **1** d.p. **O** and **A** pick **tan**: **tan 31° = 8 / a**. Swap and divide: **a = 8 ÷ tan(31°) = 13.3 cm**!",
+     "who": "quad"
+    },
+    {
+     "id": "ans",
+     "start": 561.861,
+     "end": 574.384,
+     "cap": "**Mr Goh:** Joined right triangles? Store the unrounded shared side with **ANS** — rounding **sin 35°** to **0.57** mid-way wrecks the final decimal digit!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "invex",
+     "start": 574.684,
+     "end": 589.959,
+     "cap": "**Trig:** **Extension** — finding a missing **angle θ** from two sides! If **O = 7** and **H = 11 cm**, write **sin θ = 7 / 11**, then press **SHIFT + sin**: **θ = sin⁻¹(7 / 11) = 39.5°** (1 d.p.)!",
+     "who": "trig"
+    },
+    {
+     "id": "invcaut",
+     "start": 590.259,
+     "end": 606.472,
+     "cap": "**Mr Goh:** Caution: **sin⁻¹** means **inverse sine** (**sin⁻¹(0.5) = 30°**), NEVER **1 ÷ sin**! And write **θ = 39.5°** — NEVER **sin θ = 39.5°**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 607.372,
+   "end": 683.809,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 609.172,
+     "end": 615.572,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 Pythagoras and trig exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 615.872,
+     "end": 623.787,
+     "cap": "**Zoe:** **Hypotenuse is Huge → Add · Shorter Side → Subtract**! **SOH · CAH · TOA**! And **High → Multiply · Low → Divide (Swap & Go!)**",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 624.087,
+     "end": 633.303,
+     "cap": "**Slope:** Trap 1: leaving your calculator in **RAD** instead of **DEG**! Spot **D** or **DEG** before every single trig calculation!",
+     "who": "slope"
+    },
+    {
+     "id": "t2",
+     "start": 633.603,
+     "end": 642.2,
+     "cap": "**Trig:** Trap 2: calling the bottom side 'Adjacent' on a tilted triangle! Label **H** opposite **90°** first, **O** across from **θ** second, **A** last!",
+     "who": "trig"
+    },
+    {
+     "id": "t3",
+     "start": 642.5,
+     "end": 653.487,
+     "cap": "**Quad:** Trap 3: stopping at **c² = 169** without rooting (**c = 13**), writing **√(3² + 4²) = 7**, or adding squares on a shorter leg!",
+     "who": "quad"
+    },
+    {
+     "id": "t4",
+     "start": 653.787,
+     "end": 661.829,
+     "cap": "**Zoe:** Trap 4: forgetting to **halve the base** of an isosceles triangle or halve a rhombus's diagonals before applying Pythagoras!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 662.129,
+     "end": 670.023,
+     "cap": "**Slope:** Trap 5: multiplying when **x** is on the **bottom** (**sin 35° = 9 / x** → divide!) — or rounding early instead of using **ANS**!",
+     "who": "slope"
+    },
+    {
+     "id": "t6",
+     "start": 670.323,
+     "end": 682.909,
+     "cap": "**Mr Goh:** Trap 6: treating **sin⁻¹** as **1 ÷ sin**, or writing **sin θ = 39.5°** instead of **θ = 39.5°** after inverse sine!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.809,
+   "end": 814.987,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.609,
+     "end": 690.729,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 691.029,
+     "end": 701.931,
+     "cap": "**Trig:** Question 1: Triangle **XYZ** has **∠Y = 90°**, **XY = 8**, **YZ = 15**, **XZ = 17 cm**. Relative to **∠X**, how long is the **opposite** side?",
+     "who": "trig"
+    },
+    {
+     "id": "a1",
+     "start": 706.231,
+     "end": 711.735,
+     "cap": "**Trig:** **15 cm**! Stand at **X** and look straight across to side **YZ = 15 cm**.",
+     "who": "trig"
+    },
+    {
+     "id": "q2",
+     "start": 712.035,
+     "end": 720.205,
+     "cap": "**Quad:** Question 2: A right triangle has hypotenuse **15 cm** and shorter leg **9 cm**. Find the other shorter leg.",
+     "who": "quad"
+    },
+    {
+     "id": "a2",
+     "start": 724.505,
+     "end": 733.316,
+     "cap": "**Quad:** **12 cm**! Subtract squares: **15² − 9² = 225 − 81 = 144**, and **√144 = 12 cm**!",
+     "who": "quad"
+    },
+    {
+     "id": "q3",
+     "start": 733.616,
+     "end": 742.427,
+     "cap": "**Slope:** Question 3: A right triangle has sides **6, 8, 10 cm**, with **θ** opposite **6 cm**. Write **cos θ** in simplest form.",
+     "who": "slope"
+    },
+    {
+     "id": "a3",
+     "start": 746.727,
+     "end": 753.361,
+     "cap": "**Slope:** **4/5**! **H = 10**, **O = 6**, so **A = 8**. **cos θ = A / H = 8 / 10 = 4/5**!",
+     "who": "slope"
+    },
+    {
+     "id": "q4",
+     "start": 753.661,
+     "end": 762.067,
+     "cap": "**Mr Goh:** Question 4: Given **sin 30° = 0.5**, solve **sin 30° = 10 / y** for hypotenuse **y**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a4",
+     "start": 766.367,
+     "end": 774.772,
+     "cap": "**Mr Goh:** **y = 20**! Unknown on bottom → swap and divide: **y = 10 ÷ 0.5 = 20** — longer than **10 ✓**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "q5",
+     "start": 775.072,
+     "end": 782.795,
+     "cap": "**Zoe:** Question 5 (Extension): What acute angle **θ** satisfies **θ = sin⁻¹(0.5)**?",
+     "who": "zoe"
+    },
+    {
+     "id": "a5",
+     "start": 787.095,
+     "end": 794.945,
+     "cap": "**Trig:** **30°**! **sin⁻¹** undoes **sin 30° = 0.5** to recover **30°** — NEVER **1 ÷ sin(0.5)**!",
+     "who": "trig"
+    },
+    {
+     "id": "outro",
+     "start": 795.245,
+     "end": 800.195,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 800.495,
+     "end": 807.513,
+     "cap": "**Zoe:** Wait, Trig — if I spin my exam paper upside down to find the hypotenuse, will Mr Goh think I'm lost?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 807.813,
+     "end": 813.787,
+     "cap": "**Trig:** Never, Zoe — spinning the paper to spot the **90°** box is an official black-belt move in Room M5!",
+     "who": "trig"
+    }
+   ]
+  }
+ ],
+ "total": 814.987
+}

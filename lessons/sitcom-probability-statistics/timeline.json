@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Against the Odds",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 57.32,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.261,
+     "cap": "Room M5, Singapore. Friday afternoon. Four probability-and-data emergencies flash red on the Year 9 statistics board.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 9.561,
+     "end": 19.417,
+     "cap": "**Zoe:** Wait — my grouped mean of **230 minutes** came from **920 ÷ 4** rows! And why can't I write a probability as **1 : 4**?",
+     "who": "zoe"
+    },
+    {
+     "id": "quad1",
+     "start": 19.717,
+     "end": 28.315,
+     "cap": "**Quad:** You divided by **4 rows** instead of **40 students**! Every runner finished under **40 minutes**, so **230** is impossible!",
+     "who": "quad"
+    },
+    {
+     "id": "slope1",
+     "start": 28.615,
+     "end": 36.807,
+     "cap": "**Slope:** And in a class of **30**, you added **18 Music + 15 Art = 33** without subtracting the **7** students who take **both**!",
+     "who": "slope"
+    },
+    {
+     "id": "trig1",
+     "start": 37.107,
+     "end": 43.805,
+     "cap": "**Trig:** Plus you plotted cumulative frequency at **midpoint 30** instead of **40**, and claimed ice cream causes sunglasses sales!",
+     "who": "trig"
+    },
+    {
+     "id": "goh1",
+     "start": 44.105,
+     "end": 52.148,
+     "cap": "**Mr Goh:** Probability predicts what we **expect** before a trial; statistics extracts truth from **data** after it. Let's beat the odds!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 52.448,
+     "end": 55.52,
+     "cap": "**FACTOR FICTION** — Episode 10: Against the Odds.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "title": "Probability & relative frequency",
+   "short": "Probability",
+   "card": true,
+   "start": 57.32,
+   "end": 163.688,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 59.12,
+     "end": 76.912,
+     "cap": "**Mr Goh:** Maya spins **10** times (**6** Red → **0.6**). Lucas spins **500** times (**155** Red → **0.31**). Trust **Lucas**! In **200** spins, expect **200 × 0.31 = 62** Reds!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "scale",
+     "start": 77.212,
+     "end": 85.916,
+     "cap": "**Slope:** Every probability stays between **0 (impossible)** and **1 (certain)** — write a fraction, decimal, or percentage, **NEVER** a ratio like **1 : 4**!",
+     "who": "slope"
+    },
+    {
+     "id": "theor",
+     "start": 86.216,
+     "end": 98.931,
+     "cap": "**Mr Goh:** For equally likely outcomes, **P(A) = favourable / total**. **Complements** give **P(not A) = 1 − P(A)**, and mutually exclusive exhaustive outcomes sum to **1**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "bag",
+     "start": 99.231,
+     "end": 113.567,
+     "cap": "**Zoe:** Bag of **5** red, **3** blue, **4** green (**12** total): **P(blue) = 3/12 = 1/4**; **P(not green) = 8/12 = 2/3**; in **240** draws with replacement, expect **60** blues!",
+     "who": "zoe"
+    },
+    {
+     "id": "expcount",
+     "start": 113.867,
+     "end": 125.835,
+     "cap": "**Quad:** **Expected frequency = n × p** — write the **count** (like **60**), NEVER a fraction! Getting **196** or **205** Heads in **400** flips is completely normal.",
+     "who": "quad"
+    },
+    {
+     "id": "relfreq",
+     "start": 126.135,
+     "end": 137.1,
+     "cap": "**Trig:** Not equally likely — like a weighted die or Singapore rain? Use **relative frequency = successes / trials**. By the **Law of Large Numbers**, more trials mean higher reliability!",
+     "who": "trig"
+    },
+    {
+     "id": "die",
+     "start": 137.4,
+     "end": 152.611,
+     "cap": "**Mr Goh:** Weighted die rolls **65** sixes in **250** throws: **P(6) ≈ 65/250 = 0.26**. In **600** rolls, expect **600 × 0.26 = 156** sixes — far above a fair **100**, so it's **biased**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "gambler",
+     "start": 152.911,
+     "end": 162.788,
+     "cap": "**Zoe:** Watch out for the **Gambler's Fallacy**! Five Heads in a row (**HHHHH**) does NOT make Tails overdue — a fair coin has zero memory, so **P(Tails) = 0.5**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "combined",
+   "title": "Sample spaces, tables & Venns",
+   "short": "Grids & Venns",
+   "card": true,
+   "start": 163.688,
+   "end": 268.307,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 165.488,
+     "end": 179.632,
+     "cap": "**Zoe:** Class of **30**: **18** Music, **15** Art, **7** both. **18 + 15 = 33** counts those **7** twice! Put **7** in the middle first: **11** Music only, **8** Art only, **4** neither!",
+     "who": "zoe"
+    },
+    {
+     "id": "sample",
+     "start": 179.932,
+     "end": 191.772,
+     "cap": "**Slope:** A **sample space diagram** lists all **m × n** pairs! Two **1–4** spinners give **16** pairs, and the **sum = 5** diagonal has **4** squares: **P(sum = 5) = 4/16 = 1/4**!",
+     "who": "slope"
+    },
+    {
+     "id": "dice",
+     "start": 192.072,
+     "end": 203.208,
+     "cap": "**Mr Goh:** Two fair **6-sided** dice give **6 × 6 = 36** ordered pairs — **(2, 5)** and **(5, 2)** are **two distinct** outcomes! Sums run along neat diagonals.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "diceex",
+     "start": 203.508,
+     "end": 218.164,
+     "cap": "**Quad:** On two fair dice: **P(sum = 7) = 6/36 = 1/6**, and **P(sum ≥ 10)** (**10, 11, 12**) is also **6/36 = 1/6** — that's why **6, 7, 8** dominate Settlers of Catan!",
+     "who": "quad"
+    },
+    {
+     "id": "twoway",
+     "start": 218.464,
+     "end": 228.448,
+     "cap": "**Trig:** A **two-way table** sorts two categories — like Year 9 vs Year 10 travel, or medical tests! Fill any row or column with **one** gap and cascade to the **grand total**.",
+     "who": "trig"
+    },
+    {
+     "id": "cond",
+     "start": 228.748,
+     "end": 239.799,
+     "cap": "**Mr Goh:** Underline the **denominator**! 'Chosen from **ALL** students' divides by the **grand total**; '**given that** the student is in Year 9' uses ONLY the **Year 9 row total**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "vennrule",
+     "start": 240.099,
+     "end": 249.933,
+     "cap": "**Slope:** For **Venn diagrams** inside universal set **ξ**: **Middle First, Subtract the Rest!** **A ∩ B** is A **AND** B, **A ∪ B** is A **OR** B, and **A'** is **NOT** A!",
+     "who": "slope"
+    },
+    {
+     "id": "vennex",
+     "start": 250.233,
+     "end": 267.407,
+     "cap": "**Zoe:** **30** students: **18** Maths (**M**), **15** Physics (**P**), **7** both → **11** M only, **7** both, **8** P only, **4** neither. **11 + 7 + 8 + 4 = 30 ✓**, so **P(M ∪ P) = 26/30 = 13/15**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "grouped",
+   "title": "Grouped data, quartiles & stems",
+   "short": "Grouped data",
+   "card": true,
+   "start": 268.307,
+   "end": 377.875,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 270.107,
+     "end": 282.117,
+     "cap": "**Mr Goh:** When **10** runners finish in **20 ≤ t < 30** min, individual times are lost! So we estimate the mean using each class **midpoint**: **(20 + 30) / 2 = 25** min!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "modmed",
+     "start": 282.417,
+     "end": 294.087,
+     "cap": "**Slope:** The **modal class** is the whole **interval** with highest frequency — write **20 ≤ t < 30**, NOT **16**! For **median class**, add frequencies past **(N + 1) / 2**.",
+     "who": "slope"
+    },
+    {
+     "id": "meanrule",
+     "start": 294.387,
+     "end": 308.211,
+     "cap": "**Quad:** **Estimated mean = ∑fx ÷ ∑f**! Multiply **midpoint x** by **frequency f**, then divide by **total frequency ∑f** — NEVER the row count! Sanity check: stay inside the data range!",
+     "who": "quad"
+    },
+    {
+     "id": "groupedex",
+     "start": 308.511,
+     "end": 325.343,
+     "cap": "**Mr Goh:** **40** students: midpoints **5, 15, 25, 35** × frequencies **4, 10, 16, 10** give **fx = 20, 150, 400, 350** → **∑fx = 920**. **Est. mean = 920 ÷ 40 = 23 min**! Modal & median class: **20 ≤ t < 30**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "unequal",
+     "start": 325.643,
+     "end": 335.861,
+     "cap": "**Trig:** Watch **unequal class widths**! If classes are **0–10**, **10–20**, then **20 ≤ x < 50**, the third midpoint is **(20 + 50) / 2 = 35** — never assume equal steps!",
+     "who": "trig"
+    },
+    {
+     "id": "quartiles",
+     "start": 336.161,
+     "end": 350.775,
+     "cap": "**Slope:** For ordered data: **Median (Q₂)** is 50%, **LQ (Q₁)** is 25%, **UQ (Q₃)** is 75%. **IQR = UQ − LQ** spans the **middle 50%** and ignores outliers, unlike **Range = Max − Min**!",
+     "who": "slope"
+    },
+    {
+     "id": "stem",
+     "start": 351.075,
+     "end": 361.549,
+     "cap": "**Zoe:** An **ordered stem-and-leaf diagram** keeps every exact value! Put leading digits in the **stem**, the last digit in the **leaf**, order rows neatly, and ALWAYS write a **Key**!",
+     "who": "zoe"
+    },
+    {
+     "id": "stemex",
+     "start": 361.849,
+     "end": 376.975,
+     "cap": "**Mr Goh:** **11** scores (**Key: 2 | 4 = 24**): **12, 15, 18, 19, 22, 24, 27, 29, 31, 34, 38**. **Med (6th) = 24**, **LQ = 18**, **UQ = 31**, so **IQR = 31 − 18 = 13**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "scatter",
+   "title": "Scatter plots & lines of best fit",
+   "short": "Scatter plots",
+   "card": true,
+   "start": 377.875,
+   "end": 471.911,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 379.675,
+     "end": 392.24,
+     "cap": "**Zoe:** Ice-cream and sunglasses sales show strong **positive correlation** — does ice cream cause sunglasses? NO! **Correlation does not imply causation**: hot sunny weather drives **both**!",
+     "who": "zoe"
+    },
+    {
+     "id": "corr",
+     "start": 392.54,
+     "end": 406.428,
+     "cap": "**Mr Goh:** A **scatter diagram** plots paired (**bivariate**) data **(x, y)**: **positive** slopes up, **negative** slopes down, **zero** is a random cloud (NO line of best fit!). State type **AND** context!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "lobf",
+     "start": 406.728,
+     "end": 417.139,
+     "cap": "**Slope:** For a **line of best fit** by eye: use a ruler for **one straight line** (never dot-to-dot), balance points above and below, don't force it through **(0, 0)**, and **ignore outliers**!",
+     "who": "slope"
+    },
+    {
+     "id": "interp",
+     "start": 417.439,
+     "end": 428.831,
+     "cap": "**Trig:** **Interpolation** predicts **inside** the data range — **reliable** when correlation is strong! **Extrapolation** predicts **outside** the range — **unreliable**, because trends bend or break down!",
+     "who": "trig"
+    },
+    {
+     "id": "workeq",
+     "start": 429.131,
+     "end": 443.253,
+     "cap": "**Mr Goh:** Study hours **x** (**1–9 h**) vs score **y**, line through **(2, 12)** and **(8, 42)**: **m = (42 − 12)/(8 − 2) = 30/6 = 5**; **12 = 5(2) + c → c = 2**, so **y = 5x + 2**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "workpred",
+     "start": 443.553,
+     "end": 457.399,
+     "cap": "**Quad:** At **x = 5** h (inside **1–9**, **interpolation**): **y = 5(5) + 2 = 27** — reliable! At **x = 20** h (**extrapolation**): unreliable — the trend won't hold and scores hit a maximum cap!",
+     "who": "quad"
+    },
+    {
+     "id": "absurd",
+     "start": 457.699,
+     "end": 471.011,
+     "cap": "**Zoe:** Extrapolating child height from age **4–12** to **40** predicts a **3-metre** giant — and car value **V = 28,000 − 3,500t** at **t = 10** predicts **−$7,000**! Always check the x-range!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "cumfreq",
+   "title": "Cumulative frequency & box plots",
+   "short": "CF & box plots",
+   "card": true,
+   "start": 471.911,
+   "end": 582.439,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 473.711,
+     "end": 489.455,
+     "cap": "**Mr Goh:** **12** scored **0–20** and **28** scored **20–40**, so **40** scored under **40**! Plot at **UPPER boundary (40)**, NOT midpoint **30** — **Mean = Middle, Cumulative = Ceiling!**",
+     "who": "mr_goh"
+    },
+    {
+     "id": "cfplot",
+     "start": 489.755,
+     "end": 500.165,
+     "cap": "**Slope:** **Cumulative frequency** is a running total! Check the final total equals **N**, start at **(lowest lower boundary, 0)**, plot at **upper boundaries**, and draw a smooth **S-curve**!",
+     "who": "slope"
+    },
+    {
+     "id": "cfread",
+     "start": 500.465,
+     "end": 516.828,
+     "cap": "**Mr Goh:** For **N = 80** marks: across from **0.25N = 20 → LQ = 34**; **0.50N = 40 → Med = 48**; **0.75N = 60 → UQ = 62**. So **IQR = 62 − 34 = 28** marks!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "morethan",
+     "start": 517.128,
+     "end": 530.483,
+     "cap": "**Quad:** Watch '**more than k**'! How many scored **more than 62**? Up from **62** gives **CF = 60** (**≤ 62**), so subtract from **N**: **80 − 60 = 20** students (**25%**)!",
+     "who": "quad"
+    },
+    {
+     "id": "boxplot",
+     "start": 530.783,
+     "end": 542.644,
+     "cap": "**Trig:** Project down into a **box plot** (5-number summary): **Min (10)**, **LQ (34)**, **Med (48)**, **UQ (62)**, **Max (76)**! The box always wraps the **middle 50%** of the data!",
+     "who": "trig"
+    },
+    {
+     "id": "quarters",
+     "start": 542.944,
+     "end": 557.323,
+     "cap": "**Zoe:** Every quarter — each whisker and each half-box — holds **25%** of the data! A right whisker **5× wider** (**40–65 min** vs **20–25 min**) still holds **25%**, just more spread out!",
+     "who": "zoe"
+    },
+    {
+     "id": "mic",
+     "start": 557.623,
+     "end": 568.972,
+     "cap": "**Mr Goh:** Comparing two box plots? Use **M.I.C. Check**: compare **M**edian (**average**) AND **I**QR (**spread / consistency**), both written in **C**ontext — two separate sentences!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "compare",
+     "start": 569.272,
+     "end": 581.539,
+     "cap": "**Slope:** Group B vs Group A scores: Group B has a higher **median** (**64** vs **52**), so higher on average — AND a smaller **IQR** (**14** vs **22**), so Group B is **more consistent**!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 582.439,
+   "end": 669.095,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 584.239,
+     "end": 591.257,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 probability-and-statistics exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 591.557,
+     "end": 602.373,
+     "cap": "**Zoe:** **Mean = Middle, Cumulative = Ceiling**! **Middle First, Subtract the Rest** for Venns! And **M.I.C. Check — Median, IQR, Context** — for box plots!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 602.673,
+     "end": 614.727,
+     "cap": "**Slope:** Trap 1: writing probability as a ratio (**3 : 10**) or above **1** — stay in **[0, 1]**! And never mix up **probability (0.2)** with **expected count (60)**!",
+     "who": "slope"
+    },
+    {
+     "id": "t2",
+     "start": 615.027,
+     "end": 626.099,
+     "cap": "**Quad:** Trap 2: putting Set A's full total into 'only A' without subtracting the Venn overlap — AND using the grand total on a '**given that**' two-way table!",
+     "who": "quad"
+    },
+    {
+     "id": "t3",
+     "start": 626.399,
+     "end": 637.343,
+     "cap": "**Mr Goh:** Trap 3: dividing **∑fx** by the row count instead of **total frequency ∑f** — AND writing the frequency (**16**) instead of the interval (**20 ≤ t < 30**) for modal class!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "t4",
+     "start": 637.643,
+     "end": 646.816,
+     "cap": "**Trig:** Trap 4: forgetting the **Key** or unordered leaves on a stem-and-leaf — AND forcing a line of best fit through **(0, 0)** or claiming correlation proves causation!",
+     "who": "trig"
+    },
+    {
+     "id": "t5",
+     "start": 647.116,
+     "end": 657.527,
+     "cap": "**Zoe:** Trap 5: plotting cumulative frequency at midpoints instead of **UPPER boundaries** — AND forgetting **N − CF** on '**more than k**' questions!",
+     "who": "zoe"
+    },
+    {
+     "id": "t6",
+     "start": 657.827,
+     "end": 668.195,
+     "cap": "**Mr Goh:** Trap 6: thinking a longer whisker holds more data (every quarter is **25%**!) — AND comparing two box plots without **Median, IQR, and context**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 669.095,
+   "end": 811.131,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.895,
+     "end": 676.015,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 676.315,
+     "end": 686.768,
+     "cap": "**Slope:** Question 1: A spinner has **P(Red) = 0.35**, **P(Blue) = 0.25**, **P(Green) = 0.15**, rest Yellow. Expected **Yellows** in **200** spins?",
+     "who": "slope"
+    },
+    {
+     "id": "a1",
+     "start": 691.068,
+     "end": 698.172,
+     "cap": "**Slope:** **50 Yellows**! **P(Yellow) = 1 − 0.75 = 0.25**, and **200 × 0.25 = 50**!",
+     "who": "slope"
+    },
+    {
+     "id": "q2",
+     "start": 698.472,
+     "end": 706.216,
+     "cap": "**Quad:** Question 2: Out of **40** club members, **24** play Football, **19** play Tennis, and **8** play **both**. How many play **neither**?",
+     "who": "quad"
+    },
+    {
+     "id": "a2",
+     "start": 710.516,
+     "end": 719.241,
+     "cap": "**Quad:** **5 members**! **16** Football only + **8** both + **11** Tennis only = **35**, so **40 − 35 = 5**!",
+     "who": "quad"
+    },
+    {
+     "id": "q3",
+     "start": 719.541,
+     "end": 731.552,
+     "cap": "**Mr Goh:** Question 3: Find the **estimated mean** for **0–20 (f = 3)**, **20–40 (f = 7)**, **40–60 (f = 6)**, **60–80 (f = 4)**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a3",
+     "start": 735.852,
+     "end": 745.025,
+     "cap": "**Mr Goh:** **41**! Midpoints **10, 30, 50, 70** give **∑fx = 820**; **820 ÷ 20 = 41**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "q4",
+     "start": 745.325,
+     "end": 754.819,
+     "cap": "**Trig:** Question 4: Plant height for **1–10** weeks follows **y = 3x + 10** cm. Estimate height at **6** weeks — interpolation or extrapolation?",
+     "who": "trig"
+    },
+    {
+     "id": "a4",
+     "start": 759.119,
+     "end": 767.353,
+     "cap": "**Trig:** **28 cm** — **interpolation**! **3(6) + 10 = 28**, and **6** lies inside **1–10** weeks!",
+     "who": "trig"
+    },
+    {
+     "id": "q5",
+     "start": 767.653,
+     "end": 778.917,
+     "cap": "**Mr Goh:** Question 5: A box plot has **Min = 12, LQ = 25, Med = 36, UQ = 51, Max = 68**. Find its **IQR**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 783.217,
+     "end": 790.769,
+     "cap": "**Zoe:** **26**! **IQR = UQ − LQ = 51 − 25 = 26** — the spread of the middle **50%**!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 791.069,
+     "end": 796.019,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 796.319,
+     "end": 801.929,
+     "cap": "**Zoe:** Hold on, Mr Goh — if I flip five Heads in a row, surely Tails is overdue on flip six?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 802.229,
+     "end": 809.931,
+     "cap": "**Mr Goh:** Coins have zero memory, Zoe — **P(Tails)** is still **50%**, and yes, you still owe me that fixed grouped mean!",
+     "who": "mr_goh"
+    }
+   ]
+  }
+ ],
+ "total": 811.131
+}

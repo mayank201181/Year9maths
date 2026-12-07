@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Missing Middle Term",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 53.245,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.491,
+     "cap": "Room M5, Singapore. Tuesday morning. Four algebraic emergencies sit on the Year 9 whiteboard.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 7.791,
+     "end": 14.425,
+     "cap": "**Zoe:** What's wrong with **(x − 5)² = x² − 25**? You just square both bits!",
+     "who": "zoe"
+    },
+    {
+     "id": "quad1",
+     "start": 14.725,
+     "end": 24.624,
+     "cap": "**Quad:** Test **x = 10**! **(10 − 5)² = 25**, while **10² − 25 = 75**! You lost the **−10x** middle term!",
+     "who": "quad"
+    },
+    {
+     "id": "trig1",
+     "start": 24.924,
+     "end": 31.089,
+     "cap": "**Trig:** And on the pool path, you added **1 m** only once! Borders wrap **BOTH** sides — that's **plus 2**, not plus 1!",
+     "who": "trig"
+    },
+    {
+     "id": "slope1",
+     "start": 31.389,
+     "end": 40.136,
+     "cap": "**Slope:** Plus you typed **−3²** with no brackets for **−9**, and left **t** on both sides of **y = 4t + mt − 7**!",
+     "who": "slope"
+    },
+    {
+     "id": "goh1",
+     "start": 40.436,
+     "end": 47.796,
+     "cap": "**Mr Goh:** Algebra turns arithmetic patterns into permanent rules. Keep every **sign** and **bracket**, and all four skills click!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 48.096,
+     "end": 51.445,
+     "cap": "**FACTOR FICTION** — Episode 3: The Missing Middle Term.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "title": "Double brackets & special patterns",
+   "short": "Double brackets",
+   "card": true,
+   "start": 53.245,
+   "end": 193.663,
+   "lines": [
+    {
+     "id": "discover",
+     "start": 55.045,
+     "end": 73.541,
+     "cap": "**Mr Goh:** Split **13 × 14** into **(10 + 3)(10 + 4)**: four areas **100, 40, 30, 12** total **182**. Swap **10** for **x**: **(x + 3)(x + 4) = x² + 7x + 12**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "dist",
+     "start": 73.841,
+     "end": 85.852,
+     "cap": "**Quad:** Like **3(x + 5) = 3x + 15**, multiplying two **binomials** (two-term brackets) uses the **distributive law** twice — every term multiplies every term!",
+     "who": "quad"
+    },
+    {
+     "id": "grid",
+     "start": 86.152,
+     "end": 100.573,
+     "cap": "**Mr Goh:** Method 1: the **2 × 2 Area Grid**, safest for minus signs! For **(2x + 3)(x − 4)**, attach each sign: cells **2x²**, **+3x**, **−8x**, and **−12**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "gridcol",
+     "start": 100.873,
+     "end": 111.54,
+     "cap": "**Zoe:** The diagonal cells are **like terms** (same letter and power)! **+3x − 8x = −5x**, giving **2x² − 5x − 12**!",
+     "who": "zoe"
+    },
+    {
+     "id": "foil",
+     "start": 111.84,
+     "end": 128.757,
+     "cap": "**Quad:** Method 2: **FOIL** (First, Outer, Inner, Last)! **(3x − 2)(2x − 5)** gives **6x² − 15x − 4x + 10** — watch **(−2)(−5) = +10** — simplifying to **6x² − 19x + 10**!",
+     "who": "quad"
+    },
+    {
+     "id": "check",
+     "start": 129.057,
+     "end": 138.977,
+     "cap": "**Slope:** Sanity-check at **x = 1**: original **(3 − 2)(2 − 5) = 1 × (−3) = −3**; expanded **6 − 19 + 10 = −3**. Exact match!",
+     "who": "slope"
+    },
+    {
+     "id": "square",
+     "start": 139.277,
+     "end": 161.592,
+     "cap": "**Mr Goh:** Pattern 1, **Perfect Square**: rewrite **(x − 5)²** as **(x − 5)(x − 5) = x² − 10x + 25**! Always **(x ± a)² = x² ± 2ax + a²** — even **48² = (50 − 2)² = 2304**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "dots",
+     "start": 161.892,
+     "end": 177.849,
+     "cap": "**Quad:** Pattern 2, **Difference of Two Squares** (**DOTS**): **(x + a)(x − a) = x² − a²**! So **(2x + 7)(2x − 7) = 4x² − 49**, and **52 × 48 = 2500 − 4 = 2496**!",
+     "who": "quad"
+    },
+    {
+     "id": "subbrk",
+     "start": 178.149,
+     "end": 192.763,
+     "cap": "**Zoe:** Subtracting brackets: **(x + 4)² − (x − 3)(x + 3) = (x² + 8x + 16) − (x² − 9)**. Flip BOTH signs: **8x + 25**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "geometry",
+   "title": "Algebraic area & perimeter",
+   "short": "Geometry",
+   "card": true,
+   "start": 193.663,
+   "end": 293.224,
+   "lines": [
+    {
+     "id": "garden",
+     "start": 195.463,
+     "end": 204.871,
+     "cap": "**Trig:** A garden **(x + 5)** m by **(x + 2)** m holds a patio **x** m by **(x − 1)** m inside. Does the grass still depend on **x²**?",
+     "who": "trig"
+    },
+    {
+     "id": "gardencalc",
+     "start": 205.171,
+     "end": 219.208,
+     "cap": "**Mr Goh:** Garden is **x² + 7x + 10**; patio is **x² − x**. With brackets: **(x² + 7x + 10) − (x² − x) = 8x + 10** — **x²** cancels and **−(−x)** becomes **+x**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "perim",
+     "start": 219.508,
+     "end": 228.553,
+     "cap": "**Trig:** **Perimeter** (distance around the outside) is linear: **P = 2(L + W)**. For an **L-shape**, subtract parallel edges or use the **push-out trick**!",
+     "who": "trig"
+    },
+    {
+     "id": "frame",
+     "start": 228.853,
+     "end": 242.336,
+     "cap": "**Slope:** For shaded areas, **Split and Add** or **Outer minus Inner**: **(2x + 5)(x + 4) − x(x + 1) = (2x² + 13x + 20) − (x² + x) = x² + 12x + 20**!",
+     "who": "slope"
+    },
+    {
+     "id": "pool",
+     "start": 242.636,
+     "end": 256.716,
+     "cap": "**Zoe:** My pool is **(3x + 2)** m by **(x + 1)** m with a **1 m** path all around. Add **1 m** on **BOTH** ends: **L + 2w = 3x + 4** and **H + 2w = x + 3**!",
+     "who": "zoe"
+    },
+    {
+     "id": "poolwork",
+     "start": 257.016,
+     "end": 274.317,
+     "cap": "**Mr Goh:** Outer **3x² + 13x + 12** minus pool **3x² + 5x + 2** gives path **8x + 10 m²** — builders use **(L + 2w)(H + 2w) − LH**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "triangle",
+     "start": 274.617,
+     "end": 292.324,
+     "cap": "**Trig:** Triangle area uses **½**! Base **(2x + 6)** cm, height **(x + 5)** cm: halve first for **(x + 3)(x + 5) = x² + 8x + 15 cm²** (**35** at **x = 2**)!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "title": "Indices, negatives & BIDMAS",
+   "short": "Negatives & powers",
+   "card": true,
+   "start": 293.224,
+   "end": 389.564,
+   "lines": [
+    {
+     "id": "calc",
+     "start": 295.024,
+     "end": 306.971,
+     "cap": "**Slope:** Type **−3²** and **(−3)²**: **−9** vs **+9**! Under **BIDMAS**, **indices** (powers) act BEFORE a minus sign and BEFORE multiplication!",
+     "who": "slope"
+    },
+    {
+     "id": "bake",
+     "start": 307.271,
+     "end": 316.828,
+     "cap": "**Mr Goh:** Golden Rule of **substitution** (replacing letters with numbers): **Bracket Before You Bake!** Swap letters for **()**, then drop negatives in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "at4",
+     "start": 317.128,
+     "end": 333.555,
+     "cap": "**Zoe:** At **x = −4**: **x² = +16** (even → **+**), **x³ = −64** (odd → **−**), **−x² = −16**, **3x² = 48**, and **(3x)² = (−12)² = 144**!",
+     "who": "zoe"
+    },
+    {
+     "id": "pairs",
+     "start": 333.855,
+     "end": 347.572,
+     "cap": "**Quad:** Four pairs at **x = −3**: **x² = 9**, **−x² = −9**, **2x² = 18**, **(2x)² = 36**! A power sticks ONLY to the symbol or bracket right before it!",
+     "who": "quad"
+    },
+    {
+     "id": "fraczero",
+     "start": 347.872,
+     "end": 361.376,
+     "cap": "**Slope:** Fractions & zero: **(−1/2)² = 1/4**, **(−1/2)³ = −1/8**. Any non-zero base to power **0** is **1**: **(−5)⁰ = 1**, while **−5⁰ = −1**!",
+     "who": "slope"
+    },
+    {
+     "id": "quadsub",
+     "start": 361.676,
+     "end": 373.111,
+     "cap": "**Mr Goh:** Evaluate **3x² − 5x − 4** at **x = −2**: **3(−2)² − 5(−2) − 4**. Power gives **4**, multiply gives **12 + 10 − 4 = 18**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "cubesub",
+     "start": 373.411,
+     "end": 388.664,
+     "cap": "**Trig:** At **a = −2, b = 3**, **a³ − 2b² + (ab)² = −8 − 18 + 36 = 10**! Game physics runs **s = ut + ½at²** — one sign slip flies you backwards!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "factorise",
+   "title": "Factorising: HCF, quadratics & DOTS",
+   "short": "Factorising",
+   "card": true,
+   "start": 389.564,
+   "end": 496.272,
+   "lines": [
+    {
+     "id": "hcf",
+     "start": 391.364,
+     "end": 402.052,
+     "cap": "**Quad:** **Factorising** reverses expanding into a **product of factors**. Always take out the **Highest Common Factor** (**HCF**) of numbers AND letters first!",
+     "who": "quad"
+    },
+    {
+     "id": "hcfex",
+     "start": 402.352,
+     "end": 418.907,
+     "cap": "**Mr Goh:** For **12x³y − 18x²y²**, HCF is **6x²y** → **6x²y(2x − 3y)**. On **6x² + 12x**, don't stop at **3(2x² + 4x)** — factorise fully to **6x(x + 2)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "monic",
+     "start": 419.207,
+     "end": 433.543,
+     "cap": "**Quad:** **Monic quadratics** **x² + bx + c** (**x²** **coefficient** is **1**): **(x + 3)(x + 5) = x² + 8x + 15** — sum **b**, product **c**! So **x² + 11x + 24 = (x + 3)(x + 8)**!",
+     "who": "quad"
+    },
+    {
+     "id": "signs",
+     "start": 433.843,
+     "end": 449.139,
+     "cap": "**Zoe:** Sign detective: **c > 0** matches **b**'s sign (**x² ± 7x + 12**); **c < 0** has opposite signs, bigger matches **b**: **x² − 2x − 15 = (x − 5)(x + 3)**!",
+     "who": "zoe"
+    },
+    {
+     "id": "work28",
+     "start": 449.439,
+     "end": 465.417,
+     "cap": "**Mr Goh:** Factorise **x² − 3x − 28**: product **−28**, sum **−3**. Pairs **1, −28** and **2, −14** miss; **4, −7** hits **−3 ✓** → **(x − 7)(x + 4)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "dotsrev",
+     "start": 465.717,
+     "end": 484.213,
+     "cap": "**Quad:** **DOTS** in reverse: **a² − b² = (a + b)(a − b)**! **x² − 49 = (x + 7)(x − 7)**, **9y² − 25 = (3y + 5)(3y − 5)**, **2x² − 18 = 2(x + 3)(x − 3)**!",
+     "who": "quad"
+    },
+    {
+     "id": "sumsq",
+     "start": 484.513,
+     "end": 495.372,
+     "cap": "**Slope:** Careful with **x² + 9**! A **sum** of two squares won't factorise over real numbers — **(x + 3)²** adds **+6x**, and **(x − 3)²** adds **−6x**!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "rearrange",
+   "title": "Rearranging formulae (C–F–D)",
+   "short": "Rearranging",
+   "card": true,
+   "start": 496.272,
+   "end": 583.011,
+   "lines": [
+    {
+     "id": "inverse",
+     "start": 498.072,
+     "end": 508.44,
+     "cap": "**Slope:** To make a letter the **subject** (alone on one side), peel off outer layers using **inverse operations** (**+ ↔ −**, **× ↔ ÷**, **x² ↔ √x**) in reverse BIDMAS!",
+     "who": "slope"
+    },
+    {
+     "id": "fracs",
+     "start": 508.74,
+     "end": 521.625,
+     "cap": "**Mr Goh:** Clear fractions FIRST: **v = (u + at) / 2** → **2v = u + at**. And **v = u + at** rearranges to **t = (v − u) / a**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "roots",
+     "start": 521.925,
+     "end": 537.264,
+     "cap": "**Trig:** Divide BEFORE rooting! **A = πr²** (**r > 0**) → **r² = A / π** → **r = √(A / π)**, NEVER **√A / π**! And **E = ½mv² → v = √(2E / m)**!",
+     "who": "trig"
+    },
+    {
+     "id": "twice",
+     "start": 537.564,
+     "end": 548.188,
+     "cap": "**Zoe:** What if the subject appears **TWICE**, like **y = ax + bx**? Writing **x = (y − bx) / a** fails — **x** is still on BOTH sides!",
+     "who": "zoe"
+    },
+    {
+     "id": "cfd",
+     "start": 548.488,
+     "end": 565.768,
+     "cap": "**Mr Goh:** Use **C–F–D: Collect, Factorise, Divide!** **ax + b = cx + d** → **ax − cx = d − b** → **x(a − c) = d − b** → **x = (d − b) / (a − c)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "workt",
+     "start": 566.068,
+     "end": 582.111,
+     "cap": "**Slope:** Make **t** the subject of **y = 4t + mt − 7**: **y + 7 = t(4 + m)** → **t = (y + 7) / (4 + m)**! At **t = 2, m = 3**: **y = 7**, **14 / 7 = 2 ✓**!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 583.011,
+   "end": 664.717,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 584.811,
+     "end": 590.357,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 algebra exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 590.657,
+     "end": 598.743,
+     "cap": "**Zoe:** **FOIL** (or the 2 × 2 Grid)! **Bracket Before You Bake!** for negative powers! And **C–F–D — Collect, Factorise, Divide**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 599.043,
+     "end": 611.885,
+     "cap": "**Quad:** Trap 1: dropping the middle term — **(x + 5)² = x² + 10x + 25**, NEVER **x² + 25** — and negative × negative = positive: **(−3)(−4) = +12**!",
+     "who": "quad"
+    },
+    {
+     "id": "t2",
+     "start": 612.185,
+     "end": 624.281,
+     "cap": "**Zoe:** Trap 2: skipping protective brackets when subtracting! **(x² + 6x + 8) − (x² − 2x) = 8x + 8**, NOT **4x + 8**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t3",
+     "start": 624.581,
+     "end": 632.837,
+     "cap": "**Trig:** Trap 3: adding a border **w** only once — use **L + 2w** and **H + 2w**! And never forget **½** in triangle area!",
+     "who": "trig"
+    },
+    {
+     "id": "t4",
+     "start": 633.137,
+     "end": 642.161,
+     "cap": "**Slope:** Trap 4: typing **−3²** without brackets (**−9** vs **+9**)! And **2x²** at **x = 3** is **2 × 9 = 18**, NOT **36**!",
+     "who": "slope"
+    },
+    {
+     "id": "t5",
+     "start": 642.461,
+     "end": 651.464,
+     "cap": "**Quad:** Trap 5: stopping after a partial factorisation! Factorise **6x² + 12x** completely to **6x(x + 2)**!",
+     "who": "quad"
+    },
+    {
+     "id": "t6",
+     "start": 651.764,
+     "end": 663.817,
+     "cap": "**Mr Goh:** Trap 6: rooting before dividing (**A = πr² → r = √(A / π)**, NOT **√A / π**), and never leaving the subject on both sides!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 664.717,
+   "end": 775.116,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 666.517,
+     "end": 671.637,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 671.937,
+     "end": 677.825,
+     "cap": "**Quad:** Question 1: Expand and simplify **(2x − 3)(3x + 4)**.",
+     "who": "quad"
+    },
+    {
+     "id": "a1",
+     "start": 682.125,
+     "end": 688.76,
+     "cap": "**Quad:** **6x² − x − 12**! (**6x² + 8x − 9x − 12**)",
+     "who": "quad"
+    },
+    {
+     "id": "q2",
+     "start": 689.06,
+     "end": 698.233,
+     "cap": "**Trig:** Question 2: A photo **(2x + 1)** cm by **(x + 2)** cm has a **1 cm** border all around. What are its outer dimensions?",
+     "who": "trig"
+    },
+    {
+     "id": "a2",
+     "start": 702.533,
+     "end": 708.187,
+     "cap": "**Trig:** **(2x + 3)** cm by **(x + 4)** cm — add **2 cm** to each side!",
+     "who": "trig"
+    },
+    {
+     "id": "q3",
+     "start": 708.487,
+     "end": 713.649,
+     "cap": "**Slope:** Question 3: When **x = −3**, find **2x²** and **(2x)²**.",
+     "who": "slope"
+    },
+    {
+     "id": "a3",
+     "start": 717.949,
+     "end": 722.173,
+     "cap": "**Slope:** **2x² = 18** and **(2x)² = 36**!",
+     "who": "slope"
+    },
+    {
+     "id": "q4",
+     "start": 722.473,
+     "end": 729.748,
+     "cap": "**Mr Goh:** Question 4: Factorise **x² − 5x − 14** and **4x² − 25**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a4",
+     "start": 734.048,
+     "end": 739.744,
+     "cap": "**Quad:** **(x − 7)(x + 2)** and **(2x + 5)(2x − 5)**!",
+     "who": "quad"
+    },
+    {
+     "id": "q5",
+     "start": 740.044,
+     "end": 746.423,
+     "cap": "**Mr Goh:** Question 5: Make **x** the subject of **y = 5x − kx + 3**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 750.723,
+     "end": 757.123,
+     "cap": "**Zoe:** **x = (y − 3) / (5 − k)**! Subtract **3**, factorise, divide!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 757.423,
+     "end": 762.372,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 762.672,
+     "end": 767.088,
+     "cap": "**Zoe:** Hold on — is there EVER a time I'm actually allowed to drop the middle term?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 767.388,
+     "end": 773.916,
+     "cap": "**Quad:** Only in **Difference of Two Squares**, Zoe — when **+ax** and **−ax** politely cancel each other out!",
+     "who": "quad"
+    }
+   ]
+  }
+ ],
+ "total": 775.116
+}

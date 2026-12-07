@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Out of Proportion",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.131,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.237,
+     "cap": "Room M5, Singapore. Friday morning. Four coordinate-geometry blunders flash red on the Year 9 grid board.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 8.537,
+     "end": 15.833,
+     "cap": "**Zoe:** Wait — I reflected across **x = 3** horizontally, and wrote 'Move the shape 4 right and 2 down'! What's wrong?",
+     "who": "zoe"
+    },
+    {
+     "id": "slope1",
+     "start": 16.133,
+     "end": 24.944,
+     "cap": "**Slope:** **x = 3** is a **VERTICAL** line through **(3, 0)** — **y = 3** is horizontal! And write **translation by column vector (4, −2)**!",
+     "who": "slope"
+    },
+    {
+     "id": "trig1",
+     "start": 25.244,
+     "end": 33.009,
+     "cap": "**Trig:** Worse, you wrote 'scale factor **2**' when the shape **shrank** to half size! Scale factor is **image ÷ object = ½**, from **centre C**!",
+     "who": "trig"
+    },
+    {
+     "id": "quad1",
+     "start": 33.309,
+     "end": 42.568,
+     "cap": "**Quad:** And you called **40°, 60°, 80°** triangles **congruent by AAA**! Equal angles prove **similarity** only — clones need matching sides!",
+     "who": "quad"
+    },
+    {
+     "id": "goh1",
+     "start": 42.868,
+     "end": 52.937,
+     "cap": "**Mr Goh:** From 60-fps video games to Escher tiles and cinema projectors, rigid **congruent** moves plus **similar** enlargements unlock geometry!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 53.237,
+     "end": 56.331,
+     "cap": "**FACTOR FICTION** — Episode 7: Out of Proportion.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "reftrans",
+   "title": "Reflections & translations",
+   "short": "Reflect & translate",
+   "card": true,
+   "start": 58.131,
+   "end": 167.208,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 59.931,
+     "end": 72.859,
+     "cap": "**Mr Goh:** Mark **A(2, 5)**. Across vertical mirror **x = 1**, **1** right becomes **1** left at **(0, 5)** — **y** stays fixed! Across diagonal **y = x**, coordinates swap to **(5, 2)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "mirrors",
+     "start": 73.159,
+     "end": 85.639,
+     "cap": "**Slope:** Four mirror rules: **x = a** gives **(2a − x, y)**; **y = b** gives **(x, 2b − y)**; **y = x** swaps to **(y, x)**; **y = −x** swaps and negates to **(−y, −x)**!",
+     "who": "slope"
+    },
+    {
+     "id": "orient",
+     "start": 85.939,
+     "end": 98.248,
+     "cap": "**Trig:** Points sit at equal perpendicular distances across a mirror, flipping **orientation** (clockwise **A → B → C** turns anticlockwise)! Reflecting in **x = 1** then **x = 4** equals one translation **(6, 0)**!",
+     "who": "trig"
+    },
+    {
+     "id": "dbl1",
+     "start": 98.548,
+     "end": 110.367,
+     "cap": "**Quad:** Worked double reflection: reflect **P(4, −1)** in **x = 1**. Keep **y = −1**; **4** is **3** right of **1**, so step **3** left to **1 − 3 = −2** → **P'(−2, −1)**!",
+     "who": "quad"
+    },
+    {
+     "id": "dbl2",
+     "start": 110.667,
+     "end": 125.323,
+     "cap": "**Zoe:** Reflect **P'(−2, −1)** in **y = x**: swap coordinates to **P''(−1, −2)**! Quick check: **Q(3, 5)** in horizontal **y = 2** keeps **x = 3** and drops **3** below **2** to **(3, −1)**!",
+     "who": "zoe"
+    },
+    {
+     "id": "vec",
+     "start": 125.623,
+     "end": 139.191,
+     "cap": "**Mr Goh:** A **translation** slides every vertex identically without turning or flipping! Column vector **(dx, dy)**: **Across the corridor** on top (+ right, − left), **Up or Down the stairs** below (+ up, − down)!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "work1",
+     "start": 139.491,
+     "end": 152.952,
+     "cap": "**Slope:** Shape **A** top vertex **(−2, 3)** slides to Shape **B** top vertex **(4, −1)**. Subtract **Image − Object**: **dx = 4 − (−2) = +6**, **dy = −1 − 3 = −4** → vector **(6, −4)**!",
+     "who": "slope"
+    },
+    {
+     "id": "inv",
+     "start": 153.252,
+     "end": 166.308,
+     "cap": "**Zoe:** Track ONE matching vertex, NEVER the gap between shapes! To slide **B** back to **A**, negate both: **(−6, 4)**! Describe fully: **R–L** (reflection + mirror line) and **T–V** (translation + vector)!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "rotation",
+   "title": "Rotations & the L-arm method",
+   "short": "Rotations",
+   "card": true,
+   "start": 167.208,
+   "end": 265.831,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 169.008,
+     "end": 182.725,
+     "cap": "**Mr Goh:** Pin an **L-shaped arm** at **(0, 0)** going **3** right and **1** up to **A(3, 1)**. Turn **90°** anticlockwise: **3** right swings to **3** up, **1** up swings to **1** left → **A'(−1, 3)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "origin",
+     "start": 183.025,
+     "end": 198.641,
+     "cap": "**Trig:** Rotations move points along circular arcs around a **centre**, preserving size and orientation (congruent!). About **(0, 0)**: **90° ACW** (= **270° CW**) → **(−y, x)**; **90° CW** → **(y, −x)**; **180°** → **(−x, −y)**!",
+     "who": "trig"
+    },
+    {
+     "id": "larm",
+     "start": 198.941,
+     "end": 211.208,
+     "cap": "**Slope:** About ANY centre **C(a, b)**, use the **L-arm vector method**: 1. Vector **C → P** is **(x − a, y − b)**; 2. Rotate that vector via origin rules; 3. Add back onto **C(a, b)**!",
+     "who": "slope"
+    },
+    {
+     "id": "cw1",
+     "start": 211.508,
+     "end": 225.951,
+     "cap": "**Quad:** Worked **90° clockwise**: rotate **A(4, 2)** about **C(1, 1)**. Vector **CA = (4 − 1, 2 − 1) = (3, 1)**. Apply **90° CW** **(dx, dy) → (dy, −dx)** to get **(1, −3)**!",
+     "who": "quad"
+    },
+    {
+     "id": "cw2",
+     "start": 226.251,
+     "end": 238.005,
+     "cap": "**Zoe:** Add **(1, −3)** back onto **C(1, 1)**: **(1 + 1, 1 − 3) = (2, −2)** → **A'(2, −2)**! Always add onto **centre C**, NEVER onto original vertex **A**!",
+     "who": "zoe"
+    },
+    {
+     "id": "half",
+     "start": 238.305,
+     "end": 252.961,
+     "cap": "**Mr Goh:** Worked **180°** turn: rotate **P(5, 4)** about **C(2, 1)**. Vector **(3, 3)** flips to **(−3, −3)** → **P'(−1, −2)**! Midpoint of **P** and **P'** is **(2, 1) = C** — and **180°** needs no direction!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "desc",
+     "start": 253.261,
+     "end": 264.931,
+     "cap": "**Trig:** **3 marks = 3 facts — R–A–D–C**: **Rotation**, **Angle & Direction** (except **180°**), and **Centre (a, b)**! Trace **A → B → C**: same clockwise order = **rotation**; reversed = **reflection**!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "enlarge",
+   "title": "Integer & fractional enlargements",
+   "short": "Enlargements",
+   "card": true,
+   "start": 265.831,
+   "end": 370.811,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 267.631,
+     "end": 283.588,
+     "cap": "**Mr Goh:** Scale a triangle by **k = ½** and it shrinks — yet it's still an **enlargement**! One law rules all: **image vector = k × object vector**: **k > 1** grows, **k = 1** stays congruent, **0 < k < 1** shrinks toward **C**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sf",
+     "start": 283.888,
+     "end": 298.203,
+     "cap": "**Slope:** Compute **k = image length ÷ object length** — NEVER object over image! **A** onto **B** gives **B ÷ A**, while **B** onto **A** gives the reciprocal **A ÷ B**! Angles stay equal and sides stay parallel!",
+     "who": "slope"
+    },
+    {
+     "id": "int1",
+     "start": 298.503,
+     "end": 313.095,
+     "cap": "**Quad:** Integer enlargement: enlarge **A(3, 5)** by **k = 3** from **C(1, 2)**. Vector **CA = (2, 3)**; multiply by **3** → **(6, 9)**; add onto **centre C(1, 2)** → **A'(7, 11)**!",
+     "who": "quad"
+    },
+    {
+     "id": "frac1",
+     "start": 313.395,
+     "end": 328.051,
+     "cap": "**Zoe:** Fractional enlargement: enlarge **B(9, 10)** by **k = ⅓** from **C(3, 1)**. Vector **CB = (6, 9)**; divide by **3** → **(2, 3)**; add onto **centre C(3, 1)** (NOT **B**!) → **B'(5, 4)**!",
+     "who": "zoe"
+    },
+    {
+     "id": "rays",
+     "start": 328.351,
+     "end": 343.305,
+     "cap": "**Mr Goh:** To find a hidden **centre of enlargement**, think **cinema projector**: draw straight **ray lines** through two — ideally three — matching vertex pairs (**A**–**A'**, **B**–**B'**, **C**–**C'**). Where they cross is **centre C**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "area",
+     "start": 343.605,
+     "end": 357.408,
+     "cap": "**Trig:** Think deeper! Enlarge a **4 cm** square by **k = 3**: side triples to **12 cm** and perimeter triples (**16 → 48 cm**), while **area** scales by **3 × 3 = 9** (**16 → 144 cm²**) because both length and width triple!",
+     "who": "trig"
+    },
+    {
+     "id": "desc",
+     "start": 357.708,
+     "end": 369.911,
+     "cap": "**Slope:** Describe fully with **3 facts — E–S–C**: **Enlargement**, **Scale factor k**, **Centre (a, b)**! Rigid moves give **congruent** images; enlargements give **similar** images (congruent only when **k = 1**)!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "congruence",
+   "title": "Proving triangle congruence",
+   "short": "Congruence",
+   "card": true,
+   "start": 370.811,
+   "end": 469.839,
+   "lines": [
+    {
+     "id": "def",
+     "start": 372.611,
+     "end": 385.325,
+     "cap": "**Mr Goh:** Shapes are **congruent** (**≡**) if they have the **exact same shape AND size** — exact clones mapped by rigid moves. For triangles, skip checking all 6 parts: any ONE of **4 valid conditions** proves congruence!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "four",
+     "start": 385.625,
+     "end": 399.001,
+     "cap": "**Trig:** The 4 valid tests: **SSS** (3 equal sides), **SAS** (2 sides + **included angle**), **ASA / AAS** (2 angles + matching side, fixing the third via **180°**), and **RHS** (Right angle, **Hypotenuse**, Side)!",
+     "who": "trig"
+    },
+    {
+     "id": "traps",
+     "start": 399.301,
+     "end": 412.251,
+     "cap": "**Slope:** Two traps that NEVER prove congruence! **AAA** (**40°, 60°, 80°**) proves **similarity** only! And **ASS / SSA** (non-included angle) swings into **two different triangles** unless the angle is **90°**!",
+     "who": "slope"
+    },
+    {
+     "id": "work1",
+     "start": 412.551,
+     "end": 428.423,
+     "cap": "**Quad:** Worked proof: in **△PQR** and **△XYZ**, **PQ = XY = 7 cm**, **∠Q = ∠Y = 90°**, and **PR = XZ = 11 cm**. Spot right angles **∠Q = ∠Y = 90°** (**R**), and look across from **90°**!",
+     "who": "quad"
+    },
+    {
+     "id": "work2",
+     "start": 428.723,
+     "end": 443.379,
+     "cap": "**Zoe:** **PR** and **XZ** (**11 cm**) sit opposite **90°** — the **hypotenuses** (**H**)! Plus **PQ = XY = 7 cm** (**S**). Since **90°** is NOT between **7 cm** and **11 cm**, it's **RHS**, NOT SAS!",
+     "who": "zoe"
+    },
+    {
+     "id": "proof",
+     "start": 443.679,
+     "end": 459.316,
+     "cap": "**Mr Goh:** Proof blueprint: face both triangles the **same way**, list **3 equal facts** with reasons ('common side', 'alternate angles'), and conclude **△PQR ≡ △XYZ** plus the 3-letter condition!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "quick",
+     "start": 459.616,
+     "end": 468.939,
+     "cap": "**Trig:** Quick check: two triangles both have sides **5 cm**, **8 cm**, and **10 cm**. All three side pairs match, locking every angle rigidly — congruent by **SSS**!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "similarity",
+   "title": "Similar shapes & nested triangles",
+   "short": "Similar shapes",
+   "card": true,
+   "start": 469.839,
+   "end": 571.789,
+   "lines": [
+    {
+     "id": "def",
+     "start": 471.639,
+     "end": 485.505,
+     "cap": "**Mr Goh:** Hook: **Congruent = Clones; Similar = Scaled**! Two polygons are **similar** when: **1.** All corresponding **angles are equal**, AND **2.** All corresponding **sides share the same ratio** (constant scale factor **k**)!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "families",
+     "start": 485.805,
+     "end": 500.717,
+     "cap": "**Zoe:** Think deeper! All **circles** and all **regular pentagons** are always similar! All **rectangles**? No! A **2 × 4** rectangle (**1 : 2**) and a **2 × 10** (**1 : 5**) have **90°** corners, yet different side ratios!",
+     "who": "zoe"
+    },
+    {
+     "id": "method",
+     "start": 501.017,
+     "end": 513.22,
+     "cap": "**Slope:** Missing-length steps: 1. Pair sides **opposite equal angles** (watch for rotations or flips!); 2. Find **k = target ÷ known matching side**; 3. Multiply or divide to solve!",
+     "who": "slope"
+    },
+    {
+     "id": "work1",
+     "start": 513.52,
+     "end": 527.835,
+     "cap": "**Quad:** Worked triangles: **△ABC ~ △DEF** with matching angles, **AB = 6 cm**, **BC = 9 cm**, and **DE = 15 cm**. Match **AB** to **DE**: linear scale factor **k = 15 ÷ 6 = 2.5**!",
+     "who": "quad"
+    },
+    {
+     "id": "work2",
+     "start": 528.135,
+     "end": 544.263,
+     "cap": "**Zoe:** Multiply **BC = 9 cm** by **2.5**: **EF = 9 × 2.5 = 22.5 cm**! Same for similar rectangles of lengths **8 cm** and **20 cm** (**k = 2.5**): width **5 cm** scales to **12.5 cm**!",
+     "who": "zoe"
+    },
+    {
+     "id": "nested",
+     "start": 544.563,
+     "end": 560.477,
+     "cap": "**Mr Goh:** **Nested triangles** with a parallel line inside! Small top and **WHOLE** big triangle are similar: top **4 cm** + lower **2 cm** = FULL **6 cm** (**k = 1.5**, base **9 cm**) — NEVER use **2 cm** alone!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "real",
+     "start": 560.777,
+     "end": 570.889,
+     "cap": "**Trig:** An architect's **1 : 50** floor plan is mathematically similar to the real building — every room angle matches identically, and every wall length enlarges by **scale factor 50**!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 571.789,
+   "end": 664.867,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.589,
+     "end": 581.504,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 transformation, congruence, and similarity exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 581.804,
+     "end": 594.241,
+     "cap": "**Zoe:** **R–L · T–V · R–A–D–C · E–S–C** for descriptions! **Across the corridor (top), Up or Down the stairs (bottom)** for vectors! And **Congruent = Clones; Similar = Scaled**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 594.541,
+     "end": 605.613,
+     "cap": "**Slope:** Trap 1: naming **two** transformations ('rotate then translate') when asked for a **single** one — **0 marks**! Never say 'move': write **translation by column vector (4, −2)**!",
+     "who": "slope"
+    },
+    {
+     "id": "t2",
+     "start": 605.913,
+     "end": 617.881,
+     "cap": "**Trig:** Trap 2: drawing **x = 3** sideways or forgetting **y = x** swaps coordinates! **x = 3** is **vertical**, **y = 3** is **horizontal**, and **y = x** maps **(x, y) → (y, x)**!",
+     "who": "trig"
+    },
+    {
+     "id": "t3",
+     "start": 618.181,
+     "end": 628.507,
+     "cap": "**Quad:** Trap 3: dropping **direction** or **centre** on a **90°** rotation — or counting the **gap** between shapes instead of one matching vertex (**Image − Object**)!",
+     "who": "quad"
+    },
+    {
+     "id": "t4",
+     "start": 628.807,
+     "end": 640.092,
+     "cap": "**Zoe:** Trap 4: adding an enlargement vector onto vertex **P** instead of **centre C**, or reversing **A onto B** versus **B onto A** (**k = 2** when it shrank to **½**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 640.392,
+     "end": 653.021,
+     "cap": "**Slope:** Trap 5: claiming **AAA** proves congruence (similarity only!), or calling a non-included angle **SAS** (invalid **ASS** unless **90°** + hypotenuse gives **RHS**)!",
+     "who": "slope"
+    },
+    {
+     "id": "t6",
+     "start": 653.321,
+     "end": 663.967,
+     "cap": "**Mr Goh:** Trap 6: in **nested similar triangles**, using only the lower split segment instead of the **FULL** outer side — and forgetting to check for rotated or flipped shapes!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 664.867,
+   "end": 790.476,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 666.667,
+     "end": 671.787,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 672.087,
+     "end": 678.913,
+     "cap": "**Slope:** Question 1: Reflect **Q(3, 5)** in the horizontal mirror line **y = 2**. Find the image coordinates.",
+     "who": "slope"
+    },
+    {
+     "id": "a1",
+     "start": 683.213,
+     "end": 690.531,
+     "cap": "**Slope:** **(3, −1)**! Across **y = 2**, **x** stays **3**; **5** is **3** above **2**, so **2 − 3 = −1**!",
+     "who": "slope"
+    },
+    {
+     "id": "q2",
+     "start": 690.831,
+     "end": 698.148,
+     "cap": "**Zoe:** Question 2: Translate **(−3, 5)** by the column vector **(7, −2)**. Find the image coordinates.",
+     "who": "zoe"
+    },
+    {
+     "id": "a2",
+     "start": 702.448,
+     "end": 708.848,
+     "cap": "**Zoe:** **(4, 3)**! Add components: **−3 + 7 = 4** and **5 + (−2) = 3**!",
+     "who": "zoe"
+    },
+    {
+     "id": "q3",
+     "start": 709.148,
+     "end": 715.441,
+     "cap": "**Trig:** Question 3: Rotate **B(5, 3)** by **90° anticlockwise** about the origin **(0, 0)**.",
+     "who": "trig"
+    },
+    {
+     "id": "a3",
+     "start": 719.741,
+     "end": 728.211,
+     "cap": "**Trig:** **(−3, 5)**! About **(0, 0)**, **90° ACW** maps **(x, y) → (−y, x)**, sending **(5, 3)** to **(−3, 5)**!",
+     "who": "trig"
+    },
+    {
+     "id": "q4",
+     "start": 728.511,
+     "end": 734.996,
+     "cap": "**Quad:** Question 4: Enlarge **D(10, 6)** by scale factor **½** from centre **C(2, 2)**.",
+     "who": "quad"
+    },
+    {
+     "id": "a4",
+     "start": 739.296,
+     "end": 745.845,
+     "cap": "**Quad:** **(6, 4)**! Vector **CD = (8, 4)**; half is **(4, 2)**; add to **C(2, 2)** → **(6, 4)**!",
+     "who": "quad"
+    },
+    {
+     "id": "q5",
+     "start": 746.145,
+     "end": 755.255,
+     "cap": "**Mr Goh:** Question 5: Two triangles both have angles **40°, 60°, and 80°**, with no sides given. Congruent, or only similar?",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 759.555,
+     "end": 768.216,
+     "cap": "**Mr Goh:** **Only similar!** **AAA** fixes shape, not size — congruence needs **SSS, SAS, ASA, or RHS**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "outro",
+     "start": 768.516,
+     "end": 773.465,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 773.765,
+     "end": 782.533,
+     "cap": "**Zoe:** Wait, Mr Goh — if I enlarge my square lunchbox by scale factor **3**, do I get **3** times more sandwich area or **9** times more?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 782.833,
+     "end": 789.276,
+     "cap": "**Mr Goh:** Nine times the area, Zoe — just measure from the **centre of enlargement**, not from the canteen queue!",
+     "who": "mr_goh"
+    }
+   ]
+  }
+ ],
+ "total": 790.476
+}

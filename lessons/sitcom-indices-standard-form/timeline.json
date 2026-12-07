@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Power Trip",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 54.207,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.083,
+     "cap": "Room M5, Singapore. Zoe Tan is forty centimetres past the edge of the whiteboard.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 6.383,
+     "end": 16.068,
+     "cap": "**Zoe:** Six more zeros! The Sun weighs **2 × 10³⁰ kg** — thirty zeros — and a virus is **3 × 10⁻⁸ m** wide!",
+     "who": "zoe"
+    },
+    {
+     "id": "goh1",
+     "start": 16.368,
+     "end": 23.515,
+     "cap": "**Mr Goh:** Put down the dying marker, Zoe. Scientists skip rows of zeros using **powers**, also called **indices**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "quad1",
+     "start": 23.815,
+     "end": 31.367,
+     "cap": "**Quad:** My episode! I wear x squared on my forehead. Watch: **(3x²)³ = 3x⁶**. Easy!",
+     "who": "quad"
+    },
+    {
+     "id": "slope1",
+     "start": 31.667,
+     "end": 39.24,
+     "cap": "**Slope:** WRONG! You forgot to cube the three! Three cubed is 27, so **(3x²)³ = 27x⁶**!",
+     "who": "slope"
+    },
+    {
+     "id": "trig1",
+     "start": 39.54,
+     "end": 44.084,
+     "cap": "**Trig:** Today: **index laws**, **zero and negative powers**, **change of base**, and **standard form**.",
+     "who": "trig"
+    },
+    {
+     "id": "goh2",
+     "start": 44.384,
+     "end": 49.269,
+     "cap": "**Mr Goh:** Every rule clicks once you see an index simply counts **repeated factors**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 49.569,
+     "end": 52.407,
+     "cap": "**FACTOR FICTION** — Episode 2: The Power Trip.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "laws",
+   "title": "Index laws & coefficients",
+   "short": "Index laws",
+   "card": true,
+   "start": 54.207,
+   "end": 151.252,
+   "lines": [
+    {
+     "id": "def",
+     "start": 56.007,
+     "end": 62.3,
+     "cap": "**Mr Goh:** In **2³**, **2** is the **base** and **3** is the **index** — or **exponent** — counting repeated factors.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "mul",
+     "start": 62.6,
+     "end": 74.824,
+     "cap": "**Trig:** **2³ × 2⁴** is three 2s times four 2s — **2⁷**, NOT 4⁷! When bases match, multiplying **adds** indices: **aᵐ × aⁿ = aᵐ⁺ⁿ**.",
+     "who": "trig"
+    },
+    {
+     "id": "div",
+     "start": 75.124,
+     "end": 87.241,
+     "cap": "**Trig:** Dividing cancels factors! **y⁹ ÷ y² = y⁷**. Same base divided **subtracts** indices: **aᵐ ÷ aⁿ = aᵐ⁻ⁿ**.",
+     "who": "trig"
+    },
+    {
+     "id": "pow",
+     "start": 87.541,
+     "end": 98.037,
+     "cap": "**Zoe:** **(2³)⁴** is four groups of three 2s — **2¹²**! Power of a power **multiplies** indices: **(aᵐ)ⁿ = aᵐⁿ**.",
+     "who": "zoe"
+    },
+    {
+     "id": "coeff",
+     "start": 98.337,
+     "end": 110.476,
+     "cap": "**Slope:** Power of a product, **(ab)ⁿ = aⁿbⁿ**, hits the **coefficient** — the front number — as well! **(3x⁴y²)³ = 27x¹²y⁶**.",
+     "who": "slope"
+    },
+    {
+     "id": "multi",
+     "start": 110.776,
+     "end": 127.992,
+     "cap": "**Mr Goh:** Do numbers and letters separately: **4x³y² × 5x²y⁵ = 20x⁵y⁷**; and **18a⁶b³ ÷ 6a²b = 3a⁴b²**, since lone **b = b¹**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "work",
+     "start": 128.292,
+     "end": 138.532,
+     "cap": "**Zoe:** Tidy the top first! **(8m⁵ × 3m²) / 6m⁴ = 24m⁷ / 6m⁴ = 4m³**!",
+     "who": "zoe"
+    },
+    {
+     "id": "same",
+     "start": 138.832,
+     "end": 150.352,
+     "cap": "**Slope:** **MAD – SPM** (Multiply Add, Divide Subtract, Power Multiply) — **SAME BASE ONLY**! Never merge **2³ × 3⁴**, and **2⁵ + 2⁵ = 2⁶**!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "zeroneg",
+   "title": "Zero & negative indices",
+   "short": "Zero & negative",
+   "card": true,
+   "start": 151.252,
+   "end": 228.265,
+   "lines": [
+    {
+     "id": "stair",
+     "start": 153.052,
+     "end": 159.26,
+     "cap": "**Trig:** Step down base 2: **2⁴ = 16, 2³ = 8, 2² = 4, 2¹ = 2**. Each step divides by 2, so **2⁰ = 1**!",
+     "who": "trig"
+    },
+    {
+     "id": "proof",
+     "start": 159.56,
+     "end": 170.909,
+     "cap": "**Mr Goh:** Division agrees: **a³ ÷ a³ = a⁰ = 1** for any non-zero base — so **7⁰ = 1**, **(−5)⁰ = 1**, and **(3x)⁰ = 1**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "brack",
+     "start": 171.209,
+     "end": 179.764,
+     "cap": "**Zoe:** Watch brackets! In **5x⁰**, only **x** has power 0, so **5 × 1 = 5** — whereas **(5x)⁰ = 1**!",
+     "who": "zoe"
+    },
+    {
+     "id": "neg",
+     "start": 180.064,
+     "end": 189.515,
+     "cap": "**Trig:** Keep halving past zero: **2⁻¹ = 1/2**, **2⁻² = 1/4**, **2⁻³ = 1/8**. In general, **a⁻ⁿ = 1 / aⁿ**!",
+     "who": "trig"
+    },
+    {
+     "id": "flip",
+     "start": 189.815,
+     "end": 200.097,
+     "cap": "**Slope:** A negative index means the **reciprocal** — one over the positive power — NEVER negative! **2⁻³ = 1/8**, not −8. **Negative Power Flips, Never Minus**!",
+     "who": "slope"
+    },
+    {
+     "id": "frac",
+     "start": 200.397,
+     "end": 211.128,
+     "cap": "**Quad:** Flip a fraction base instantly: **(a/b)⁻ⁿ = (b/a)ⁿ**. So **(2/5)⁻² = (5/2)² = 25/4**!",
+     "who": "quad"
+    },
+    {
+     "id": "work",
+     "start": 211.428,
+     "end": 217.657,
+     "cap": "**Mr Goh:** Evaluate **4⁰ + 3⁻²**: **4⁰ = 1** and **3⁻² = 1/9**, so **9/9 + 1/9 = 10/9**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "bonus",
+     "start": 217.957,
+     "end": 227.365,
+     "cap": "**Zoe:** And **(1/2)⁻³ + (−2)³**! Negative power flips to **+8**; negative base cubes to **−8**. Total: **0**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "title": "Change of base & index equations",
+   "short": "Change of base",
+   "card": true,
+   "start": 228.265,
+   "end": 305.257,
+   "lines": [
+    {
+     "id": "idea",
+     "start": 230.065,
+     "end": 237.297,
+     "cap": "**Quad:** How do I solve **4ˣ × 8² = 16³**? Four, eight, and sixteen have different bases!",
+     "who": "quad"
+    },
+    {
+     "id": "fam",
+     "start": 237.597,
+     "end": 249.715,
+     "cap": "**Mr Goh:** They share one **prime base** family! Memorise **Base 2** up to **2⁶ = 64** (binary: **2¹⁰ = 1,024**), **Base 3** up to **3⁴ = 81**, and **Base 5** up to **5⁴ = 625**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "brack",
+     "start": 250.015,
+     "end": 259.657,
+     "cap": "**Slope:** Bracket every swap! **8⁴ = (2³)⁴ = 2¹²**, and **8ˣ = (2³)ˣ = 2³ˣ** — multiply powers, NEVER 2³⁺ˣ!",
+     "who": "slope"
+    },
+    {
+     "id": "recip",
+     "start": 259.957,
+     "end": 268.299,
+     "cap": "**Trig:** Turn fractions into negative prime powers right away: **1/4 = 2⁻²** and **1/27 = 3⁻³**.",
+     "who": "trig"
+    },
+    {
+     "id": "eq1",
+     "start": 268.599,
+     "end": 279.287,
+     "cap": "**Zoe:** Solve **4ˣ × 8² = 16³**! Swap to base **2** in brackets: **(2²)ˣ × (2³)² = (2⁴)³**.",
+     "who": "zoe"
+    },
+    {
+     "id": "eq2",
+     "start": 279.587,
+     "end": 289.037,
+     "cap": "**Zoe:** Multiply powers: **2²ˣ × 2⁶ = 2¹²**. Add on the left: **2²ˣ⁺⁶ = 2¹²**!",
+     "who": "zoe"
+    },
+    {
+     "id": "eq3",
+     "start": 289.337,
+     "end": 297.273,
+     "cap": "**Mr Goh:** Same base means equal exponents: **2x + 6 = 12** → **2x = 6** → **x = 3**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "check",
+     "start": 297.573,
+     "end": 304.357,
+     "cap": "**Trig:** Base-3 check: **9⁴ × 27² = (3²)⁴ × (3³)² = 3⁸ × 3⁶ = 3¹⁴**!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "standard",
+   "title": "Standard form: large, small & ordering",
+   "short": "Standard form",
+   "card": true,
+   "start": 305.257,
+   "end": 410.217,
+   "lines": [
+    {
+     "id": "hook",
+     "start": 307.057,
+     "end": 318.684,
+     "cap": "Earth is **150,000,000 km** from the Sun (**1.5 × 10⁸ km**), and a red blood cell is **0.0000075 m** wide (**7.5 × 10⁻⁶ m**).",
+     "who": "narr"
+    },
+    {
+     "id": "def",
+     "start": 318.984,
+     "end": 333.619,
+     "cap": "**Mr Goh:** **Standard form** (or **scientific notation**) is **A × 10ⁿ**, where **1 ≤ A < 10** and **n** is an **integer** (a whole number). The power **n** shows the **order of magnitude** — and **0** has no standard form.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "audit",
+     "start": 333.919,
+     "end": 349.193,
+     "cap": "**Slope:** Gate check for **1 ≤ A < 10**! **4.7 × 10⁵** passes. **12.5 × 10⁴** → **1.25 × 10⁵**. **0.82 × 10⁻³** → **8.2 × 10⁻⁴**!",
+     "who": "slope"
+    },
+    {
+     "id": "large",
+     "start": 349.493,
+     "end": 360.395,
+     "cap": "**Zoe:** Large numbers (≥ 10) have **n > 0**. In **470,000**, the point hops **5** left to **4.7 × 10⁵** — count jumps, NOT 4 zeros!",
+     "who": "zoe"
+    },
+    {
+     "id": "small",
+     "start": 360.695,
+     "end": 372.727,
+     "cap": "**Trig:** Tiny numbers (0 to 1) have **n < 0**. In **0.00047**, hop **4** right to **4.7 × 10⁻⁴** — all **4** leading zeros, still positive!",
+     "who": "trig"
+    },
+    {
+     "id": "back",
+     "start": 373.027,
+     "end": 379.469,
+     "cap": "**Zoe:** Converting back? For **5.04 × 10⁴**, hop the decimal point **4** right to **50,400**!",
+     "who": "zoe"
+    },
+    {
+     "id": "ord1",
+     "start": 379.769,
+     "end": 393.38,
+     "cap": "**Quad:** Order **3.8 × 10⁻³**, **9.1 × 10⁻⁴**, **4.2 × 10⁻³**, and **1.5 × 10⁻²**. Surely **9.1 × 10⁻⁴** is biggest?",
+     "who": "quad"
+    },
+    {
+     "id": "ord2",
+     "start": 393.68,
+     "end": 409.317,
+     "cap": "**Mr Goh:** Compare **powers of 10 first**! Like temperature, **−4 < −3 < −2**, so **9.1 × 10⁻⁴** is SMALLEST, then **3.8 × 10⁻³**, **4.2 × 10⁻³**, and **1.5 × 10⁻²**.",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "calc",
+   "title": "Calculating in standard form",
+   "short": "Calculating",
+   "card": true,
+   "start": 410.217,
+   "end": 513.919,
+   "lines": [
+    {
+     "id": "mul",
+     "start": 412.017,
+     "end": 424.903,
+     "cap": "**Zoe:** For **(4 × 10⁵) × (6 × 10³)**, multiply fronts (**24**) and add powers (**10⁸**) → **24 × 10⁸**. Wait — 24 is ≥ 10!",
+     "who": "zoe"
+    },
+    {
+     "id": "seesaw",
+     "start": 425.203,
+     "end": 437.576,
+     "cap": "**Trig:** **See-Saw Balance: Front Down → Power Up**! **24 × 10⁸ = 2.4 × 10¹ × 10⁸ = 2.4 × 10⁹** (÷10, +1). And **0.4 × 10⁵ = 4 × 10⁴** (×10, −1)!",
+     "who": "trig"
+    },
+    {
+     "id": "div",
+     "start": 437.876,
+     "end": 454.921,
+     "cap": "**Mr Goh:** Divide fronts, **subtract** powers! Watch double negatives: **10⁴ ÷ 10⁻² = 10⁶**. And **(2 × 10⁵) ÷ (8 × 10²) = 0.25 × 10³ = 2.5 × 10²**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "negadj",
+     "start": 455.221,
+     "end": 466.421,
+     "cap": "**Slope:** Caution on negative powers! **0.4 × 10⁻³ = 4 × 10⁻¹ × 10⁻³ = 4 × 10⁻⁴** — NEVER 10⁻², since **−3 − 1 = −4**!",
+     "who": "slope"
+    },
+    {
+     "id": "chem",
+     "start": 466.721,
+     "end": 479.351,
+     "cap": "One mole holds **6.02 × 10²³** carbon atoms at **1.99 × 10⁻²³ g** each. **10²³ × 10⁻²³ = 10⁰ = 1**, leaving about **12 g**!",
+     "who": "narr"
+    },
+    {
+     "id": "addwarn",
+     "start": 479.651,
+     "end": 485.453,
+     "cap": "**Quad:** So for **3 × 10⁴ + 2 × 10⁵**, I add fronts and powers to get **5 × 10⁹**!",
+     "who": "quad"
+    },
+    {
+     "id": "addmet",
+     "start": 485.753,
+     "end": 500.708,
+     "cap": "**Mr Goh:** NEVER add exponents when adding! **Method A** matches powers: **3.2 × 10⁵ + 0.4 × 10⁵ = 3.6 × 10⁵**. For small powers, **Method B** uses ordinary numbers.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "calckey",
+     "start": 501.008,
+     "end": 513.019,
+     "cap": "**Slope:** On a calculator, press **×10ˣ** (or **EXP**)! Without brackets, **4 × 10^6 ÷ 2 × 10^3** gives **2 × 10⁹** instead of **2 × 10³**.",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 513.919,
+   "end": 595.519,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 515.719,
+     "end": 520.071,
+     "cap": "**Mr Goh:** Before the bell — three memory hooks and six Year 9 exam traps.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 520.371,
+     "end": 528.776,
+     "cap": "**Trig:** **MAD – SPM** (Multiply Add, Divide Subtract, Power Multiply); **Negative Power Flips, Never Minus**; and **See-Saw Balance: Front Down → Power Up**!",
+     "who": "trig"
+    },
+    {
+     "id": "t1",
+     "start": 529.076,
+     "end": 537.609,
+     "cap": "**Quad:** Trap 1: **2³ × 2⁴ = 2⁷** (NOT 4⁷), and **(3x²)² = 9x⁴** — never skip the coefficient!",
+     "who": "quad"
+    },
+    {
+     "id": "t2",
+     "start": 537.909,
+     "end": 548.917,
+     "cap": "**Zoe:** Trap 2: **5⁰ = 1** (never 0), **5x⁰ = 5** vs **(5x)⁰ = 1**, and **2⁻³ = 1/8** (never −8)!",
+     "who": "zoe"
+    },
+    {
+     "id": "t3",
+     "start": 549.217,
+     "end": 557.153,
+     "cap": "**Slope:** Trap 3: bracket base changes! **8ˣ = (2³)ˣ = 2³ˣ**, NEVER 2³⁺ˣ.",
+     "who": "slope"
+    },
+    {
+     "id": "t4",
+     "start": 557.453,
+     "end": 570.339,
+     "cap": "**Zoe:** Trap 4: count jumps, not trailing zeros! **470,000 = 4.7 × 10⁵**, and **0.0004 = 4 × 10⁻⁴** (4 leading zeros)!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 570.639,
+     "end": 584.548,
+     "cap": "**Mr Goh:** Trap 5: compare powers first (**1.2 × 10⁻⁴ > 9.5 × 10⁻⁵**), and watch double negatives: **10⁴ ÷ 10⁻³ = 10⁷**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "t6",
+     "start": 584.848,
+     "end": 594.619,
+     "cap": "**Slope:** Trap 6: **0.4 × 10⁻³ = 4 × 10⁻⁴** (NOT 10⁻²), and **NEVER** add exponents when adding — match powers first!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 595.519,
+   "end": 706.749,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 597.319,
+     "end": 602.119,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 602.419,
+     "end": 606.408,
+     "cap": "**Quad:** Question 1: Simplify **(2a³b)⁴** completely.",
+     "who": "quad"
+    },
+    {
+     "id": "a1",
+     "start": 610.708,
+     "end": 615.039,
+     "cap": "**Slope:** **16a¹²b⁴**! Every factor gets power 4: 2⁴ = 16, (a³)⁴ = a¹², b⁴!",
+     "who": "slope"
+    },
+    {
+     "id": "q2",
+     "start": 615.339,
+     "end": 620.608,
+     "cap": "**Mr Goh:** Question 2: Evaluate **5x⁰** and **(2/3)⁻²**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a2",
+     "start": 624.908,
+     "end": 629.985,
+     "cap": "**Zoe:** **5x⁰ = 5**, and **(2/3)⁻² = (3/2)² = 9/4** — flip first, then square!",
+     "who": "zoe"
+    },
+    {
+     "id": "q3",
+     "start": 630.285,
+     "end": 635.064,
+     "cap": "**Trig:** Question 3: Write **9⁴ × 27²** as a single power of 3.",
+     "who": "trig"
+    },
+    {
+     "id": "a3",
+     "start": 639.364,
+     "end": 643.929,
+     "cap": "**Trig:** **3¹⁴**! (3²)⁴ × (3³)² = 3⁸ × 3⁶ = **3¹⁴**!",
+     "who": "trig"
+    },
+    {
+     "id": "q4",
+     "start": 644.229,
+     "end": 657.883,
+     "cap": "**Mr Goh:** Question 4: Write **0.000 062** in standard form — and which is bigger: **9.5 × 10⁻⁵** or **1.2 × 10⁻⁴**?",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a4",
+     "start": 662.183,
+     "end": 668.348,
+     "cap": "**Zoe:** **6.2 × 10⁻⁵**, and **1.2 × 10⁻⁴** is bigger (**−4 > −5**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "q5",
+     "start": 668.648,
+     "end": 674.813,
+     "cap": "**Slope:** Question 5: Work out **(5 × 10⁴) × (7 × 10⁶)** in standard form.",
+     "who": "slope"
+    },
+    {
+     "id": "a5",
+     "start": 679.113,
+     "end": 686.644,
+     "cap": "**Mr Goh:** **35 × 10¹⁰ = 3.5 × 10¹¹** — front down, power up!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "outro",
+     "start": 686.944,
+     "end": 690.336,
+     "cap": "**Zoe:** Nice work! Head to **Practise** for the Quick check and skill drills!",
+     "who": "zoe"
+    },
+    {
+     "id": "sting1",
+     "start": 690.636,
+     "end": 696.823,
+     "cap": "**Zoe:** Sorry about your dry marker, Mr Goh. Here's a new one — written as **1 × 10⁰** marker!",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 697.123,
+     "end": 705.549,
+     "cap": "**Mr Goh:** Valid standard form, Zoe — **1 ≤ 1 < 10**, integer 0. Cap it before it dries to **10⁻⁶**!",
+     "who": "mr_goh"
+    }
+   ]
+  }
+ ],
+ "total": 706.749
+}

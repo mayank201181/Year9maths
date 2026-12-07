@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Bound to Overflow",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.939,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.109,
+     "cap": "Room M5, Singapore. Wednesday morning. Four 3D-measurement emergencies flash red on the Year 9 board.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 8.409,
+     "end": 18.777,
+     "cap": "**Zoe:** Wait — my pizza slice's crust is **4π cm**, so its perimeter is **4π cm**, right? And **3 m² = 300 cm²**!",
+     "who": "zoe"
+    },
+    {
+     "id": "slope1",
+     "start": 19.077,
+     "end": 29.147,
+     "cap": "**Slope:** Wrong twice! Sector perimeter adds both straight radii: **4π + 24 cm**! And area squares **100**: **3 m² = 30,000 cm²**!",
+     "who": "slope"
+    },
+    {
+     "id": "trig1",
+     "start": 29.447,
+     "end": 35.42,
+     "cap": "**Trig:** Worse, you plugged cone **slant height 10 cm** into volume instead of perpendicular **8 cm** — AND forgot **1/3**!",
+     "who": "trig"
+    },
+    {
+     "id": "quad1",
+     "start": 35.72,
+     "end": 50.013,
+     "cap": "**Quad:** Then for **14 cm** to the nearest cm, you wrote **13.5 ≤ x ≤ 14.49** — skipping **14.499**! Write **13.5 ≤ x < 14.5**!",
+     "who": "quad"
+    },
+    {
+     "id": "goh1",
+     "start": 50.313,
+     "end": 60.489,
+     "cap": "**Mr Goh:** From pizza sectors and soup cans to aquariums and jet bolts, five unifying ideas unlock **sectors**, **3D solids**, **unit powers**, and **bounds**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 60.789,
+     "end": 64.139,
+     "cap": "**FACTOR FICTION** — Episode 9: Bound to Overflow.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sectors",
+   "title": "Circle sectors & perimeters",
+   "short": "Circle sectors",
+   "card": true,
+   "start": 65.939,
+   "end": 179.581,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 67.739,
+     "end": 85.061,
+     "cap": "**Mr Goh:** Cut a **12 cm** radius pizza into **6** equal slices (**60°**, **1/6**). Full **24π** gives crust **4π cm**; full **144π** gives area **24π cm²**; total perimeter adds both cuts: **4π + 24 cm**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "def",
+     "start": 85.361,
+     "end": 101.98,
+     "cap": "**Slope:** A **sector** is a wedge bounded by two radii and an **arc**. Fraction **θ/360** scales both: **Arc = (θ/360) × 2πr** and **Area = (θ/360) × πr²** — halve any **diameter** first!",
+     "who": "slope"
+    },
+    {
+     "id": "perim",
+     "start": 102.28,
+     "end": 113.693,
+     "cap": "**Zoe:** Hook: **ARC + TWO ARMS**! Perimeter is **arc + 2r**. A semicircle (**180°**) has perimeter **πr + 2r**, and a quarter-circle (**90°**) has **½πr + 2r**!",
+     "who": "zoe"
+    },
+    {
+     "id": "formats",
+     "start": 113.993,
+     "end": 127.732,
+     "cap": "**Mr Goh:** For **exact π**, simplify **θ/360** first (**120/360 = 1/3**, **72/360 = 1/5**) and never merge **4π + 12** into **16π**. For decimals, press your calculator's **π** key (not **3.14**) and round last!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "work1a",
+     "start": 128.032,
+     "end": 141.856,
+     "cap": "**Quad:** Worked example: **r = 6 cm**, **θ = 120°**. Fraction **120/360 = 1/3**. Arc **= (1/3) × 2π × 6 = 4π cm**. Area **= (1/3) × π × 6² = 12π cm²**!",
+     "who": "quad"
+    },
+    {
+     "id": "work1b",
+     "start": 142.156,
+     "end": 152.353,
+     "cap": "**Zoe:** Trace the whole slice for perimeter: curved arc **4π** plus both straight **6 cm** radii gives **4π + 12 cm** — leave unlike terms apart!",
+     "who": "zoe"
+    },
+    {
+     "id": "work2",
+     "start": 152.653,
+     "end": 166.584,
+     "cap": "**Trig:** Rounded: **r = 10 cm**, **72°** (**1/5**). Arc **= (1/5) × 20π = 4π ≈ 12.566 cm**. Add **2r = 20**: **P ≈ 32.566 → 32.6 cm** (1 d.p.)!",
+     "who": "trig"
+    },
+    {
+     "id": "world",
+     "start": 166.884,
+     "end": 178.681,
+     "cap": "**Mr Goh:** Cut a sector into razor-thin triangles of height **r** and bases summing to **l** → **A = ½lr**! Engineers use sectors for **windscreen wipers** and **radar sweeps**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "prisms",
+   "title": "Prisms & unrolled cylinders",
+   "short": "Prisms & cylinders",
+   "card": true,
+   "start": 179.581,
+   "end": 278.759,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 181.381,
+     "end": 193.691,
+     "cap": "**Mr Goh:** Peel a soup can's label off flat! It unrolls into a **rectangle** of height **h** and width equal to circumference **2πr** — proving **CSA = 2πrh**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "prism",
+     "start": 193.991,
+     "end": 205.916,
+     "cap": "**Slope:** A **prism** has a uniform **cross-section** — every parallel slice matches. **V = cross-section area × length**, and **Total SA = 2(cross-section area) + (perimeter) × length** (cuboid: **2(lw + lh + wh)**)!",
+     "who": "slope"
+    },
+    {
+     "id": "cyl",
+     "start": 206.216,
+     "end": 220.701,
+     "cap": "**Quad:** A **cylinder** is a circular prism: **V = πr²h** and closed **Total SA = 2πr² + 2πrh**. Watch **open-topped** tanks or glasses: only ONE base, **πr² + 2πrh**!",
+     "who": "quad"
+    },
+    {
+     "id": "tri1",
+     "start": 221.001,
+     "end": 236.596,
+     "cap": "**Trig:** Right-triangular prism: perpendicular legs **6 cm** and **8 cm**, hypotenuse **10 cm**, length **12 cm**. Cross-section **= ½ × 6 × 8 = 24 cm²** (never use **10**!). Volume **= 24 × 12 = 288 cm³**!",
+     "who": "trig"
+    },
+    {
+     "id": "tri2",
+     "start": 236.896,
+     "end": 251.189,
+     "cap": "**Zoe:** Total SA shortcut! Triangle perimeter **= 6 + 8 + 10 = 24 cm**. Two ends plus side rectangles: **2(24) + 24 × 12 = 48 + 288 = 336 cm²**!",
+     "who": "zoe"
+    },
+    {
+     "id": "cyl1",
+     "start": 251.489,
+     "end": 268.855,
+     "cap": "**Mr Goh:** Closed cylinder, **r = 4 cm**, **h = 10 cm**: Volume **= π(4²)(10) = 160π cm³**. Two circles **32π** + curved wall **80π** → **Total SA = 112π cm²**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "world",
+     "start": 269.155,
+     "end": 277.859,
+     "cap": "**Slope:** Factories minimise aluminium **2πr² + 2πrh** for a **330 ml** (**330 cm³**) drink can — and always match all **units** before multiplying!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "cones",
+   "title": "Cones & reverse volume",
+   "short": "Cones & reverse",
+   "card": true,
+   "start": 278.759,
+   "end": 390.46,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 280.559,
+     "end": 292.825,
+     "cap": "**Mr Goh:** Pour water from a hollow cone into a cylinder with the exact same radius **r** and height **h**: it takes **exactly 3** full cones — proving **V = (1/3)πr²h**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "anat",
+     "start": 293.125,
+     "end": 307.419,
+     "cap": "**Trig:** Inside every cone sits a right triangle linking radius **r**, perpendicular height **h** (to the **apex**), and sloping **slant height l**: **l² = r² + h²**! Spot **(3,4,5)**, **(5,12,13)**, **(6,8,10)**!",
+     "who": "trig"
+    },
+    {
+     "id": "hook",
+     "start": 307.719,
+     "end": 324.423,
+     "cap": "**Zoe:** Hook: **High Volume, Slanted Surface**! Perpendicular **h** goes in **(1/3)πr²h**; slant **l** goes in **CSA = πrl** (unrolled sector of radius **l**, arc **2πr**). Solid cones add **πr²**; party hats skip it!",
+     "who": "zoe"
+    },
+    {
+     "id": "cone1",
+     "start": 324.723,
+     "end": 337.011,
+     "cap": "**Quad:** Solid cone: **r = 6 cm**, perpendicular **h = 8 cm**. Volume uses **h**: **V = (1/3) × π × 6² × 8 = (1/3) × 288π = 96π cm³**!",
+     "who": "quad"
+    },
+    {
+     "id": "cone2",
+     "start": 337.311,
+     "end": 349.257,
+     "cap": "**Trig:** For Total SA, find slant height first: **l = √(6² + 8²) = √100 = 10 cm**. Curved **60π** + base **36π** = **96π cm²**!",
+     "who": "trig"
+    },
+    {
+     "id": "revmeth",
+     "start": 349.557,
+     "end": 363.552,
+     "cap": "**Mr Goh:** **Reverse volume**: write the formula, substitute knowns including **V**, and solve as an equation — multiply cone **V** by **3** first, cancel **π**, and take positive **√** for **r**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "revex",
+     "start": 363.852,
+     "end": 376.375,
+     "cap": "**Slope:** Reverse cylinder: **V = 250π cm³**, **h = 10 cm**. Set **10πr² = 250π** → divide by **10π**: **r² = 25** → positive root **r = 5 cm**!",
+     "who": "slope"
+    },
+    {
+     "id": "revchk",
+     "start": 376.675,
+     "end": 389.56,
+     "cap": "**Zoe:** Cuboid check: **V = 360 cm³**, **12 × 5 × h = 360** → **60h = 360** → **h = 6 cm**! Sheet-metal workers roll flat sectors into conical roofs and loudspeakers!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "units",
+   "title": "Area, volume & capacity units",
+   "short": "Unit conversions",
+   "card": true,
+   "start": 390.46,
+   "end": 491.984,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 392.26,
+     "end": 406.681,
+     "cap": "**Mr Goh:** Since **1 m = 100 cm**, a **1 m × 1 m** tile holds **100** rows of **100** squares: **1 m² = 100² = 10,000 cm²**! Stack **100** layers in 3D: **1 m³ = 100³ = 1,000,000 cm³**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hook",
+     "start": 406.981,
+     "end": 422.555,
+     "cap": "**Quad:** Hook: **Power on the Unit = Power on the Factor**! Length **k**, area **k²**, volume **k³**: **1 cm² = 100 mm²**, **1 cm³ = 1,000 mm³**, **1 km² = 1,000,000 m²**, **1 km³ = 10⁹ m³**!",
+     "who": "quad"
+    },
+    {
+     "id": "dir",
+     "start": 422.855,
+     "end": 433.884,
+     "cap": "**Slope:** Bigger unit to smaller (**m² → cm²**) → bigger number (**multiply**); smaller to bigger (**cm³ → m³**) → smaller number (**divide**). Convert mixed lengths **BEFORE** multiplying!",
+     "who": "slope"
+    },
+    {
+     "id": "work1",
+     "start": 434.184,
+     "end": 450.376,
+     "cap": "**Zoe:** Area both ways! (a) **3.4 m² × 10,000 = 34,000 cm²**. (b) **45,000 mm² ÷ 100 = 450 cm²** — square **10** to get **100**!",
+     "who": "zoe"
+    },
+    {
+     "id": "cap",
+     "start": 450.676,
+     "end": 463.753,
+     "cap": "**Trig:** **Capacity bridge**: a tiny **1 cm** cube holds **1 ml** (**1 ml = 1 cm³**), **1 litre = 1,000 cm³**, and **1 m³ = 1,000 litres**!",
+     "who": "trig"
+    },
+    {
+     "id": "work2",
+     "start": 464.053,
+     "end": 477.899,
+     "cap": "**Mr Goh:** Aquarium **60 × 30 × 40 cm**: volume **= 72,000 cm³**. Since **1 litre = 1,000 cm³**, divide by **1,000** → **72 litres**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "work3",
+     "start": 478.199,
+     "end": 491.084,
+     "cap": "**Quad:** And **0.045 m³ × 1,000,000 = 45,000 cm³**! Pool planners use **1 m³ = 1,000 litres** to size pumps and floor loads safely!",
+     "who": "quad"
+    }
+   ]
+  },
+  {
+   "id": "bounds",
+   "title": "Accuracy & error intervals",
+   "short": "Error intervals",
+   "card": true,
+   "start": 491.984,
+   "end": 621.627,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 493.784,
+     "end": 512.429,
+     "cap": "**Mr Goh:** A pencil measures **14 cm** to the nearest cm. **13.5 cm** rounds up to **14** (**lower bound**); **14.4999…** rounds down, while **14.5** jumps to **15** → **13.5 ≤ x < 14.5**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "why",
+     "start": 512.729,
+     "end": 525.657,
+     "cap": "**Slope:** NEVER write **14.49** as the upper bound — **14.499** is larger and STILL rounds to **14**! Filled dot (**≤**) includes **13.5**; open dot (**<**) excludes **14.5**!",
+     "who": "slope"
+    },
+    {
+     "id": "steps",
+     "start": 525.957,
+     "end": 543.344,
+     "cap": "**Trig:** Three steps: **1.** Name **rounding unit u**. **2.** Halve it: nearest **1** → **±0.5**, nearest **10** → **±5**, **1** d.p. → **±0.05**, **2** d.p. → **±0.005**. **3.** Write **LB ≤ x < UB**!",
+     "who": "trig"
+    },
+    {
+     "id": "work1",
+     "start": 543.644,
+     "end": 562.14,
+     "cap": "**Zoe:** Plank **L = 18 cm** (nearest cm): **±0.5** → **17.5 ≤ L < 18.5**. Parcel **m = 4.6 kg** (1 d.p.): **±0.05** → **4.55 ≤ m < 4.65** (LB **4.55 kg**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "work2",
+     "start": 562.44,
+     "end": 578.952,
+     "cap": "**Quad:** Significant figures! **N = 30,000** (1 s.f.): ten-thousands unit **10,000**, half **5,000** → **25,000 ≤ N < 35,000**! Watch **400**: 1 s.f. (**±50**) vs 2 s.f. (**±5**)!",
+     "who": "quad"
+    },
+    {
+     "id": "trunc",
+     "start": 579.252,
+     "end": 595.209,
+     "cap": "**Mr Goh:** Contrast **truncation** (chopping digits without rounding)! A timer showing **6.3 s** truncated to 1 d.p. gives **6.3 ≤ t < 6.4** — never **6.25**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "comb",
+     "start": 595.509,
+     "end": 608.587,
+     "cap": "**Slope:** Combining bounds: **max sum = UB₁ + UB₂**, **min sum = LB₁ + LB₂**, and **max difference = UB₁ − LB₂** (biggest minus smallest)!",
+     "who": "slope"
+    },
+    {
+     "id": "world",
+     "start": 608.887,
+     "end": 620.727,
+     "cap": "**Trig:** Real-world aerospace: CNC jet-engine bolts demand tight error intervals like **12.45 ≤ d < 12.55 mm** — too wide jams; too narrow rattles loose!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 621.627,
+   "end": 701.413,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 623.427,
+     "end": 630.296,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 surface-area, volume, and accuracy traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 630.596,
+     "end": 642.308,
+     "cap": "**Zoe:** **ARC + TWO ARMS** (**l + 2r**)! **High Volume, Slanted Surface** (**⅓πr²h** vs **πrl**)! And **Power on the Unit = Power on the Factor** (**100²**, **100³**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 642.608,
+     "end": 652.272,
+     "cap": "**Slope:** Trap 1: stopping at **arc length** for sector **perimeter** (missing **+ 2r**), forgetting to halve diameter **d**, or merging **6π + 12** into **18π**!",
+     "who": "slope"
+    },
+    {
+     "id": "t2",
+     "start": 652.572,
+     "end": 659.953,
+     "cap": "**Trig:** Trap 2: dropping **½** in triangular cross-sections, or counting TWO lids on an **open-topped** cylinder (**πr² + 2πrh**, not **2πr² + 2πrh**)!",
+     "who": "trig"
+    },
+    {
+     "id": "t3",
+     "start": 660.253,
+     "end": 669.96,
+     "cap": "**Quad:** Trap 3: plugging cone **slant height l** into volume (use perpendicular **h**!), forgetting **1/3**, or omitting base **πr²** on a **solid** cone!",
+     "who": "quad"
+    },
+    {
+     "id": "t4",
+     "start": 670.26,
+     "end": 680.564,
+     "cap": "**Zoe:** Trap 4: converting **m²** by **100** instead of **10,000** (or **m³** instead of **1,000,000**), or mixing metres and centimetres in one formula!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 680.864,
+     "end": 690.379,
+     "cap": "**Slope:** Trap 5: writing **≤ 12.49** or **≤ 12.5** on an error interval! Always write **LB ≤ x < UB** — inclusive **≤**, strict **<**!",
+     "who": "slope"
+    },
+    {
+     "id": "t6",
+     "start": 690.679,
+     "end": 700.513,
+     "cap": "**Mr Goh:** Trap 6: mixing up **truncated** with **rounded** (**6.3 ≤ t < 6.4**), or rounding intermediate values like **r²** or **l** too early!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 701.413,
+   "end": 832.847,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 703.213,
+     "end": 708.333,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 708.633,
+     "end": 715.844,
+     "cap": "**Slope:** Question 1: A sector has radius **9 cm** and angle **80°**. Find its exact **area** in terms of **π**.",
+     "who": "slope"
+    },
+    {
+     "id": "a1",
+     "start": 720.144,
+     "end": 726.693,
+     "cap": "**Slope:** **18π cm²**! **80/360 = 2/9**, and **(2/9) × 81π = 18π cm²**.",
+     "who": "slope"
+    },
+    {
+     "id": "q2",
+     "start": 726.993,
+     "end": 735.676,
+     "cap": "**Quad:** Question 2: A **closed cylinder** has **r = 5 cm** and **h = 7 cm**. Find its exact **total surface area** in terms of **π**.",
+     "who": "quad"
+    },
+    {
+     "id": "a2",
+     "start": 739.976,
+     "end": 747.805,
+     "cap": "**Quad:** **120π cm²**! Two circles **50π** + curved wall **70π** = **120π cm²**.",
+     "who": "quad"
+    },
+    {
+     "id": "q3",
+     "start": 748.105,
+     "end": 756.511,
+     "cap": "**Trig:** Question 3: A **solid cone** has **r = 3 cm** and perpendicular height **h = 4 cm**. Find its exact **total surface area** in terms of **π**.",
+     "who": "trig"
+    },
+    {
+     "id": "a3",
+     "start": 760.811,
+     "end": 767.979,
+     "cap": "**Trig:** **24π cm²**! Slant height **l = 5 cm**; base **9π** + curved **15π** = **24π cm²**!",
+     "who": "trig"
+    },
+    {
+     "id": "q4",
+     "start": 768.279,
+     "end": 774.017,
+     "cap": "**Mr Goh:** Question 4: Convert **2.75 m²** into **cm²**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a4",
+     "start": 778.317,
+     "end": 787.576,
+     "cap": "**Mr Goh:** **27,500 cm²**! **1 m² = 10,000 cm²**, so **2.75 × 10,000 = 27,500 cm²**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "q5",
+     "start": 787.876,
+     "end": 795.321,
+     "cap": "**Zoe:** Question 5: Track length **d = 240 m** to the nearest **10 m**. Write the **error interval** for **d**.",
+     "who": "zoe"
+    },
+    {
+     "id": "a5",
+     "start": 799.621,
+     "end": 805.765,
+     "cap": "**Zoe:** **235 ≤ d < 245**! Half of **10 m** is **5 m**, giving **235** (≤) up to **245** (<)!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 806.065,
+     "end": 811.015,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 811.315,
+     "end": 821.064,
+     "cap": "**Zoe:** Wait, Mr Goh — if my pizza slice is **14 cm** to the nearest cm, can I claim the **14.499 cm** version for extra crust?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 821.364,
+     "end": 831.647,
+     "cap": "**Mr Goh:** Only if you count **arc plus both straight arms**, Zoe — and stay under **14.5 cm**, or it moves to the **15 cm** box!",
+     "who": "mr_goh"
+    }
+   ]
+  }
+ ],
+ "total": 832.847
+}

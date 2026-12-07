@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Crossed Lines",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 53.885,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.003,
+     "cap": "Room M5, Singapore. Wednesday morning. Four linear-graph emergencies flash red on the Year 9 grid board.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 8.303,
+     "end": 15.065,
+     "cap": "**Zoe:** Wait — why is **x = 4** wrong? The **x-axis** is horizontal, so **x = 4** goes sideways, right?",
+     "who": "zoe"
+    },
+    {
+     "id": "slope1",
+     "start": 15.365,
+     "end": 22.96,
+     "cap": "**Slope:** List the points! **(4, 0)**, **(4, 1)**, and **(4, 2)** stack straight UP — **x = 4** is **VERTICAL**!",
+     "who": "slope"
+    },
+    {
+     "id": "quad1",
+     "start": 23.26,
+     "end": 32.327,
+     "cap": "**Quad:** And on **2y = 6x + 5**, you wrote gradient **6** instead of **3** — then turned **1 h 30 min** into **1.3 hours**!",
+     "who": "quad"
+    },
+    {
+     "id": "trig1",
+     "start": 32.627,
+     "end": 40.712,
+     "cap": "**Trig:** Plus you drew a **solid** line for strict **<**, and shaded below **2x − y ≤ 4** without testing **(0, 0)**!",
+     "who": "trig"
+    },
+    {
+     "id": "goh1",
+     "start": 41.012,
+     "end": 48.82,
+     "cap": "**Mr Goh:** Every linear graph comes down to two ideas: **where it starts** and **how steeply it climbs or falls**. Let's uncross them!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 49.12,
+     "end": 52.085,
+     "cap": "**FACTOR FICTION** — Episode 5: Crossed Lines.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "plotting",
+   "title": "Explicit, implicit & HOY–VUX",
+   "short": "Plotting lines",
+   "card": true,
+   "start": 53.885,
+   "end": 152.701,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 55.685,
+     "end": 68.187,
+     "cap": "**Mr Goh:** Plot **2x + 3y = 12** fast! Cover **2x** (**x = 0**): **3y = 12 → (0, 4)**. Cover **3y** (**y = 0**): **2x = 12 → (6, 0)**. Check **(3, 2)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "explicit",
+     "start": 68.487,
+     "end": 78.748,
+     "cap": "**Slope:** An **explicit** equation isolates **y**: **y = mx + c**. Plot at least **three points** — two draw the line, and the third spots any sign slip!",
+     "who": "slope"
+    },
+    {
+     "id": "table",
+     "start": 79.048,
+     "end": 94.429,
+     "cap": "**Zoe:** For **y = 2x − 3**, **x = −1, 0, 2, 4** gives **(−1, −5)**, **(0, −3)**, **(2, 1)**, **(4, 5)**. Test **(5, 7)**: **2(5) − 3 = 7** — on the line!",
+     "who": "zoe"
+    },
+    {
+     "id": "implicit",
+     "start": 94.729,
+     "end": 106.42,
+     "cap": "**Mr Goh:** An **implicit** equation keeps variables together: **ax + by = c**. **Cover-up** gives **y-intercept (0, c/b)** and **x-intercept (c/a, 0)**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "coverex",
+     "start": 106.72,
+     "end": 120.48,
+     "cap": "**Slope:** On **5x − 2y = 20**: **x = 0 → −2y = 20 → (0, −10)**; **y = 0 → 5x = 20 → (4, 0)**. Check **x = 2 → (2, −5)**, dead halfway!",
+     "who": "slope"
+    },
+    {
+     "id": "origin",
+     "start": 120.78,
+     "end": 132.727,
+     "cap": "**Quad:** On **3x − 2y = 0**, both intercepts hit the **origin (0, 0)**! Just pick a clean integer like **x = 2**: **6 − 2y = 0 → (2, 3)**!",
+     "who": "quad"
+    },
+    {
+     "id": "hoyvux",
+     "start": 133.027,
+     "end": 144.163,
+     "cap": "**Trig:** Remember **HOY–VUX**! **H**orizontal has **0** gradient and **y = k** (like **y = 2**); **V**ertical has **U**ndefined gradient and **x = k** (like **x = −2**)!",
+     "who": "trig"
+    },
+    {
+     "id": "listpts",
+     "start": 144.463,
+     "end": 151.801,
+     "cap": "**Zoe:** When in doubt, list two points! For **x = 4**, **(4, 0)** and **(4, 3)** keep **x** fixed at **4** — straight vertical!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "equation",
+   "title": "Finding y = mx + c & parallel lines",
+   "short": "y = mx + c",
+   "card": true,
+   "start": 152.701,
+   "end": 261.009,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 154.501,
+     "end": 165.637,
+     "cap": "**Slope:** Through **(1, 1)** and **(4, 7)**: **run = 3**, **rise = 6**, so **gradient m = 6 / 3 = 2**! Step **1** left from **(1, 1)** to **(0, −1)** → **y = 2x − 1**!",
+     "who": "slope"
+    },
+    {
+     "id": "formula",
+     "start": 165.937,
+     "end": 182.321,
+     "cap": "**Mr Goh:** In **y = mx + c**, **m** is the **gradient** (change in **y** per **+1** in **x**) and **c** is the **y-intercept (0, c)**. **Rise before you Run — Y to the sky**: **m = (y₂ − y₁) / (x₂ − x₁)**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "signs",
+     "start": 182.621,
+     "end": 193.715,
+     "cap": "**Trig:** Left to right: uphill is **m > 0**, downhill is **m < 0**, flat is **m = 0**. Vertical **x = 5** through **(5, 1)** and **(5, 4)** gives **3 / 0** — **undefined**, NOT zero!",
+     "who": "trig"
+    },
+    {
+     "id": "scales",
+     "start": 194.015,
+     "end": 206.772,
+     "cap": "**Quad:** Check **axis scales**: **2** squares of **10 m** over **1** square of **2 s** is **20 / 2 = 10 m/s**, NOT **2**! And in **y = 5 − 3x**, **m = −3** and **c = 5**!",
+     "who": "quad"
+    },
+    {
+     "id": "twopts",
+     "start": 207.072,
+     "end": 225.739,
+     "cap": "**Mr Goh:** Through **(−2, 11)** and **(4, −7)**: **m = (−7 − 11) / (4 − (−2)) = −18 / 6 = −3**. Sub **(4, −7)**: **c = 5**. Check **(−2, 11)**: **11 ✓** → **y = −3x + 5**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "parallel",
+     "start": 226.039,
+     "end": 241.548,
+     "cap": "**Slope:** **Parallel lines** share **identical gradients (m₁ = m₂)**, like **y = 2x − 1 ∥ y = 2x + 3**. Isolate **y** first: **2y = 6x + 5 → y = 3x + 2.5**, so **m = 3**!",
+     "who": "slope"
+    },
+    {
+     "id": "parex",
+     "start": 241.848,
+     "end": 260.109,
+     "cap": "**Zoe:** Parallel to **3x + 2y = 10** through **(4, 1)**: **2y = −3x + 10 → m = −3/2**. Sub **(4, 1)**: **1 = −6 + c → c = 7** → **y = −3/2 x + 7**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "context",
+   "title": "Real-life graphs, rates & break-even",
+   "short": "Real-life graphs",
+   "card": true,
+   "start": 261.009,
+   "end": 358.8,
+   "lines": [
+    {
+     "id": "taxi",
+     "start": 262.809,
+     "end": 276.207,
+     "cap": "**Zoe:** Taxi fare **C = 1.5d + 4** ($ and km): at **d = 0**, you owe **$4** — the fixed **flag-fall charge**! Each extra **1 km** adds **$1.50**!",
+     "who": "zoe"
+    },
+    {
+     "id": "units",
+     "start": 276.507,
+     "end": 288.944,
+     "cap": "**Mr Goh:** Units decode every real graph! **y-intercept c** carries the **vertical unit** (value at **x = 0**); **gradient m** carries **(vertical unit) per (horizontal unit)** — the **rate of change**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "tank",
+     "start": 289.244,
+     "end": 302.748,
+     "cap": "**Slope:** Water tank **V = 180 − 12t** (litres, min): starts at **180 L**, drains at **12 L/min**. Set **V = 0**: **12t = 180 → t = 15 minutes** to empty!",
+     "who": "slope"
+    },
+    {
+     "id": "dist",
+     "start": 303.048,
+     "end": 312.84,
+     "cap": "**Trig:** On a **distance–time graph**, gradient is **speed**! Steeper is faster, **flat horizontal** means **stationary (speed = 0)**, and **negative slope** means **returning**!",
+     "who": "trig"
+    },
+    {
+     "id": "cyclist",
+     "start": 313.14,
+     "end": 331.487,
+     "cap": "**Mr Goh:** Cyclist from **10 km** to **34 km** between **09:00** and **10:30**: change is **24 km**, time is **1.5 hours** (NEVER **1.3**!), so speed is **24 / 1.5 = 16 km/h**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "convert",
+     "start": 331.787,
+     "end": 345.739,
+     "cap": "**Quad:** A **conversion graph** through **(0, 0)** shows **direct proportion (y = kx)**, like **SGD ↔ AUD** — unlike **°F = 1.8°C + 32**, which starts at **32**!",
+     "who": "quad"
+    },
+    {
+     "id": "breakeven",
+     "start": 346.039,
+     "end": 357.9,
+     "cap": "**Slope:** Two tariffs? Their **intersection** is the **break-even point** (same cost): lower start wins before, shallower slope wins after! In exams, ALWAYS state **number AND units**!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "inequal",
+   "title": "Inequality regions & test points",
+   "short": "Inequalities",
+   "card": true,
+   "start": 358.8,
+   "end": 445.775,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 360.6,
+     "end": 371.437,
+     "cap": "**Slope:** Swapping **=** for **<, ≤, >, ≥** turns a 1D line into a 2D **half-plane**! For **y ≥ x**, test **(2, 5)**: **5 ≥ 2 ✓** — keep the side ABOVE a **solid** line!",
+     "who": "slope"
+    },
+    {
+     "id": "fourstep",
+     "start": 371.737,
+     "end": 385.967,
+     "cap": "**Mr Goh:** **4-step method**: Step 1, draw the **boundary** with **=**. Step 2, **solid (───)** for **≤, ≥** (included), **dashed (- - -)** for **<, >** (excluded): **Extra ink = extra ink!**",
+     "who": "mr_goh"
+    },
+    {
+     "id": "testpt",
+     "start": 386.267,
+     "end": 396.891,
+     "cap": "**Zoe:** Step 3, test ONE off-line point — **(0, 0)** is fastest! Since linear values can't switch sign without crossing the line, one test proves the **ENTIRE side**!",
+     "who": "zoe"
+    },
+    {
+     "id": "originline",
+     "start": 397.191,
+     "end": 406.94,
+     "cap": "**Trig:** Boundary through **(0, 0)**, like **y = 2x**? You can't test **(0, 0)** — it's ON the line! Test an easy axis point like **(1, 0)** or **(0, 1)** instead!",
+     "who": "trig"
+    },
+    {
+     "id": "workimp",
+     "start": 407.24,
+     "end": 420.381,
+     "cap": "**Mr Goh:** For **2x + 3y < 10**: **(0, 0) → 0 < 10 ✓** (inside); **(3, 2) → 12 < 10 ✗** (outside). Strict **<** means a **dashed** boundary keeping the **(0, 0)** side!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "negy",
+     "start": 420.681,
+     "end": 435.636,
+     "cap": "**Quad:** Beware **negative y**! On **2x − y ≤ 4**, DON'T guess below! Test **(0, 0)**: **0 ≤ 4 ✓** (ABOVE!). Dividing by **−1** flips the sign to **y ≥ 2x − 4**!",
+     "who": "quad"
+    },
+    {
+     "id": "shadeinst",
+     "start": 435.936,
+     "end": 444.875,
+     "cap": "**Slope:** Step 4, read the **shading instruction** twice! Exams may ask to shade the wanted region, OR shade the **unwanted** parts and leave **R** unshaded!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "regions",
+   "title": "Combined regions R & integer points",
+   "short": "Regions & integers",
+   "card": true,
+   "start": 445.775,
+   "end": 519.927,
+   "lines": [
+    {
+     "id": "simul",
+     "start": 447.575,
+     "end": 459.18,
+     "cap": "**Mr Goh:** With several inequalities, **region R** is the overlap where **ALL** hold at once — just like factories balancing **budget ≤ $500** and **weight ≤ 20 kg**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "trireg",
+     "start": 459.48,
+     "end": 471.427,
+     "cap": "**Slope:** Map **R** for **x ≥ 1**, **y < 4**, and **y ≥ x**: **x = 1** solid (right), **y = 4** dashed (below), **y = x** solid (above) carve out one crisp triangle!",
+     "who": "slope"
+    },
+    {
+     "id": "checkr",
+     "start": 471.727,
+     "end": 484.847,
+     "cap": "**Zoe:** Test **(2, 3)**: **2 ≥ 1 ✓**, **3 < 4 ✓**, **3 ≥ 2 ✓** — inside **R**! But **(2, 4)** sits on the **dashed** line **y = 4**, so **(2, 4)** is **NOT** in **R**!",
+     "who": "zoe"
+    },
+    {
+     "id": "reverse",
+     "start": 485.147,
+     "end": 494.533,
+     "cap": "**Trig:** Describing a shaded region **R**? Find each boundary equation first, check **solid vs dashed**, then plug an interior point of **R** to pick each exact sign!",
+     "who": "trig"
+    },
+    {
+     "id": "integers",
+     "start": 494.833,
+     "end": 507.804,
+     "cap": "**Mr Goh:** Count all **integer** (whole-number) points **(x, y)** inside **x ≥ 1**, **y ≤ 3**, and **y > x**. Since **y ≤ 3** and **y > x**, **x** can only be **1** or **2**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "intlist",
+     "start": 508.104,
+     "end": 519.027,
+     "cap": "**Quad:** At **x = 1**, **1 < y ≤ 3** skips **(1, 1)** on the dashed edge, leaving **(1, 2)** and **(1, 3)**. At **x = 2**, **(2, 3)**. Total: **3 integer points**!",
+     "who": "quad"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 519.927,
+   "end": 602.316,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 521.727,
+     "end": 527.423,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 linear-graph exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 527.723,
+     "end": 538.475,
+     "cap": "**Zoe:** **HOY–VUX** for flat and vertical lines! **Rise before you Run — Y to the sky!** for gradients! And **Extra ink in the sign = extra ink on the line**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 538.775,
+     "end": 548.908,
+     "cap": "**Slope:** Trap 1: swapping subtraction order in **(y₂ − y₁)/(x₂ − x₁)** flips the sign — and in **y = 7 − 2x**, keep the minus: **m = −2**, NOT **+2**!",
+     "who": "slope"
+    },
+    {
+     "id": "t2",
+     "start": 549.208,
+     "end": 560.515,
+     "cap": "**Quad:** Trap 2: reading **m** before isolating **y** (**3y = 6x + 9 → m = 2**, NOT **6**) — and ALWAYS read **axis scales** instead of raw grid squares!",
+     "who": "quad"
+    },
+    {
+     "id": "t3",
+     "start": 560.815,
+     "end": 570.927,
+     "cap": "**Trig:** Trap 3: writing **1 h 30 min** as **1.3 h** instead of **1.5 h** — and writing 'gradient is 4' instead of '**increases by £4 per hour**' with units!",
+     "who": "trig"
+    },
+    {
+     "id": "t4",
+     "start": 571.227,
+     "end": 583.045,
+     "cap": "**Zoe:** Trap 4: calling **x = 4** horizontal! Remember **VUX**: **x = 4** is **vertical** (undefined gradient), while **y = 4** is **horizontal** (**m = 0**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 583.345,
+     "end": 590.748,
+     "cap": "**Slope:** Trap 5: drawing a **solid** line for strict **<** or **>** — or counting an integer point sitting on a **dashed** boundary line!",
+     "who": "slope"
+    },
+    {
+     "id": "t6",
+     "start": 591.048,
+     "end": 601.416,
+     "cap": "**Mr Goh:** Trap 6: guessing below on **2x − y ≤ 4** instead of testing **(0, 0)** — and shading the wanted region when asked to leave **R** unshaded!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 602.316,
+   "end": 724.043,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 604.116,
+     "end": 609.236,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 609.536,
+     "end": 616.107,
+     "cap": "**Slope:** Question 1: Find the **x-intercept** of **3x + 4y = 24** as **(x, y)**.",
+     "who": "slope"
+    },
+    {
+     "id": "a1",
+     "start": 620.407,
+     "end": 625.527,
+     "cap": "**Slope:** **(8, 0)**! Set **y = 0**: **3x = 24**, so **x = 8**.",
+     "who": "slope"
+    },
+    {
+     "id": "q2",
+     "start": 625.827,
+     "end": 630.157,
+     "cap": "**Quad:** Question 2: Find the gradient through **(1, 9)** and **(5, 1)**.",
+     "who": "quad"
+    },
+    {
+     "id": "a2",
+     "start": 634.457,
+     "end": 640.985,
+     "cap": "**Quad:** **m = −2**! **(1 − 9) / (5 − 1) = −8 / 4 = −2**.",
+     "who": "quad"
+    },
+    {
+     "id": "q3",
+     "start": 641.285,
+     "end": 649.413,
+     "cap": "**Mr Goh:** Question 3: Parallel to **y = 5x − 4** through **(2, 13)**. Find its **y-intercept c**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a3",
+     "start": 653.713,
+     "end": 659.985,
+     "cap": "**Mr Goh:** **c = 3**! **m = 5**; **13 = 5(2) + c → c = 3**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "q4",
+     "start": 660.285,
+     "end": 669.437,
+     "cap": "**Trig:** Question 4: A train covers **105 km** in **1 hour 15 minutes**. Find its distance–time gradient in **km/h**.",
+     "who": "trig"
+    },
+    {
+     "id": "a4",
+     "start": 673.737,
+     "end": 680.82,
+     "cap": "**Trig:** **84 km/h**! **1 h 15 min = 1.25 hours**, and **105 / 1.25 = 84**.",
+     "who": "trig"
+    },
+    {
+     "id": "q5",
+     "start": 681.12,
+     "end": 689.76,
+     "cap": "**Mr Goh:** Question 5: How many **integer** points **(x, y)** satisfy **x ≥ 0**, **y ≥ 0**, and **x + y ≤ 2**?",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 694.06,
+     "end": 702.785,
+     "cap": "**Zoe:** **6 integer points**! **(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (2, 0)** — all boundaries are solid!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 703.085,
+     "end": 708.035,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 708.335,
+     "end": 715.439,
+     "cap": "**Zoe:** Hold on, Slope — if **x = 4** has an undefined gradient, are vertical lines banned from Room M5?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 715.739,
+     "end": 722.843,
+     "cap": "**Slope:** Never banned, Zoe — just too steep for **y = mx + c**, so they get their own VIP badge: **x = k**!",
+     "who": "slope"
+    }
+   ]
+  }
+ ],
+ "total": 724.043
+}

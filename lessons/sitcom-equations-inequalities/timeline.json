@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Sign That Flipped",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.36,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.701,
+     "cap": "Room M5, Singapore. Wednesday morning. Four equation alarms flash across the whiteboard.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 7.001,
+     "end": 15.129,
+     "cap": "**Zoe:** For **−3x > 12**, I divided by **−3** and wrote **x > −4**! Why is the alarm ringing?",
+     "who": "zoe"
+    },
+    {
+     "id": "slope1",
+     "start": 15.429,
+     "end": 25.499,
+     "cap": "**Slope:** Test **x = 0**! It is bigger than **−4**, yet **−3(0) = 0**, NOT greater than **12**! Dividing by a negative **flips** to **x < −4**!",
+     "who": "slope"
+    },
+    {
+     "id": "quad1",
+     "start": 25.799,
+     "end": 36.145,
+     "cap": "**Quad:** For **x² = 25**, you wrote ONLY **x = 5** — missing **−5**! And dividing **x² = 5x** by **x** deleted **x = 0**!",
+     "who": "quad"
+    },
+    {
+     "id": "trig1",
+     "start": 36.445,
+     "end": 43.443,
+     "cap": "**Trig:** On **(2x − 3)/4 + 1 = 5**, you multiplied the fraction and **5** by **4**, and skipped **+1**!",
+     "who": "trig"
+    },
+    {
+     "id": "goh1",
+     "start": 43.743,
+     "end": 50.996,
+     "cap": "**Mr Goh:** An equation is a **balance scale**: do the same step to both sides — and master the one rule where inequalities flip!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 51.296,
+     "end": 54.56,
+     "cap": "**FACTOR FICTION** — Episode 4: The Sign That Flipped.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "linear",
+   "title": "Linear equations & fractions",
+   "short": "Linear equations",
+   "card": true,
+   "start": 56.36,
+   "end": 172.755,
+   "lines": [
+    {
+     "id": "scale",
+     "start": 58.16,
+     "end": 70.875,
+     "cap": "**Mr Goh:** A **linear equation** has **x** only to power **1**. Compare two ways to solve **(2x − 3)/4 + 1 = 5**: subtract **1** first, or multiply EVERY term by **4**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "bothways",
+     "start": 71.175,
+     "end": 84.657,
+     "cap": "**Zoe:** Way A: **(2x − 3)/4 = 4 → 2x = 19 → x = 9.5**. Way B: **(2x − 3) + 4 = 20 → x = 9.5** — ONLY if **+1** gets **×4** too!",
+     "who": "zoe"
+    },
+    {
+     "id": "pipeline",
+     "start": 84.957,
+     "end": 98.205,
+     "cap": "**Mr Goh:** Our **5-step pipeline**: clear fractions with the **LCM** (Lowest Common Multiple), expand brackets, subtract the smaller **x**-term so **x** stays positive, collect constants, divide and **check**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "twofrac",
+     "start": 98.505,
+     "end": 113.588,
+     "cap": "**Slope:** Two fractions: **(x + 2)/3 − (x − 1)/4 = 2**. LCM of **3** and **4** is **12**. Multiply EVERY term — including **2** — and bracket numerators: **4(x + 2) − 3(x − 1) = 24**!",
+     "who": "slope"
+    },
+    {
+     "id": "twofrac2",
+     "start": 113.888,
+     "end": 126.219,
+     "cap": "**Zoe:** Watch **−3(x − 1) = −3x + 3**! Expanding gives **4x + 8 − 3x + 3 = 24 → x + 11 = 24 → x = 13**! Check: **15/3 − 12/4 = 5 − 3 = 2 ✓**!",
+     "who": "zoe"
+    },
+    {
+     "id": "negbrk",
+     "start": 126.519,
+     "end": 143.137,
+     "cap": "**Mr Goh:** Unknown on both sides: **5(x − 2) − 2(x − 4) = x + 10**. Expand (**−2 × −4 = +8**) → **3x − 2 = x + 10** → **2x = 12** → **x = 6**! Both sides equal **16 ✓**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "cross",
+     "start": 143.437,
+     "end": 157.112,
+     "cap": "**Trig:** Fractions on both sides: **(2x + 1)/3 = (x + 7)/2**. Multiply by LCM **6**: **2(2x + 1) = 3(x + 7) → 4x + 2 = 3x + 21 → x = 19**! Check: **39/3 = 26/2 = 13 ✓**!",
+     "who": "trig"
+    },
+    {
+     "id": "special",
+     "start": 157.412,
+     "end": 171.855,
+     "cap": "**Quad:** Shortcut: **5(x − 2) = 35** divides by **5** first (**x = 9**)! And **3(x + 2) = 3x + 6** is an **identity** (all **x**), while **3(x + 2) = 3x + 10** has **no solution**!",
+     "who": "quad"
+    }
+   ]
+  },
+  {
+   "id": "quadratics",
+   "title": "Both roots of simple quadratics",
+   "short": "Simple quadratics",
+   "card": true,
+   "start": 172.755,
+   "end": 277.629,
+   "lines": [
+    {
+     "id": "tworoots",
+     "start": 174.555,
+     "end": 188.379,
+     "cap": "**Quad:** A **quadratic equation** has **x²** as its highest power and usually has **TWO solutions**! Both **+5** and **−5** square to **25**, so **(x − 3)² = 25** gives **x = 8** OR **x = −2**!",
+     "who": "quad"
+    },
+    {
+     "id": "direct",
+     "start": 188.679,
+     "end": 203.185,
+     "cap": "**Mr Goh:** Type 1 — **direct square root**: isolate the square FIRST, then write **±√**! **x² = 36** gives **±6**; **x² = 0** gives one root **0**; **x² = −9** has **no real solutions**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "shifted",
+     "start": 203.485,
+     "end": 217.864,
+     "cap": "**Zoe:** Don't expand **2(x + 3)² − 7 = 43**! Add **7** (**50**), divide by **2** for **(x + 3)² = 25**, take **±√**: **x + 3 = ±5**, giving **x = 2** or **x = −8**!",
+     "who": "zoe"
+    },
+    {
+     "id": "zpp",
+     "start": 218.164,
+     "end": 232.031,
+     "cap": "**Quad:** Type 2 — the **Zero-Product Property**: if **A × B = 0**, at least one factor is **0**! So **(x − 4)(x + 7) = 0** gives **x = 4** or **x = −7** — opposite signs to the brackets!",
+     "who": "quad"
+    },
+    {
+     "id": "nodivx",
+     "start": 232.331,
+     "end": 244.704,
+     "cap": "**Mr Goh:** Huge trap on **x² = 5x**! NEVER divide by **x** — that deletes **x = 0**! Rearrange and factorise **x(x − 5) = 0** to keep BOTH **x = 0** and **x = 5**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "makezero",
+     "start": 245.004,
+     "end": 255.713,
+     "cap": "**Slope:** Type 3 — make one side **ZERO** first! On **(x − 2)(x + 1) = 6**, you CANNOT set a bracket to **6**: **2 × 3 = 6** without either factor being **6**!",
+     "who": "slope"
+    },
+    {
+     "id": "factor24",
+     "start": 256.013,
+     "end": 269.731,
+     "cap": "**Quad:** Solve **x² − 2x = 24**: subtract **24** for **x² − 2x − 24 = 0**, factorise **(x − 6)(x + 4) = 0**, giving **x = 6** or **x = −4**! Check **−4**: **16 + 8 = 24 ✓**!",
+     "who": "quad"
+    },
+    {
+     "id": "ball",
+     "start": 270.031,
+     "end": 276.729,
+     "cap": "**Trig:** Real life agrees! A thrown ball hits height **h** twice — once going **up**, and once coming **down**! Always check BOTH roots!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "simultaneous",
+   "title": "Simultaneous equations",
+   "short": "Simultaneous",
+   "card": true,
+   "start": 277.629,
+   "end": 392.061,
+   "lines": [
+    {
+     "id": "cafe",
+     "start": 279.429,
+     "end": 291.312,
+     "cap": "**Trig:** At the school café, **2 coffees + 1 muffin = £7**, while **2 coffees + 3 muffins = £13**. Same coffees — so **2 extra muffins = £6**: **1 muffin = £3**, **1 coffee = £2**!",
+     "who": "trig"
+    },
+    {
+     "id": "whatis",
+     "start": 291.612,
+     "end": 302.257,
+     "cap": "**Mr Goh:** That café shortcut is the **elimination method**! **Simultaneous equations** link two unknowns (**x, y**), and we find the single pair solving BOTH at once.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sssdsa",
+     "start": 302.557,
+     "end": 310.771,
+     "cap": "**Slope:** Line up columns, match a **coefficient** (the multiplier on a letter), then apply **SSS / DSA**: **S**ame **S**igns **S**ubtract; **D**ifferent **S**igns **A**dd!",
+     "who": "slope"
+    },
+    {
+     "id": "elim1",
+     "start": 311.071,
+     "end": 328.052,
+     "cap": "**Mr Goh:** Solve **(1) 3x + 2y = 16** and **(2) 2x − y = 6**. Scale ALL THREE terms of (2) by **2** for **(3) 4x − 2y = 12**. Different signs on **2y** → **ADD**: **7x = 28 → x = 4**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "elim1b",
+     "start": 328.352,
+     "end": 338.805,
+     "cap": "**Zoe:** Never stop at **x**! Sub **x = 4** into (1): **12 + 2y = 16 → y = 2**! Check in the OTHER equation (2): **2(4) − 2 = 6 ✓**!",
+     "who": "zoe"
+    },
+    {
+     "id": "scale2",
+     "start": 339.105,
+     "end": 355.276,
+     "cap": "**Slope:** Scaling BOTH: **(1) 3x + 4y = 22** and **(2) 2x + 3y = 16**. Match **6x**: **6x + 8y = 44** and **6x + 9y = 48**. **Same Signs → SUBTRACT**: **y = 4**, **x = 2**! Check (1): **22 ✓**!",
+     "who": "slope"
+    },
+    {
+     "id": "subst",
+     "start": 355.576,
+     "end": 375.416,
+     "cap": "**Mr Goh:** Method 2 — **substitution** — is quicker when one letter is isolated! For **y = 3x − 5** and **2x + 3y = 18**, sub in brackets: **2x + 3(3x − 5) = 18 → 11x = 33 → x = 3, y = 4**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "negsub",
+     "start": 375.716,
+     "end": 391.161,
+     "cap": "**Zoe:** Watch minus brackets! Subbing **y = 2x − 1** into **5x − y = 13** gives **5x − (2x − 1) = 13 → 3x + 1 = 13 → x = 4, y = 7**! Check: **20 − 7 = 13 ✓**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Equations & intersecting graphs",
+   "short": "Graph links",
+   "card": true,
+   "start": 392.061,
+   "end": 485.095,
+   "lines": [
+    {
+     "id": "cross",
+     "start": 393.861,
+     "end": 405.403,
+     "cap": "**Slope:** Every point on **y = 2x − 1** satisfies it, and every point on **y = 5 − x** satisfies it — so the single point where both lines **CROSS** solves BOTH equations at once!",
+     "who": "slope"
+    },
+    {
+     "id": "solve23",
+     "start": 405.703,
+     "end": 418.78,
+     "cap": "**Mr Goh:** Equate **y = y**: **2x − 1 = 5 − x → 3x = 6 → x = 2**, then **y = 3**. The intersection coordinate is **(2, 3)** — ALWAYS write **x** first, then **y**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "cases",
+     "start": 419.08,
+     "end": 433.416,
+     "cap": "**Slope:** Three cases! **Different gradients** cross once (**1 solution**). **Same gradient, different intercepts** (**y = 2x + 1, y = 2x − 3**) are **parallel** (**no solution**)! **Identical lines** (**2y = 4x + 2**) give **infinitely many**!",
+     "who": "slope"
+    },
+    {
+     "id": "work35",
+     "start": 433.716,
+     "end": 446.751,
+     "cap": "**Zoe:** Intersect **y = 3x − 4** and **y = 11 − 2x**: set **3x − 4 = 11 − 2x → 5x = 15 → x = 3**, **y = 5**! Check: **11 − 6 = 5 ✓** → **(3, 5)**!",
+     "who": "zoe"
+    },
+    {
+     "id": "roots",
+     "start": 447.051,
+     "end": 457.141,
+     "cap": "**Quad:** For a curve **y = f(x)** (an expression in **x**), solutions of **f(x) = 0** are the **x-intercepts** — the **roots** where the curve crosses the **x-axis**!",
+     "who": "quad"
+    },
+    {
+     "id": "horiz",
+     "start": 457.441,
+     "end": 470.433,
+     "cap": "**Mr Goh:** To solve **x² − 3x − 4 = 6** from **y = x² − 3x − 4**, draw the horizontal line **y = 6** and read both **x-values**: **(x − 5)(x + 2) = 0 → x = 5** and **x = −2**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "breakeven",
+     "start": 470.733,
+     "end": 484.195,
+     "cap": "**Trig:** Businesses use intersections for **break-even analysis**: **C = 20 + 0.5n** meets **C = 5 + 1.25n** at **n = 20** (cost **30**), where the cheaper plan switches!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "inequalities",
+   "title": "Inequalities & the flip rule",
+   "short": "Inequalities",
+   "card": true,
+   "start": 485.095,
+   "end": 594.812,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 486.895,
+     "end": 500.335,
+     "cap": "**Mr Goh:** An **inequality** uses **<, >, ≤, or ≥**, giving a whole **range** of answers. Start with **2 < 5** and multiply both sides by **−1** to get **−2** and **−5**. Which is GREATER?",
+     "who": "mr_goh"
+    },
+    {
+     "id": "mirror",
+     "start": 500.635,
+     "end": 512.645,
+     "cap": "**Slope:** On the number line, **−2** sits RIGHT of **−5**, so **−2 > −5**! Multiplying or dividing by a negative reflects the number line across **0** — so the sign **MUST FLIP**!",
+     "who": "slope"
+    },
+    {
+     "id": "circles",
+     "start": 512.945,
+     "end": 526.172,
+     "cap": "**Zoe:** Number-line dots: **open hollow circle ○** for **< or >** (excluded); **closed filled circle ●** for **≤ or ≥** (included)! Hook: **Extra ink on the sign = extra ink in the circle!**",
+     "who": "zoe"
+    },
+    {
+     "id": "doubleline",
+     "start": 526.472,
+     "end": 538.184,
+     "cap": "**Trig:** For **−2 < x ≤ 3**, put ○ at **−2**, ● at **3**, and connect them! Its **integer** (whole-number) solutions are **−1, 0, 1, 2, 3** — **−2** is out, **3** is in!",
+     "who": "trig"
+    },
+    {
+     "id": "rules",
+     "start": 538.484,
+     "end": 549.705,
+     "cap": "**Mr Goh:** Adding, subtracting, or positive scaling keeps the sign; a **negative multiplier FLIPS the mouth**! Keep the inequality symbol on EVERY line — NEVER replace it with **=**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "negwork",
+     "start": 550.005,
+     "end": 566.923,
+     "cap": "**Zoe:** Solve **11 − 4x ≤ 27**: subtract **11** (**−4x ≤ 16**), divide by **−4** and **FLIP** to **x ≥ −4**! Or add **4x** to dodge flipping: **−4 ≤ x**! Test **x = 0**: **11 ≤ 27 ✓**!",
+     "who": "zoe"
+    },
+    {
+     "id": "doublework",
+     "start": 567.223,
+     "end": 579.575,
+     "cap": "**Slope:** Double inequality **−7 < 2n − 3 ≤ 5**: apply each step to ALL THREE parts! Add **3** (**−4 < 2n ≤ 8**), divide by **2** (**−2 < n ≤ 4**). Integers: **−1, 0, 1, 2, 3, 4**!",
+     "who": "slope"
+    },
+    {
+     "id": "real",
+     "start": 579.875,
+     "end": 593.912,
+     "cap": "**Mr Goh:** Engineers set safety limits with inequalities! A lift rated **80n + 150 ≤ 1200** gives **n ≤ 13.125** — max **13 passengers** (**1190 ≤ 1200 ✓**), NEVER **14**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 594.812,
+   "end": 686.631,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 596.612,
+     "end": 601.583,
+     "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 exam traps!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 601.883,
+     "end": 611.845,
+     "cap": "**Zoe:** **SSS / DSA** (Same Signs Subtract, Different Signs Add)! **Extra ink = extra ink!** And **Multiply or divide by minus → flip the mouth!**",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 612.145,
+     "end": 626.225,
+     "cap": "**Trig:** Trap 1: clearing fractions halfway! In **(x + 2)/3 + 1 = 4**, multiply EVERY term by **3** (**x + 2 + 3 = 12 → x = 7**) — and protect minus numerators: **−(x − 4) = −x + 4**!",
+     "who": "trig"
+    },
+    {
+     "id": "t2",
+     "start": 626.525,
+     "end": 637.768,
+     "cap": "**Quad:** Trap 2: dropping a quadratic root! **x² = 16** gives **x = 4** AND **x = −4**! NEVER divide **x² = 5x** by **x** — factorise **x(x − 5) = 0** to keep **x = 0**!",
+     "who": "quad"
+    },
+    {
+     "id": "t3",
+     "start": 638.068,
+     "end": 651.06,
+     "cap": "**Quad:** Trap 3: wrong bracket signs or non-zero RHS! **(x − 3)(x + 5) = 0** gives **x = +3** or **x = −5**, and zero-product ONLY works when one side is **0**!",
+     "who": "quad"
+    },
+    {
+     "id": "t4",
+     "start": 651.36,
+     "end": 661.6,
+     "cap": "**Slope:** Trap 4: simultaneous slips! Scale ALL THREE terms (including the RHS!), ALWAYS find BOTH **x** and **y**, and write graph intersections as **(x, y)** — **x** first!",
+     "who": "slope"
+    },
+    {
+     "id": "t5",
+     "start": 661.9,
+     "end": 673.889,
+     "cap": "**Zoe:** Trap 5: forgetting the negative flip! **−3x > 12** divides by **−3** to **x < −4**, NOT **x > −4** — and keep the inequality sign on every line!",
+     "who": "zoe"
+    },
+    {
+     "id": "t6",
+     "start": 674.189,
+     "end": 685.731,
+     "cap": "**Mr Goh:** Trap 6: circle mix-ups! On **−2 < x ≤ 3**, hollow ○ excludes **−2** while filled ● includes **3** — integers **−1, 0, 1, 2, 3**!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 686.631,
+   "end": 809.275,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 688.431,
+     "end": 693.551,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 693.851,
+     "end": 699.632,
+     "cap": "**Mr Goh:** Question 1: Solve **(3x − 1)/4 = (x + 5)/2**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a1",
+     "start": 703.932,
+     "end": 710.951,
+     "cap": "**Zoe:** **x = 11**! Multiply both sides by **4**: **3x − 1 = 2x + 10 → x = 11**!",
+     "who": "zoe"
+    },
+    {
+     "id": "q2",
+     "start": 711.251,
+     "end": 717.075,
+     "cap": "**Quad:** Question 2: Find BOTH solutions of **3(x − 2)² = 27**.",
+     "who": "quad"
+    },
+    {
+     "id": "a2",
+     "start": 721.375,
+     "end": 728.393,
+     "cap": "**Quad:** **x = 5** or **x = −1**! Divide by **3** for **(x − 2)² = 9**, then **x − 2 = ±3**!",
+     "who": "quad"
+    },
+    {
+     "id": "q3",
+     "start": 728.693,
+     "end": 734.923,
+     "cap": "**Slope:** Question 3: Solve simultaneously: **2x + 3y = 19** and **3x + 2y = 16**.",
+     "who": "slope"
+    },
+    {
+     "id": "a3",
+     "start": 739.223,
+     "end": 749.612,
+     "cap": "**Slope:** **x = 2, y = 5**! Scale to **6x + 9y = 57** and **6x + 4y = 32**; subtract → **5y = 25**!",
+     "who": "slope"
+    },
+    {
+     "id": "q4",
+     "start": 749.912,
+     "end": 755.352,
+     "cap": "**Trig:** Question 4: Where do **y = 4x − 7** and **y = x + 5** intersect?",
+     "who": "trig"
+    },
+    {
+     "id": "a4",
+     "start": 759.652,
+     "end": 764.836,
+     "cap": "**Trig:** **(4, 9)**! Equate **4x − 7 = x + 5 → 3x = 12 → x = 4**, **y = 9**!",
+     "who": "trig"
+    },
+    {
+     "id": "q5",
+     "start": 765.136,
+     "end": 775.717,
+     "cap": "**Mr Goh:** Question 5: Solve **9 − 3x > 24**, and list integers in **−3 ≤ 2n + 1 < 7**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 780.017,
+     "end": 787.271,
+     "cap": "**Zoe:** **x < −5** (divide **−3x > 15** by **−3** and FLIP!) and **−2, −1, 0, 1, 2** (from **−2 ≤ n < 3**)!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 787.571,
+     "end": 792.52,
+     "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 792.82,
+     "end": 800.863,
+     "cap": "**Zoe:** Wait — if dividing by **−3** flips **>** to **<**, why didn't **−3x = 12** flip its equals sign?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 801.163,
+     "end": 808.075,
+     "cap": "**Slope:** Because an equals sign flipped backwards is STILL an equals sign, Zoe — **x = −4** reads the same both ways!",
+     "who": "slope"
+    }
+   ]
+  }
+ ],
+ "total": 809.275
+}

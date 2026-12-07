@@ -1,0 +1,598 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Infinite Loop",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 53.844,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.68,
+     "cap": "Room M5, Year 9 Maths Studio. Monday morning. Three maths disasters have already struck.",
+     "who": "narr"
+    },
+    {
+     "id": "zoe1",
+     "start": 6.98,
+     "end": 14.233,
+     "cap": "**Zoe:** This **£100** jacket rose **20%** in autumn, then dropped **20%** in winter. Back to **£100**, right?",
+     "who": "zoe"
+    },
+    {
+     "id": "slope1",
+     "start": 14.533,
+     "end": 22.725,
+     "cap": "**Slope:** Check the scaling! **100 × 1.2 = £120**, then **120 × 0.8 = £96** — **4% cheaper**!",
+     "who": "slope"
+    },
+    {
+     "id": "trig1",
+     "start": 23.025,
+     "end": 29.127,
+     "cap": "**Trig:** Help! **1/8** stopped at **0.125**, but **1/7** is **0.142857142857…** — I'm stuck in a loop!",
+     "who": "trig"
+    },
+    {
+     "id": "zoe2",
+     "start": 29.427,
+     "end": 35.635,
+     "cap": "**Zoe:** At least algebra's quick! In **(x + 6)/x**, slash both **x**s and get **6**!",
+     "who": "zoe"
+    },
+    {
+     "id": "quad1",
+     "start": 35.935,
+     "end": 42.548,
+     "cap": "**Quad:** DROP THE MARKER! Test **x = 2**: **(2 + 6)/2 = 4**, NOT **6**! Never cancel across **+**!",
+     "who": "quad"
+    },
+    {
+     "id": "goh1",
+     "start": 42.848,
+     "end": 48.693,
+     "cap": "**Mr Goh:** Fractions, decimals, percentages and ratios are four dialects of **proportional scaling**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "title",
+     "start": 48.993,
+     "end": 52.044,
+     "cap": "**FACTOR FICTION** — Episode 1: The Infinite Loop.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "recurring",
+   "title": "Terminating & recurring decimals",
+   "short": "Recurring",
+   "card": true,
+   "start": 53.844,
+   "end": 173.333,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 55.644,
+     "end": 64.369,
+     "cap": "**Mr Goh:** Every simplified fraction **p/q** gives a **terminating decimal** (it stops) or a **recurring decimal** (digits loop forever).",
+     "who": "mr_goh"
+    },
+    {
+     "id": "base10",
+     "start": 64.669,
+     "end": 72.584,
+     "cap": "**Slope:** Base 10 uses **10 = 2 × 5**. Since **8 = 2³**, scale **1/8** by **5³ = 125** → **125/1000 = 0.125**!",
+     "who": "slope"
+    },
+    {
+     "id": "seven",
+     "start": 72.884,
+     "end": 84.511,
+     "cap": "**Trig:** **7** never divides a power of 10! Only **6** non-zero remainders exist, so **1/7** loops — and **3 × 0.333… = 0.999… = 1** exactly!",
+     "who": "trig"
+    },
+    {
+     "id": "test",
+     "start": 84.811,
+     "end": 95.093,
+     "cap": "**Mr Goh:** **Simplify first**, then check the denominator's **prime factorisation** (prime building blocks). **2 and 5 Stay Alive**: only 2s and 5s terminates!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "gate",
+     "start": 95.393,
+     "end": 110.775,
+     "cap": "**Zoe:** **3/40** (**2³ × 5**) = **0.075** stops; **9/15 = 3/5 = 0.6** stops (the 3 cancelled!). **5/12** (**2² × 3**) and **2/11** (**11**) recur!",
+     "who": "zoe"
+    },
+    {
+     "id": "div",
+     "start": 111.075,
+     "end": 126.072,
+     "cap": "**Mr Goh:** Short division for **5/12**: 0 (rem 5), 4 (rem 2), 1 (rem 8), 6 (rem 8 repeats!) → **0.416̇**. And **7/40 = 175/1000 = 0.175**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "dots",
+     "start": 126.372,
+     "end": 140.58,
+     "cap": "**Trig:** **Dot notation** marks ONLY the **first and last digits** of the loop: **0.7̇**, **0.3̇4̇**, **0.1̇42857̇** — and in **0.27̇ = 0.2777…**, only **7** repeats!",
+     "who": "trig"
+    },
+    {
+     "id": "tail",
+     "start": 140.88,
+     "end": 155.365,
+     "cap": "**Quad:** Convert **x = 0.27̇** by cancelling tails! **10x = 2.7777…**, **100x = 27.7777…**. Subtract: **90x = 25** ⇒ **x = 25/90 = 5/18**!",
+     "who": "quad"
+    },
+    {
+     "id": "sanity",
+     "start": 155.665,
+     "end": 172.433,
+     "cap": "**Mr Goh:** Try **0.45̇**: **100x − 10x** gives **90x = 41** → **41/90**. Quick checks: **0.7̇ = 7/9**, **0.2̇3̇ = 23/99** — always simplify!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "multipliers",
+   "title": "Decimal multipliers & compound change",
+   "short": "Multipliers",
+   "card": true,
+   "start": 173.333,
+   "end": 283.755,
+   "lines": [
+    {
+     "id": "jacket",
+     "start": 175.133,
+     "end": 188.723,
+     "cap": "**Slope:** Zoe's **£100** jacket: **+20%** hits **£120**; **−20%** takes **£24** off (not £20!), leaving **£96**. Multipliers: **1.2 × 0.8 = 0.96** (**−4%**).",
+     "who": "slope"
+    },
+    {
+     "id": "build",
+     "start": 189.023,
+     "end": 203.103,
+     "cap": "**Mr Goh:** A **decimal multiplier** turns a % change into one product. From **100% = 1**: increase **r%** → **m = 1 + r/100**; decrease **r%** → **m = 1 − r/100**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "table",
+     "start": 203.403,
+     "end": 217.632,
+     "cap": "**Zoe:** **+18%** → **1.18**; **+4.5%** → **1.045**; **−15%** → **0.85**; **−3.2%** → **0.968**!",
+     "who": "zoe"
+    },
+    {
+     "id": "why",
+     "start": 217.932,
+     "end": 226.465,
+     "cap": "**Quad:** Why? Factorise out **x**: **x + (r/100)x = x(1 + r/100)** — that bracket IS your multiplier!",
+     "who": "quad"
+    },
+    {
+     "id": "zero",
+     "start": 226.765,
+     "end": 236.536,
+     "cap": "**Trig:** Watch single digits! **+5%** is **× 1.05** (NEVER **1.5**, which is +50%!), and **−4%** is **× 0.96** (NEVER **0.6**!).",
+     "who": "trig"
+    },
+    {
+     "id": "comp",
+     "start": 236.836,
+     "end": 250.425,
+     "cap": "**Mr Goh:** **Compound change** repeats **m** for **n** periods: **New = Original × mⁿ**. So **+10%** for **3 yrs** is **1.1³ = 1.331** (**+33.1%**), NOT +30%!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "bike",
+     "start": 250.725,
+     "end": 268.347,
+     "cap": "**Slope:** **Depreciation** (yearly value drop): a **£450** bike losing **12%/yr** for **3 yrs** is **450 × 0.88³ = £306.66**. A **£600** scooter losing **15%/yr** for **2 yrs** is **600 × 0.85² = £433.50**.",
+     "who": "slope"
+    },
+    {
+     "id": "chain",
+     "start": 268.647,
+     "end": 282.855,
+     "cap": "**Zoe:** Consecutive changes? Multiply their multipliers! **+10%** then **−15%** is **1.10 × 0.85 = 0.935** — a **6.5% decrease**!",
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "reverse",
+   "title": "Percentage change & reverse percentages",
+   "short": "Reverse %",
+   "card": true,
+   "start": 283.755,
+   "end": 373.952,
+   "lines": [
+    {
+     "id": "pchange",
+     "start": 285.555,
+     "end": 295.496,
+     "cap": "**Mr Goh:** **Percentage Change = ((New − Original) / Original) × 100%**. Always divide by the **ORIGINAL**, never the new value!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "machine",
+     "start": 295.796,
+     "end": 304.82,
+     "cap": "**Slope:** Given the AFTER value and need the ORIGINAL **100%**? **Reverse percentage!** **Forward Multiply, Back Divide**: **Original = New ÷ m**!",
+     "who": "slope"
+    },
+    {
+     "id": "trap",
+     "start": 305.12,
+     "end": 313.867,
+     "cap": "**Zoe:** In a **15% off** sale, a camera costs **£272**. Why can't I just add **15% of £272** back?",
+     "who": "zoe"
+    },
+    {
+     "id": "camera",
+     "start": 314.167,
+     "end": 330.103,
+     "cap": "**Mr Goh:** That 15% belonged to the unknown **original**! **−15%** leaves **85%** (**m = 0.85**), so **272 ÷ 0.85 = £320**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "check",
+     "start": 330.403,
+     "end": 340.003,
+     "cap": "**Quad:** Check forwards! **15% of £320 = £48**, and **£320 − £48 = £272**. Exact match!",
+     "who": "quad"
+    },
+    {
+     "id": "maya",
+     "start": 340.303,
+     "end": 350.436,
+     "cap": "**Trig:** After a **12% pay rise**, Maya's weekly wage is **£336** (**112%**). Divide: **336 ÷ 1.12 = £300**!",
+     "who": "trig"
+    },
+    {
+     "id": "gst",
+     "start": 350.736,
+     "end": 362.064,
+     "cap": "**Zoe:** Singapore café bill: **$21.80** with **9% GST** is **109%**, so pre-GST is **21.80 ÷ 1.09 = $20.00** — NOT minus 9% of $21.80!",
+     "who": "zoe"
+    },
+    {
+     "id": "undo",
+     "start": 362.364,
+     "end": 373.052,
+     "cap": "**Slope:** Bonus: **+25%** (**× 1.25**) is undone by **÷ 1.25 = × 0.80** — a **20% decrease**, NOT 25%!",
+     "who": "slope"
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "title": "Ratio sharing, bridges & best buys",
+   "short": "Ratio bridges",
+   "card": true,
+   "start": 373.952,
+   "end": 479.639,
+   "lines": [
+    {
+     "id": "onepart",
+     "start": 375.752,
+     "end": 382.899,
+     "cap": "**Mr Goh:** A **ratio** compares quantities in **equal-sized parts**. Your superpower: **find the value of ONE part** first!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "three",
+     "start": 383.199,
+     "end": 393.908,
+     "cap": "**Slope:** Priya and Liam share **4 : 9**. Total **£169** → 13 parts, 1 part = **£13**. Priya's **£52** → 4 parts, 1 part = **£13**!",
+     "who": "slope"
+    },
+    {
+     "id": "diffbar",
+     "start": 394.208,
+     "end": 406.347,
+     "cap": "**Zoe:** **Difference**: Liam gets **£65 more** than Priya! Bar model: **9 − 4 = 5 extra parts** = **£65** ⇒ 1 part = **£13**, total = **13 × £13 = £169**!",
+     "who": "zoe"
+    },
+    {
+     "id": "frac",
+     "start": 406.647,
+     "end": 417.868,
+     "cap": "**Trig:** Traps! In **a : b**, first share is **a/(a + b)** — in **3 : 7**, Alice gets **3/10** (NOT 3/7). Match units first: **40 cm : 2 m = 40 : 200 = 1 : 5**!",
+     "who": "trig"
+    },
+    {
+     "id": "bridge",
+     "start": 418.168,
+     "end": 430.797,
+     "cap": "**Mr Goh:** Link **Ali : Mei = 3 : 5** and **Mei : Ravi = 2 : 7**. Mei's parts are **different sizes**! Scale bridge **Mei** to **LCM(5, 2) = 10**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "bridge2",
+     "start": 431.097,
+     "end": 439.865,
+     "cap": "**Quad:** Scale **3 : 5** by 2 → **6 : 10**, and **2 : 7** by 5 → **10 : 35**. Combined: **Ali : Mei : Ravi = 6 : 10 : 35**!",
+     "who": "quad"
+    },
+    {
+     "id": "punch",
+     "start": 440.165,
+     "end": 453.2,
+     "cap": "**Zoe:** Fruit punch: **apple : mango = 4 : 3**, **mango : lime = 5 : 2**. **LCM(3, 5) = 15** → **20 : 15** and **15 : 6** ⇒ **20 : 15 : 6**!",
+     "who": "zoe"
+    },
+    {
+     "id": "bestbuy",
+     "start": 453.5,
+     "end": 467.324,
+     "cap": "**Slope:** **Best Buy**: find a **unit price** (or **1 : n** ratio)! Cereal: **350 g for £2.45** is **70p/100 g**; **500 g for £3.40** is **68p/100 g** — 500 g wins!",
+     "who": "slope"
+    },
+    {
+     "id": "sweets",
+     "start": 467.624,
+     "end": 478.739,
+     "cap": "**Mr Goh:** Stretch: Sam and Jo share sweets **2 : 3**; Sam gives **4** to Jo → **1 : 4**. Both total **5 parts**, so **1 part = 4** — **20 sweets** total!",
+     "who": "mr_goh"
+    }
+   ]
+  },
+  {
+   "id": "algfrac",
+   "title": "Algebraic fractions: factorise & flip",
+   "short": "Algebraic frac",
+   "card": true,
+   "start": 479.639,
+   "end": 597.848,
+   "lines": [
+    {
+     "id": "illegal",
+     "start": 481.439,
+     "end": 494.644,
+     "cap": "**Quad:** Golden rule: **ONLY cancel common factors, NEVER terms across + or −!** In **6x/x**, x multiplies everything (**x/x = 1**). In **(x + 6)/x**, x is added — hands off!",
+     "who": "quad"
+    },
+    {
+     "id": "mono",
+     "start": 494.944,
+     "end": 508.384,
+     "cap": "**Mr Goh:** **Monomial fraction** (one term top and bottom): divide numbers by **HCF**, subtract powers: **(12x³y)/(18xy²) = 2x²/(3y)**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "fact1",
+     "start": 508.684,
+     "end": 521.164,
+     "cap": "**Quad:** See **+** or **−**? **Factorise BOTH first!** **(3x + 6)/(x² + 2x) = 3(x + 2)/[x(x + 2)]** — cancel **(x + 2)** → **3/x**!",
+     "who": "quad"
+    },
+    {
+     "id": "fact2",
+     "start": 521.464,
+     "end": 538.787,
+     "cap": "**Zoe:** **(3x² + 6x)/(9x + 18) = 3x(x + 2)/[9(x + 2)] = 3x/9 = x/3**! Test **x = 2**: **24/36 = 2/3**!",
+     "who": "zoe"
+    },
+    {
+     "id": "dotsq",
+     "start": 539.087,
+     "end": 556.559,
+     "cap": "**Mr Goh:** **Difference of two squares** (**a² − b² = (a − b)(a + b)**): **(x² − 9)/(2x + 6) = (x − 3)(x + 3)/[2(x + 3)] = (x − 3)/2** — like **(v² − u²)/(v − u) = v + u**!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "one",
+     "start": 556.859,
+     "end": 563.621,
+     "cap": "**Trig:** Keep the hidden **1**! When the whole top cancels, **(x + 2)/[3(x + 2)] = 1/3**, NEVER **3**!",
+     "who": "trig"
+    },
+    {
+     "id": "mult",
+     "start": 563.921,
+     "end": 574.439,
+     "cap": "**Slope:** To **multiply**, cross-cancel factors FIRST, then multiply across: **(4x/3y) × (9y²/10x²) = 6y/(5x)**!",
+     "who": "slope"
+    },
+    {
+     "id": "kcf",
+     "start": 574.739,
+     "end": 584.381,
+     "cap": "**Mr Goh:** To **divide**, multiply by the **reciprocal** (flipped fraction): **Keep** 1st, **Change** ÷ to ×, **Flip** 2nd. NEVER cancel before flipping!",
+     "who": "mr_goh"
+    },
+    {
+     "id": "divex",
+     "start": 584.681,
+     "end": 596.948,
+     "cap": "**Quad:** **(6a²/5b) ÷ (9a/10b²) = (6a²/5b) × (10b²/9a)**. Cancel 6 & 9, 10 & 5, and powers → **4ab/3**!",
+     "who": "quad"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 597.848,
+   "end": 669.485,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 599.648,
+     "end": 603.893,
+     "cap": "**Mr Goh:** Before the bell — three memory hooks and six exam traps to dodge.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "hooks",
+     "start": 604.193,
+     "end": 611.255,
+     "cap": "**Zoe:** **2 and 5 Stay Alive** · **Forward Multiply, Back Divide** · **Factorise Before You Slash — Keep, Change, Flip**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t1",
+     "start": 611.555,
+     "end": 624.589,
+     "cap": "**Trig:** Trap 1: simplify first (**9/15 = 3/5** stops; **25/90 = 5/18**) and check dots (**0.27̇ = 25/90**, **0.2̇7̇ = 27/99**)!",
+     "who": "trig"
+    },
+    {
+     "id": "t2",
+     "start": 624.889,
+     "end": 635.193,
+     "cap": "**Slope:** Trap 2: **+5%** is **× 1.05** (NOT 1.5), and **+10%** for 3 yrs compound is **1.1³ = 1.331** (+33.1%), NOT +30%!",
+     "who": "slope"
+    },
+    {
+     "id": "t3",
+     "start": 635.493,
+     "end": 645.413,
+     "cap": "**Mr Goh:** Trap 3: never divide by the **new** value for % change, or add % onto a sale price! Divide by **Original** or by **m**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "t4",
+     "start": 645.713,
+     "end": 653.5,
+     "cap": "**Zoe:** Trap 4: in **3 : 5**, first share is **3/8** (NOT 3/5), and **40 cm : 2 m = 40 : 200 = 1 : 5**!",
+     "who": "zoe"
+    },
+    {
+     "id": "t5",
+     "start": 653.8,
+     "end": 661.352,
+     "cap": "**Quad:** Trap 5: never cancel across **+** or **−**, or cancel **before** flipping! Factorise first, and flip the **second** fraction!",
+     "who": "quad"
+    },
+    {
+     "id": "t6",
+     "start": 661.652,
+     "end": 668.585,
+     "cap": "**Trig:** Trap 6: never drop the **1** when the top cancels! **(x + 2)/[3(x + 2)] = 1/3**, NOT **3**!",
+     "who": "trig"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 669.485,
+   "end": 782.145,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 671.285,
+     "end": 676.064,
+     "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "zoe"
+    },
+    {
+     "id": "q1",
+     "start": 676.364,
+     "end": 683.041,
+     "cap": "**Mr Goh:** Q1: Does **9/15** terminate or recur — and what fraction is **0.7̇**?",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a1",
+     "start": 687.341,
+     "end": 693.635,
+     "cap": "**Trig:** **Terminates** (**9/15 = 3/5 = 0.6**), and **0.7̇ = 7/9**!",
+     "who": "trig"
+    },
+    {
+     "id": "q2",
+     "start": 693.935,
+     "end": 699.289,
+     "cap": "**Slope:** Q2: Multiplier for **+6%**, and for **−17.5%**?",
+     "who": "slope"
+    },
+    {
+     "id": "a2",
+     "start": 703.589,
+     "end": 706.619,
+     "cap": "**Slope:** **1.06** (106%), and **0.825** (82.5%)!",
+     "who": "slope"
+    },
+    {
+     "id": "q3",
+     "start": 706.919,
+     "end": 714.897,
+     "cap": "**Zoe:** Q3: A Singapore café bill is **$21.80** with **9% GST**. Pre-GST price?",
+     "who": "zoe"
+    },
+    {
+     "id": "a3",
+     "start": 719.197,
+     "end": 726.216,
+     "cap": "**Mr Goh:** **$20.00**! Divide by the multiplier: **21.80 ÷ 1.09 = $20.00**.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "q4",
+     "start": 726.516,
+     "end": 733.108,
+     "cap": "**Quad:** Q4: Combine **a : b = 2 : 5** and **b : c = 3 : 4** into **a : b : c**.",
+     "who": "quad"
+    },
+    {
+     "id": "a4",
+     "start": 737.408,
+     "end": 742.293,
+     "cap": "**Quad:** **6 : 15 : 20**! Match b to **LCM(5, 3) = 15** (×3 and ×5).",
+     "who": "quad"
+    },
+    {
+     "id": "q5",
+     "start": 742.593,
+     "end": 748.396,
+     "cap": "**Mr Goh:** Q5: Simplify **(4x + 12)/(x² + 3x)** fully.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "a5",
+     "start": 752.696,
+     "end": 760.419,
+     "cap": "**Zoe:** **4/x**! Factorise to **4(x + 3)/[x(x + 3)]** and cancel **(x + 3)**!",
+     "who": "zoe"
+    },
+    {
+     "id": "outro",
+     "start": 760.719,
+     "end": 764.644,
+     "cap": "**Mr Goh:** Brilliant! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_goh"
+    },
+    {
+     "id": "sting1",
+     "start": 764.944,
+     "end": 771.984,
+     "cap": "**Zoe:** Hey Quad — I raised this **£100** hoodie **20%**, then took **20% off**. £100, deal?",
+     "who": "zoe"
+    },
+    {
+     "id": "sting2",
+     "start": 772.284,
+     "end": 780.945,
+     "cap": "**Quad:** Here's **£96** (**1.2 × 0.8 = 0.96**). And I'm locking up your red marker!",
+     "who": "quad"
+    }
+   ]
+  }
+ ],
+ "total": 782.145
+}
