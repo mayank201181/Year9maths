@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Infinite Loop",
     "dek": "A recurring decimal traps Trig in a loop, Zoe slashes across a plus sign, and Room M5 tames FDP, multipliers, ratio bridges and algebraic fractions — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "EVtgeGtsX-A"
   },
   "indices-standard-form": {
     "href": "/lessons/sitcom-indices-standard-form.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Power Trip",
     "dek": "Zoe drains a marker writing thirty zeros, Quad forgets to cube a three, and Room M5 tames huge and tiny numbers with index laws, base changes, and standard form — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "I4A7uQ83o4o"
   },
   "algebraic-expressions": {
     "href": "/lessons/sitcom-algebraic-expressions.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Missing Middle Term",
     "dek": "Zoe drops the middle term from a squared bracket, Room M5 unpacks area grids, geometric borders, negative powers, quadratic factorising, and C–F–D rearranging — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "CDzWqeFLFnM"
   },
   "equations-inequalities": {
     "href": "/lessons/sitcom-equations-inequalities.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Sign That Flipped",
     "dek": "Zoe forgets to flip an inequality sign, Room M5 masters fractional linear equations, two-root quadratics, simultaneous equations, intersecting graphs, and inequalities — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "zyXFi6hANnw"
   },
   "linear-graphs": {
     "href": "/lessons/sitcom-linear-graphs.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Crossed Lines",
     "dek": "Zoe draws x = 4 sideways, Room M5 masters cover-up plotting, HOY–VUX, y = mx + c, parallel lines, real-life rates, and inequality regions — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "EVsJZNtaiwk"
   },
   "angles-bearings": {
     "href": "/lessons/sitcom-angles-bearings.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Lost Our Bearings",
     "dek": "Zoe writes Z-angle and sails on bearing 45° with no leading zero, while Room M5 masters parallel lines, polygon angle laws, three-figure bearings, and back bearings — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Yr014kTa2-Q"
   },
   "transformations-similarity": {
     "href": "/lessons/sitcom-transformations-similarity.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Out of Proportion",
     "dek": "Zoe draws x = 3 sideways and calls AAA triangles congruent, while Room M5 masters reflections, translations, rotations, enlargements, congruence, and similarity — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "RlVFLmdiVSk"
   },
   "pythagoras-trigonometry": {
     "href": "/lessons/sitcom-pythagoras-trigonometry.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Right Angle, Wrong Side",
     "dek": "Zoe labels a roof's hypotenuse as adjacent and leaves her calculator in RAD, while Room M5 masters H, O, A, Pythagoras' theorem, SOH CAH TOA, and inverse trig — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "KBumuaUNXWU"
   },
   "surface-area-volume": {
     "href": "/lessons/sitcom-surface-area-volume.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Bound to Overflow",
     "dek": "Zoe drops a pizza slice's straight edges and writes 3 m² = 300 cm², while Room M5 masters circle sectors, prisms, cylinders, cones, unit powers, and error intervals — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-fKYhUxtrzo"
   },
   "probability-statistics": {
     "href": "/lessons/sitcom-probability-statistics.html",
@@ -89,6 +99,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Against the Odds",
     "dek": "Zoe gets a 230-minute mean for a 40-minute race and double-counts a Venn overlap, while Room M5 masters probability, grids, grouped data, scatter plots, cumulative frequency, and box plots — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "VmboP6z3hd4"
   }
 };
