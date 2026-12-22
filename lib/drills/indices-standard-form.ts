@@ -315,7 +315,7 @@ export const drills: Drill[] = [
         }
         return {
           prompt: `Write ${sfExpr(mantStr, exp)} as an ordinary number.`,
-          answer: { type: "number", value: val, allowFraction: false, display: ord },
+          answer: { type: "number", value: val, allowFraction: false, standardForm: false, display: ord },
           hint: `Shift the decimal point ${exp} places to the right.`,
           solution: [`Shifting the decimal point ${exp} places right gives \`${ord}\`.`],
         };
@@ -341,7 +341,7 @@ export const drills: Drill[] = [
         }
         return {
           prompt: `Write ${sfExpr(mantStr, exp)} as an ordinary decimal.`,
-          answer: { type: "number", value: val, allowFraction: false, display: ord },
+          answer: { type: "number", value: val, allowFraction: false, standardForm: false, display: ord },
           hint: `Shift the decimal point ${-exp} places to the left (${-exp} leading zeros in total).`,
           solution: [`Shifting ${-exp} places left gives \`${ord}\`.`],
         };

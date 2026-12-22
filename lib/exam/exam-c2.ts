@@ -19,7 +19,7 @@ export const paper: ExamPaper = {
       options: ["17.6%", "15%", "12%", "85%"],
       answerIndex: 1,
       hints: [
-        "Percentage change is always {{(" + '"change"' + " / " + '"original"' + ") * 100%}}.",
+        "Percentage change is always {{(" + '"change"' + " / " + '"original"' + ") × 100%}}.",
         "Subtract £544 from £640 to find the drop in price, then divide by the ORIGINAL price £640.",
       ],
       explanation:
@@ -633,7 +633,7 @@ export const paper: ExamPaper = {
       guideRef: "inequality-regions",
       difficulty: "challenge",
       diagram:
-        '<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate plane showing the triangular region R bounded by x >= 0, y >= 2, and 2x + y <= 10"><rect x="0" y="0" width="320" height="230" fill="var(--surface)" rx="8"/><line x1="48" y1="195" x2="285" y2="195" stroke="var(--ink)" stroke-width="1.8"/><line x1="65" y1="205" x2="65" y2="20" stroke="var(--ink)" stroke-width="1.8"/><polygon points="65,163 65,35 201,163" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2.2"/><line x1="48" y1="163" x2="275" y2="163" stroke="var(--ink-2)" stroke-width="1.5"/><line x1="56" y1="27" x2="235" y2="195" stroke="var(--ink-2)" stroke-width="1.5"/><circle cx="65" cy="163" r="3.5" fill="var(--brand)"/><circle cx="65" cy="35" r="3.5" fill="var(--brand)"/><circle cx="201" cy="163" r="3.5" fill="var(--brand)"/><text x="108" y="138" fill="var(--brand)" font-size="16" font-weight="700">R</text><text x="275" y="156" fill="var(--ink-2)" font-size="12" font-weight="600">y = 2</text><text x="155" y="96" fill="var(--ink-2)" font-size="12" font-weight="600">2x + y = 10</text><text x="288" y="199" fill="var(--ink)" font-size="12" font-weight="600">x</text><text x="71" y="25" fill="var(--ink)" font-size="12" font-weight="600">y</text></svg>',
+        '<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate plane showing the triangular region R bounded by x ≥ 0, y ≥ 2, and 2x + y ≤ 10"><rect x="0" y="0" width="320" height="230" fill="var(--surface)" rx="8"/><line x1="48" y1="195" x2="285" y2="195" stroke="var(--ink)" stroke-width="1.8"/><line x1="65" y1="205" x2="65" y2="20" stroke="var(--ink)" stroke-width="1.8"/><polygon points="65,163 65,35 201,163" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2.2"/><line x1="48" y1="163" x2="275" y2="163" stroke="var(--ink-2)" stroke-width="1.5"/><line x1="56" y1="27" x2="235" y2="195" stroke="var(--ink-2)" stroke-width="1.5"/><circle cx="65" cy="163" r="3.5" fill="var(--brand)"/><circle cx="65" cy="35" r="3.5" fill="var(--brand)"/><circle cx="201" cy="163" r="3.5" fill="var(--brand)"/><text x="108" y="138" fill="var(--brand)" font-size="16" font-weight="700">R</text><text x="275" y="156" fill="var(--ink-2)" font-size="12" font-weight="600">y = 2</text><text x="155" y="96" fill="var(--ink-2)" font-size="12" font-weight="600">2x + y = 10</text><text x="288" y="199" fill="var(--ink)" font-size="12" font-weight="600">x</text><text x="71" y="25" fill="var(--ink)" font-size="12" font-weight="600">y</text></svg>',
       question:
         "A closed triangular region {{R}} is defined by the three inequalities {{x >= 0}}, {{y >= 2}} and {{2x + y <= 10}}.\n\n(a) Find the exact coordinates of all three vertices (corners) of region {{R}}.\n(b) Calculate the exact area of region {{R}}, in square units.",
       marks: 3,

@@ -305,7 +305,7 @@ export const guide: TopicGuide = {
           answer: "{{9.1 * 10^(-4)}}, {{3.8 * 10^(-3)}}, {{4.2 * 10^(-3)}}, {{1.5 * 10^(-2)}}",
           yourTurn: {
             question: "Convert {{5.04 * 10^4}} into an ordinary number.",
-            answer: { type: "number", value: 50400, allowFraction: false, display: "50,400" },
+            answer: {"type":"number","value":50400,"allowFraction":false,"standardForm":false,"display":"50,400"},
             solution: "Multiply 5.04 by {{10^4 = 10000}} (shift decimal point 4 places right): `50,400`.",
           },
         },

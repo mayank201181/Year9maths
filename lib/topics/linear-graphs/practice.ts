@@ -65,7 +65,7 @@ const SVG_DIST_TIME =
   '</svg>';
 
 const SVG_SOLID_TRIANGLE =
-  '<svg viewBox="0 0 380 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shaded solid triangle bounded by x >= 1, y >= 1, and x + y <= 5">' +
+  '<svg viewBox="0 0 380 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shaded solid triangle bounded by x ≥ 1, y ≥ 1, and x + y ≤ 5">' +
   '<rect x="0" y="0" width="380" height="240" rx="10" fill="var(--surface)"/>' +
   '<g stroke="var(--line)" stroke-width="1">' +
   '<line x1="70" y1="30" x2="70" y2="205"/><line x1="115" y1="30" x2="115" y2="205"/><line x1="160" y1="30" x2="160" y2="205"/>' +
@@ -861,10 +861,10 @@ export const practice: TopicPractice = {
         "Notice the counts per column form a triangular number: {{4 + 3 + 2 + 1}}.",
       ],
       solution: [
-        "For {{x = 1}}: {{y}} is in the set {1, 2, 3, 4} → {{4}} points.",
-        "For {{x = 2}}: {{y}} is in the set {1, 2, 3} → {{3}} points.",
-        "For {{x = 3}}: {{y}} is in the set {1, 2} → {{2}} points.",
-        "For {{x = 4}}: {{y}} is in the set {1} → {{1}} point. Total {{= 4 + 3 + 2 + 1 = 10}}.",
+        "For {{x = 1}}: {{y}} can be 1, 2, 3 or 4 → {{4}} points.",
+        "For {{x = 2}}: {{y}} can be 1, 2 or 3 → {{3}} points.",
+        "For {{x = 3}}: {{y}} can be 1 or 2 → {{2}} points.",
+        "For {{x = 4}}: {{y}} can only be 1 → {{1}} point. Total {{= 4 + 3 + 2 + 1 = 10}}.",
       ],
     },
     {

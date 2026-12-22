@@ -328,7 +328,7 @@ export const paper: ExamPaper = {
         "Multiply that vector by the scale factor 3, then add it back onto the centre {{(1, 1)}}.",
       ],
       explanation:
-        "The displacement from the centre {{(1, 1)}} to {{(2, 5)}} is {{(2 - 1, 5 - 1) = (1, 4)}}. Multiplying by scale factor 3 gives {{(3, 12)}}. Adding this vector to the centre {{(1, 1)}} lands at {{(1 + 3, 1 + 12) = (4, 13)}}. Choosing {{(6, 15)}} wrongly enlarges from the origin {{(0, 0)}}, and {{(3, 12)}} forgets to add back the centre coordinates.",
+        "The displacement from the centre {{(1, 1)}} to {{(2, 5)}} is {{col(2 - 1, 5 - 1) = col(1, 4)}}. Multiplying by scale factor 3 gives {{col(3, 12)}}. Adding this vector to the centre {{(1, 1)}} lands at {{(1 + 3, 1 + 12) = (4, 13)}}. Choosing {{(6, 15)}} wrongly enlarges from the origin {{(0, 0)}}, and {{(3, 12)}} forgets to add back the centre coordinates.",
     },
     {
       id: "exam-n1-q13",

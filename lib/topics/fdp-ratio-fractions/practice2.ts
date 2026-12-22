@@ -437,7 +437,7 @@ export const morePapers: Paper[] = [
             keywords: ["1.02","p × 0.85","p x 0.85","p × 1.2","p x 1.2","0.85p","1.2p"],
           },
           {
-            point: "Explain that these are equal because numbers can be multiplied in any order (multiplication is commutative), so Leo is wrong",
+            point: "Explain that these are equal, because numbers can be multiplied in any order (multiplication is commutative) or because both come to 1.02P, so Leo is wrong",
             keywords: ["commutat","any order","either order","order makes no difference","order does not matter"],
           },
         ],

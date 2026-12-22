@@ -730,8 +730,8 @@ export const paper: ExamPaper = {
           keywords: ["n^2 + 8n + 16", "n² + 8n + 16", "2n + 2", "6(2n + 2)"],
         },
         {
-          point: "Simplifies accurately to 12n + 12 (or, by difference of two squares, to 6 × 2(n + 1))",
-          keywords: ["12n + 12", "12n+12"],
+          point: "Simplifies accurately to 12n + 12 (or, by difference of two squares, turns 6(2n + 2) into 12(n + 1))",
+          keywords: ["12n + 12","12n+12","12(n + 1)","12(n+1)"],
         },
         {
           point: "Factorises to 12(n + 1) to complete the proof that it is a multiple of 12",

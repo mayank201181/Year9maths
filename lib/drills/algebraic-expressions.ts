@@ -38,6 +38,11 @@ function fmtSigned(n: number): string {
   return n >= 0 ? `+ ${n}` : `- ${Math.abs(n)}`;
 }
 
+/** An x-term written after another one: "+ 3x", "- x" (never "+ 1x"). */
+function fmtSignedX(n: number): string {
+  return `${n >= 0 ? "+" : "-"} ${Math.abs(n) === 1 ? "" : Math.abs(n)}x`;
+}
+
 export const drills: Drill[] = [
   // ===========================================================================
   // DRILL 1: EXPANDING PAIRS OF BRACKETS (Level 1 — 60s Sprint eligible)
@@ -71,11 +76,11 @@ export const drills: Drill[] = [
         }
         return {
           prompt: `Expand and simplify {{(${fmtLinear(1, a)})(${fmtLinear(1, b)})}}.`,
-          answer: { type: "expression", expr: expanded, form: "expanded", display: `{{${expanded}}}` },
+          answer: { type: "expression", expr: expanded, form: "simplified", display: `{{${expanded}}}` },
           hint: "Multiply First, Outer, Inner, Last, then collect the two x-terms.",
           traps,
           solution: [
-            `Outer + Inner: {{${fmtLinear(b, 0)} ${fmtSigned(a)}x = ${B === 0 ? "0" : fmtLinear(B, 0)}}}`,
+            `Outer + Inner: {{${fmtLinear(b, 0)} ${fmtSignedX(a)} = ${B === 0 ? "0" : fmtLinear(B, 0)}}}`,
             `Last: {{(${a}) * (${b}) = ${C}}}`,
             `Result: {{${expanded}}}`,
           ],
@@ -94,7 +99,7 @@ export const drills: Drill[] = [
           const expanded = fmtQuad(A, B, C);
           return {
             prompt: `Expand and simplify {{(${fmtLinear(a, b)})^2}}.`,
-            answer: { type: "expression", expr: expanded, form: "expanded", display: `{{${expanded}}}` },
+            answer: { type: "expression", expr: expanded, form: "simplified", display: `{{${expanded}}}` },
             hint: `Rewrite as {{(${fmtLinear(a, b)})(${fmtLinear(a, b)})}} so you don't drop the middle term.`,
             traps: [
               {
@@ -108,7 +113,7 @@ export const drills: Drill[] = [
             ],
             solution: [
               `Rewrite: {{(${fmtLinear(a, b)})(${fmtLinear(a, b)})}}`,
-              `First {{${A}x^2}}, Outer + Inner {{${a * b}x ${fmtSigned(a * b)}x = ${B}x}}, Last {{+${C}}}`,
+              `First {{${fmtQuad(A, 0, 0)}}}, Outer + Inner {{${fmtLinear(a * b, 0)} ${fmtSignedX(a * b)} = ${fmtLinear(B, 0)}}}, Last {{+${C}}}`,
               `Result: {{${expanded}}}`,
             ],
           };
@@ -123,11 +128,11 @@ export const drills: Drill[] = [
         const expanded = fmtQuad(A, B, C);
         return {
           prompt: `Expand and simplify {{(${fmtLinear(a, b)})(${fmtLinear(1, c)})}}.`,
-          answer: { type: "expression", expr: expanded, form: "expanded", display: `{{${expanded}}}` },
+          answer: { type: "expression", expr: expanded, form: "simplified", display: `{{${expanded}}}` },
           hint: "Draw a 2 × 2 area grid and watch the signs on every cell.",
           solution: [
-            `First {{${A}x^2}}, Outer {{${a * c}x}}, Inner {{${b}x}}, Last {{${C}}}`,
-            `Collect middle terms: {{${a * c}x ${fmtSigned(b)}x = ${B === 0 ? "0" : fmtLinear(B, 0)}}}`,
+            `First {{${A}x^2}}, Outer {{${a * c}x}}, Inner {{${fmtLinear(b, 0)}}}, Last {{${C}}}`,
+            `Collect middle terms: {{${a * c}x ${fmtSignedX(b)} = ${B === 0 ? "0" : fmtLinear(B, 0)}}}`,
             `Result: {{${expanded}}}`,
           ],
         };
@@ -144,7 +149,7 @@ export const drills: Drill[] = [
       const expanded = fmtQuad(A, B, C);
       return {
         prompt: `Expand and simplify {{(${fmtLinear(a, b)})(${fmtLinear(c, d)})}}.`,
-        answer: { type: "expression", expr: expanded, form: "expanded", display: `{{${expanded}}}` },
+        answer: { type: "expression", expr: expanded, form: "simplified", display: `{{${expanded}}}` },
         hint: "Use the 2 × 2 area grid: multiply First, Outer, Inner, Last carefully.",
         solution: [
           `First: {{${a}x * ${c}x = ${A}x^2}}`,
@@ -434,11 +439,11 @@ export const drills: Drill[] = [
         const area = fmtQuad(a * c, a * d + b * c, b * d);
         return {
           prompt: `A rectangular courtyard measures {{(${L})}} m by {{(${W})}} m. Write an expanded, simplified expression for its **area** in {{m^2}}.`,
-          answer: { type: "expression", expr: area, form: "expanded", display: `{{${area}}}` },
+          answer: { type: "expression", expr: area, form: "simplified", display: `{{${area}}}` },
           hint: `Multiply length by width: {{(${L})(${W})}} and collect the middle x-terms.`,
           solution: [
             `Area {{= (${L})(${W})}}`,
-            `{{= ${a * c}x^2 + ${a * d}x + ${b * c}x + ${b * d} = ${area}}}`,
+            `{{= ${fmtQuad(a * c, 0, 0)} + ${fmtLinear(a * d, 0)} + ${fmtLinear(b * c, 0)} + ${b * d} = ${area}}}`,
           ],
         };
       }
@@ -473,7 +478,7 @@ export const drills: Drill[] = [
 
       return {
         prompt: `A rectangle of dimensions {{(${Lout})}} cm by {{(${Wout})}} cm has a smaller rectangle of dimensions {{(${Lin})}} cm by {{(${Win})}} cm cut out of its centre. Find the expanded, simplified **remaining area** in {{cm^2}}.`,
-        answer: { type: "expression", expr: shaded, form: "expanded", display: `{{${shaded}}}` },
+        answer: { type: "expression", expr: shaded, form: "simplified", display: `{{${shaded}}}` },
         hint: "Expand the outer area and inner area separately, then subtract with brackets around the inner area.",
         solution: [
           `Outer area {{= (${Lout})(${Wout}) = ${fmtQuad(outA, outB, outC)}}}`,

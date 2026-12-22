@@ -198,14 +198,14 @@ export const practice: TopicPractice = {
         "Test what {{8.25 m}} itself rounds to when rounded to 1 decimal place.",
       ],
       modelAnswer:
-        "The rounding unit is 0.1 m, so half of it is 0.05 m. The lower bound is 8.15 m and the upper bound is 8.25 m, giving the error interval 8.15 <= L < 8.25. The right sign must be strict < because 8.25 itself rounds up to 8.3 (not 8.2), whereas every value just below 8.25 still rounds down to 8.2.",
+        "The rounding unit is 0.1 m, so half of it is 0.05 m. The lower bound is 8.15 m and the upper bound is 8.25 m, giving the error interval 8.15 ≤ L < 8.25. The right sign must be strict < because 8.25 itself rounds up to 8.3 (not 8.2), whereas every value just below 8.25 still rounds down to 8.2.",
       markScheme: [
         {
           point: "Correct lower bound 8.15 and upper bound 8.25",
           keywords: ["8.15", "8.25"],
         },
         {
-          point: "Correct error interval inequality 8.15 <= L < 8.25",
+          point: "Correct error interval inequality 8.15 ≤ L < 8.25",
           keywords: ["8.15 <= l < 8.25", "8.15 ≤ l < 8.25", "8.15<=l<8.25"],
         },
         {
@@ -214,7 +214,7 @@ export const practice: TopicPractice = {
         },
       ],
       commonError:
-        "Writing 8.15 <= L <= 8.24 or 8.15 <= L <= 8.25 instead of strict < at 8.25.",
+        "Writing 8.15 ≤ L ≤ 8.24 or 8.15 ≤ L ≤ 8.25 instead of strict < at 8.25.",
     },
   ],
 
@@ -538,10 +538,10 @@ export const practice: TopicPractice = {
             "Which other edges form the boundary of a sector?",
           ],
           modelAnswer:
-            "3pi cm is only the curved arc length ((90/360) x 2 x pi x 6 = 3pi). The student forgot to include the two straight radii that bound the slice (6 + 6 = 12 cm). Therefore the correct exact total perimeter is 3pi + 12 cm.",
+            "3π cm is only the curved arc length ((90/360) x 2 x π x 6 = 3π). The student forgot to include the two straight radii that bound the slice (6 + 6 = 12 cm). Therefore the correct exact total perimeter is 3π + 12 cm.",
           markScheme: [
             {
-              point: "Identifies that 3pi is only the arc length",
+              point: "Identifies that 3π is only the arc length",
               keywords: ["arc length", "curved edge", "curved part", "only the arc"],
             },
             {
@@ -549,12 +549,12 @@ export const practice: TopicPractice = {
               keywords: ["two radii", "straight radii", "both radii", "add 12", "+ 12", "6 + 6"],
             },
             {
-              point: "Gives the correct exact perimeter 3pi + 12 cm",
+              point: "Gives the correct exact perimeter 3π + 12 cm",
               keywords: ["3pi + 12", "3π + 12", "12 + 3pi", "12 + 3π"],
             },
           ],
           commonError:
-            "Adding only one radius (3pi + 6) or combining unlike terms into 15pi.",
+            "Adding only one radius (3π + 6) or combining unlike terms into 15π.",
         },
         {
           id: "surface-area-volume-p1-q15",
@@ -569,23 +569,23 @@ export const practice: TopicPractice = {
             "Halve {{0.01}} to find the maximum rounding error {{0.005}}.",
           ],
           modelAnswer:
-            "Correct to 2 decimal places means the rounding unit is 0.01 m, so half of the rounding unit is 0.005 m. Subtracting and adding 0.005 gives lower bound 2.395 m and upper bound 2.405 m. The error interval is 2.395 <= d < 2.405.",
+            "Correct to 2 decimal places means the rounding unit is 0.01 m, so half of the rounding unit is 0.005 m. Subtracting and adding 0.005 gives lower bound 2.395 m and upper bound 2.405 m. The error interval is 2.395 ≤ d < 2.405.",
           markScheme: [
             {
               point: "States the rounding unit 0.01 m",
-              keywords: ["0.01", "0.005"],
+              keywords: ["0.01","hundredth"],
             },
             {
               point: "States lower bound 2.395 and upper bound 2.405",
               keywords: ["2.395", "2.405"],
             },
             {
-              point: "Writes the exact error interval 2.395 <= d < 2.405",
+              point: "Writes the exact error interval 2.395 ≤ d < 2.405",
               keywords: ["2.395 <= d < 2.405", "2.395 ≤ d < 2.405", "2.395<=d<2.405"],
             },
           ],
           commonError:
-            "Treating 2.40 as 1 decimal place (2.35 <= d < 2.45) instead of noticing the trailing zero indicates 2 decimal places.",
+            "Treating 2.40 as 1 decimal place (2.35 ≤ d < 2.45) instead of noticing the trailing zero indicates 2 decimal places.",
         },
       ],
     },
@@ -917,14 +917,14 @@ export const practice: TopicPractice = {
             "Compare the two exact volumes to write the ratio in simplest form.",
           ],
           modelAnswer:
-            "Cylinder volume = pi × 6^2 × 9 = 324pi cm^3. Cone volume = (1/3) × pi × 6^2 × 9 = 108pi cm^3. Dividing both by 108pi, the simplest ratio of cone volume to cylinder volume is 1 : 3.",
+            "Cylinder volume = π × 6^2 × 9 = 324π cm^3. Cone volume = (1/3) × π × 6^2 × 9 = 108π cm^3. Dividing both by 108π, the simplest ratio of cone volume to cylinder volume is 1 : 3.",
           markScheme: [
             {
-              point: "Correct exact cylinder volume 324pi cm³",
+              point: "Correct exact cylinder volume 324π cm³",
               keywords: ["324pi", "324π", "324 pi"],
             },
             {
-              point: "Correct exact cone volume 108pi cm³",
+              point: "Correct exact cone volume 108π cm³",
               keywords: ["108pi", "108π", "108 pi"],
             },
             {

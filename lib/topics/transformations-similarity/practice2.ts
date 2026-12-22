@@ -41,27 +41,27 @@ export const morePapers: Paper[] = [
         question:
           "Triangle {{A}} has vertices {{(-2, 4)}}, {{(0, 4)}}, and {{(0, 1)}}. Triangle {{B}} has vertices {{(3, -2)}}, {{(5, -2)}}, and {{(5, -5)}}. Describe fully the single transformation that maps triangle {{A}} onto triangle {{B}}, and state the column vector that maps {{B}} back onto {{A}}.",
         hints: [
-          "Track one matching vertex pair from {{A}} to {{B}} using Image − Object, e.g. {{(3 - (-2), -2 - 4)}}.",
+          "Track one matching vertex pair from {{A}} to {{B}} using Image − Object, e.g. {{col(3 - (-2), -2 - 4)}}.",
           "Check that every other vertex moves by the exact same vector, then negate both components to reverse from {{B}} back to {{A}}.",
         ],
         modelAnswer:
-          "Comparing corresponding vertices gives dx = 3 − (−2) = 5 and dy = −2 − 4 = −6 for all three vertices, so the single transformation is a translation by column vector (5, −6). To map B back onto A, negate both components to get column vector (−5, 6).",
+          "Comparing corresponding vertices gives dx = 3 − (−2) = 5 and dy = −2 − 4 = −6 for all three vertices, so the single transformation is a translation by column vector {{col(5, -6)}}. To map B back onto A, negate both components to get column vector {{col(-5, 6)}}.",
         markScheme: [
           {
             point: "Identifies the single transformation as a translation",
             keywords: ["translation", "translate", "translated"],
           },
           {
-            point: "States the correct forward column vector (5, −6) from A to B",
+            point: "States the correct forward column vector {{col(5, -6)}} from A to B (typed on one line as (5, −6) is fine)",
             keywords: ["(5, -6)", "(5,-6)", "5 right and 6 down"],
           },
           {
-            point: "States the exact inverse column vector (−5, 6) from B back to A",
+            point: "States the exact inverse column vector {{col(-5, 6)}} from B back to A (typed on one line as (−5, 6) is fine)",
             keywords: ["(-5, 6)", "(-5,6)", "5 left and 6 up"],
           },
         ],
         commonError:
-          "Writing 'move 5 right and 6 down' without the word 'translation' or column vector, or computing Object − Image to give {{(-5, 6)}} for the forward mapping.",
+          "Writing 'move 5 right and 6 down' without the word 'translation' or column vector, or computing Object − Image to give {{col(-5, 6)}} for the forward mapping.",
       },
       {
         id: "transformations-similarity-p3-q03",
@@ -72,28 +72,28 @@ export const morePapers: Paper[] = [
         question:
           "Using the L-arm (vector) method, show all steps to rotate the triangle with vertices {{A(4, 2)}}, {{B(6, 2)}}, and {{C(6, 5)}} by {{90°}} anticlockwise about the centre {{O(2, 1)}}.",
         hints: [
-          "For each vertex, subtract centre {{O(2, 1)}} to get the vector from {{O}}: {{OA = (2, 1)}}, {{OB = (4, 1)}}, {{OC = (4, 4)}}.",
-          "Apply the {{90°}} anticlockwise rule {{(dx, dy) -> (-dy, dx)}} to each vector.",
+          "For each vertex, subtract centre {{O(2, 1)}} to get the vector from {{O}}: {{OA = col(2, 1)}}, {{OB = col(4, 1)}}, {{OC = col(4, 4)}}.",
+          "Apply the {{90°}} anticlockwise rule {{col(dx, dy) -> col(-dy, dx)}} to each vector.",
           "Add each rotated vector back onto the centre {{O(2, 1)}} to find {{A'}}, {{B'}}, and {{C'}}.",
         ],
         modelAnswer:
-          "Find vectors from O(2, 1): OA = (2, 1), OB = (4, 1), OC = (4, 4). Apply 90° anticlockwise (dx, dy) → (−dy, dx) to get (−1, 2), (−1, 4), and (−4, 4). Adding each rotated vector back onto O(2, 1) gives A'(1, 3), B'(1, 5), and C'(−2, 5).",
+          "Find vectors from O(2, 1): {{OA = col(2, 1)}}, {{OB = col(4, 1)}}, {{OC = col(4, 4)}}. Apply 90° anticlockwise {{col(dx, dy) -> col(-dy, dx)}} to get {{col(-1, 2)}}, {{col(-1, 4)}}, and {{col(-4, 4)}}. Adding each rotated vector back onto O(2, 1) gives A'(1, 3), B'(1, 5), and C'(−2, 5).",
         markScheme: [
           {
-            point: "Finds image vertex A'(1, 3) accurately using vector OA = (2, 1) → (−1, 2)",
+            point: "Finds image vertex A'(1, 3) accurately using vector {{OA = col(2, 1) -> col(-1, 2)}}",
             keywords: ["(1, 3)", "(1,3)"],
           },
           {
-            point: "Finds image vertex B'(1, 5) accurately using vector OB = (4, 1) → (−1, 4)",
+            point: "Finds image vertex B'(1, 5) accurately using vector {{OB = col(4, 1) -> col(-1, 4)}}",
             keywords: ["(1, 5)", "(1,5)"],
           },
           {
-            point: "Finds image vertex C'(−2, 5) accurately using vector OC = (4, 4) → (−4, 4)",
+            point: "Finds image vertex C'(−2, 5) accurately using vector {{OC = col(4, 4) -> col(-4, 4)}}",
             keywords: ["(-2, 5)", "(-2,5)"],
           },
         ],
         commonError:
-          "Forgetting to add the rotated vectors back onto centre {{O(2, 1)}}, or applying the {{90°}} clockwise rule {{(dy, -dx)}} instead of anticlockwise.",
+          "Forgetting to add the rotated vectors back onto centre {{O(2, 1)}}, or applying the {{90°}} clockwise rule {{col(dy, -dx)}} instead of anticlockwise.",
       },
       {
         id: "transformations-similarity-p3-q04",
@@ -136,15 +136,15 @@ export const morePapers: Paper[] = [
         question:
           "Triangle {{ABC}} has vertices {{A(2, 1)}}, {{B(6, 1)}}, and {{C(6, 7)}}. It is enlarged by fractional scale factor {{1/2}} from centre {{E(-2, -3)}}. Show the vector-ray method clearly and calculate all three image vertices {{A'}}, {{B'}}, and {{C'}}.",
         hints: [
-          "Find each vector starting from centre {{E(-2, -3)}}: e.g. {{EA = (2 - (-2), 1 - (-3)) = (4, 4)}}.",
-          "Multiply every vector by {{1/2}} (halve both components) to get {{(2, 2)}}, {{(4, 2)}}, and {{(4, 5)}}.",
+          "Find each vector starting from centre {{E(-2, -3)}}: e.g. {{EA = col(2 - (-2), 1 - (-3)) = col(4, 4)}}.",
+          "Multiply every vector by {{1/2}} (halve both components) to get {{col(2, 2)}}, {{col(4, 2)}}, and {{col(4, 5)}}.",
           "Add each halved vector back onto centre {{E(-2, -3)}} (not onto {{A}}, {{B}}, or {{C}}!).",
         ],
         modelAnswer:
-          "Measure vectors from centre E(−2, −3): EA = (4, 4), EB = (8, 4), and EC = (8, 10). Halving each vector gives (2, 2), (4, 2), and (4, 5). Adding these back onto E(−2, −3) locates A'(0, −1), B'(2, −1), and C'(2, 2).",
+          "Measure vectors from centre E(−2, −3): {{EA = col(4, 4)}}, {{EB = col(8, 4)}}, and {{EC = col(8, 10)}}. Halving each vector gives {{col(2, 2)}}, {{col(4, 2)}}, and {{col(4, 5)}}. Adding these back onto E(−2, −3) locates A'(0, −1), B'(2, −1), and C'(2, 2).",
         markScheme: [
           {
-            point: "Computes vectors from centre E(−2, −3) and halves them (e.g. EA = (4, 4) → (2, 2))",
+            point: "Computes vectors from centre E(−2, −3) and halves them (e.g. {{EA = col(4, 4)}} → {{col(2, 2)}})",
             keywords: ["(4, 4)", "(8, 4)", "(8, 10)", "halving", "midpoint"],
           },
           {
@@ -173,10 +173,10 @@ export const morePapers: Paper[] = [
           "Triangle {{R}} has vertices {{(2, 1)}}, {{(4, 1)}}, and {{(2, 2)}}. Triangle {{S}} has vertices {{(5, 4)}}, {{(13, 4)}}, and {{(5, 8)}}. Describe fully the single transformation that maps {{R}} onto {{S}}, showing how you determine both the scale factor and the centre.",
         hints: [
           "Compare the horizontal base of {{R}} ({{4 - 2 = 2}}) with the base of {{S}} ({{13 - 5 = 8}}) to find the scale factor.",
-          "Use ray lines through {{(2, 1) -> (5, 4)}} (line {{y = x - 1}}) and {{(2, 2) -> (5, 8)}} (line {{y = 2x - 2}}) — or use {{(k - 1) * CR = RR'}} with {{k = 4}}!",
+          "Use ray lines through {{(2, 1) -> (5, 4)}} (line {{y = x - 1}}) and {{(2, 2) -> (5, 8)}} (line {{y = 2x - 2}}) — or call the first pair {{P}} and {{P'}} and use {{PP' = (k - 1) * CP}} with {{k = 4}}!",
         ],
         modelAnswer:
-          "The base increases from 2 to 8 (and height from 1 to 4), so this is an enlargement with scale factor 8 ÷ 2 = 4. Using k = 4 on (2, 1) → (5, 4), 3 × CR = (3, 3), so CR = (1, 1) and the centre is (2 − 1, 1 − 1) = (1, 0), where rays y = x − 1 and y = 2x − 2 intersect. Full description: enlargement, scale factor 4, centre (1, 0).",
+          "The base increases from 2 to 8 (and height from 1 to 4), so this is an enlargement with scale factor 8 ÷ 2 = 4. Using k = 4 on P(2, 1) → P'(5, 4), {{3 * CP = PP' = col(3, 3)}}, so {{CP = col(1, 1)}} and the centre is (2 − 1, 1 − 1) = (1, 0), where rays y = x − 1 and y = 2x − 2 intersect. Full description: enlargement, scale factor 4, centre (1, 0).",
         markScheme: [
           {
             point: "Identifies the transformation as an enlargement",
@@ -192,7 +192,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Dividing the vertex displacement {{(3, 3)}} by {{4}} instead of {{k - 1 = 3}}, or omitting the centre coordinates.",
+          "Dividing the vertex displacement {{col(3, 3)}} by {{4}} instead of {{k - 1 = 3}}, or omitting the centre coordinates.",
       },
       {
         id: "transformations-similarity-p3-q07",
@@ -242,7 +242,7 @@ export const morePapers: Paper[] = [
           "The real flowerbed is an enlargement of the scale model, keeping all angles equal and scaling every side by the same ratio: 450 cm ÷ 6 cm = 75 (or 0.75 m per cm). The remaining real sides are 8 × 0.75 = 6 m and 9 × 0.75 = 6.75 m. The real perimeter is 4.5 + 6 + 6.75 = 17.25 m.",
         markScheme: [
           {
-            point: "Explains why the triangles are similar: a scale model is an enlargement, so matching angles are equal and all sides are in the same ratio",
+            point: "Explains why the triangles are similar, e.g. a scale model is an enlargement (so matching angles are equal and all sides are in the same ratio)",
             keywords: ["enlargement","same ratio","equal angles","angles equal","angles are equal"],
           },
           {
@@ -451,7 +451,7 @@ export const morePapers: Paper[] = [
           "Compare each vertex of {{T}} with its final position in {{T_2}} to find the single column vector!",
         ],
         modelAnswer:
-          "Reflecting in x = −1 maps x → −2 − x with y unchanged, giving T1 vertices (−3, 2), (−6, 2), and (−6, 3). Reflecting T1 in x = 3 maps x' → 6 − x', giving T2 vertices (9, 2), (12, 2), and (12, 3). Every vertex shifted right by 8 units with no vertical change, so the single transformation from T onto T2 is a translation by column vector (8, 0) — twice the 4-unit distance between the parallel mirror lines.",
+          "Reflecting in x = −1 maps x → −2 − x with y unchanged, giving T1 vertices (−3, 2), (−6, 2), and (−6, 3). Reflecting T1 in x = 3 maps x' → 6 − x', giving T2 vertices (9, 2), (12, 2), and (12, 3). Every vertex shifted right by 8 units with no vertical change, so the single transformation from T onto T2 is a translation by column vector {{col(8, 0)}} — twice the 4-unit distance between the parallel mirror lines.",
         markScheme: [
           {
             point: "Calculates all three vertices of T1 accurately: (−3, 2), (−6, 2), (−6, 3)",
@@ -466,12 +466,12 @@ export const morePapers: Paper[] = [
             keywords: ["translation", "translate"],
           },
           {
-            point: "States the exact column vector (8, 0)",
+            point: "States the exact column vector {{col(8, 0)}} (typed on one line as (8, 0) is fine)",
             keywords: ["(8, 0)", "(8,0)", "8 units"],
           },
         ],
         commonError:
-          "Giving vector {{(4, 0)}} (the gap between {{x = -1}} and {{x = 3}}) instead of doubling the gap to {{(8, 0)}}, or reversing the sign to {{(-8, 0)}}.",
+          "Giving vector {{col(4, 0)}} (the gap between {{x = -1}} and {{x = 3}}) instead of doubling the gap to {{col(8, 0)}}, or reversing the sign to {{col(-8, 0)}}.",
       },
       {
         id: "transformations-similarity-p4-q05",
@@ -483,18 +483,18 @@ export const morePapers: Paper[] = [
           "An enlargement maps {{A(3, 5)}} onto {{A'(7, 9)}} and {{B(3, 2)}} onto {{B'(7, 0)}}. Show full working to find the scale factor and the coordinates of the centre of enlargement, and verify your centre on vertex {{B}}.",
         hints: [
           "Compare vertical segment {{AB}} (from {{y = 2}} to {{y = 5}}, length {{3}}) with image {{A'B'}} (from {{y = 0}} to {{y = 9}}, length {{9}}) to find {{k}}.",
-          "With {{k = 3}}, {{AA' = 2 * CA}} (or intersect ray {{AA'}}: {{y = x + 2}} with ray {{BB'}}: {{y = -0.5x + 3.5}}).",
+          "With {{k = 3}}, vector {{AA' = 2 * CA}} (or intersect ray {{AA'}}: {{y = x + 2}} with ray {{BB'}}: {{y = -0.5x + 3.5}}).",
           "Check your centre {{C}} by computing {{3 * CB}} and adding it to {{C}} to see if it lands on {{B'(7, 0)}}.",
         ],
         modelAnswer:
-          "Vertical length AB = 5 − 2 = 3 and image length A'B' = 9 − 0 = 9 (same vertical orientation), so scale factor k = 9 / 3 = 3. Since AA' = (4, 4) equals (3 − 1) × CA = 2 × CA, vector CA = (2, 2), giving centre C = (3 − 2, 5 − 2) = (1, 3). Verification on B(3, 2): vector CB = (3 − 1, 2 − 3) = (2, −1); multiplying by 3 gives (6, −3); adding to (1, 3) lands at (1 + 6, 3 − 3) = (7, 0) = B'.",
+          "Vertical length AB = 5 − 2 = 3 and image length A'B' = 9 − 0 = 9 (same vertical orientation), so scale factor k = 9 / 3 = 3. Since {{AA' = col(4, 4)}} equals (3 − 1) × CA = 2 × CA, vector {{CA = col(2, 2)}}, giving centre C = (3 − 2, 5 − 2) = (1, 3). Verification on B(3, 2): vector {{CB = col(3 - 1, 2 - 3) = col(2, -1)}}; multiplying by 3 gives {{col(6, -3)}}; adding to (1, 3) lands at (1 + 6, 3 − 3) = (7, 0) = B'.",
         markScheme: [
           {
             point: "Finds AB = 3 and A'B' = 9 to deduce scale factor k = 3",
             keywords: ["k = 3", "scale factor 3", "9 / 3", "9/3"],
           },
           {
-            point: "Uses vector relation 2 × CA = (4, 4) → CA = (2, 2) or ray intersection equations",
+            point: "Uses vector relation {{2 * CA = col(4, 4)}} → {{CA = col(2, 2)}} or ray intersection equations",
             keywords: ["(4, 4)", "(2, 2)", "y = x + 2"],
           },
           {
@@ -502,12 +502,12 @@ export const morePapers: Paper[] = [
             keywords: ["(1, 3)", "(1,3)"],
           },
           {
-            point: "Verifies centre on B(3, 2): CB = (2, −1), 3 × (2, −1) = (6, −3), landing on B'(7, 0)",
+            point: "Verifies centre on B(3, 2): {{CB = col(2, -1)}}, {{3 * col(2, -1) = col(6, -3)}}, landing on B'(7, 0)",
             keywords: ["(2, -1)", "(6, -3)"],
           },
         ],
         commonError:
-          "Taking the midpoint {{(5, 7)}} of {{A}} and {{A'}} as the centre, or dividing {{(4, 4)}} by {{3}} instead of {{k - 1 = 2}}.",
+          "Taking the midpoint {{(5, 7)}} of {{A}} and {{A'}} as the centre, or dividing {{col(4, 4)}} by {{3}} instead of {{k - 1 = 2}}.",
       },
       {
         id: "transformations-similarity-p4-q06",
@@ -554,15 +554,15 @@ export const morePapers: Paper[] = [
         question:
           "Point {{P(5, 4)}} is rotated {{90°}} clockwise about the centre {{C(1, 2)}} to give {{P'}}. Then {{P'}} is reflected in the line {{y = x}} to give {{P''}}. Show full working to find {{P'}} and {{P''}}, and explain why {{P''}} sits at the exact same distance from the origin {{(0, 0)}} as {{P'}}.",
         hints: [
-          "Find vector {{CP = (5 - 1, 4 - 2) = (4, 2)}}, rotate {{90°}} clockwise using {{(dx, dy) -> (dy, -dx)}}, then add back onto {{C(1, 2)}}.",
+          "Find vector {{CP = col(5 - 1, 4 - 2) = col(4, 2)}}, rotate {{90°}} clockwise using {{col(dx, dy) -> col(dy, -dx)}}, then add back onto {{C(1, 2)}}.",
           "Reflect {{P'}} across {{y = x}} by swapping its coordinates without changing signs.",
           "Compare distances from {{(0, 0)}} using Pythagoras ({{sqrt(x^2 + y^2)}}) — or note that {{(0, 0)}} lies on mirror line {{y = x}}!",
         ],
         modelAnswer:
-          "Vector CP = (5 − 1, 4 − 2) = (4, 2). Rotating 90° clockwise gives (2, −4). Adding back onto C(1, 2) lands at P'(3, −2). Reflecting P'(3, −2) in y = x swaps the coordinates to give P''(−2, 3). Both points sit at the same distance from the origin because {{sqrt(3^2 + (-2)^2) = sqrt((-2)^2 + 3^2) = sqrt(13)}} — equivalently, y = x passes through (0, 0) and reflections preserve distance.",
+          "Vector {{CP = col(5 - 1, 4 - 2) = col(4, 2)}}. Rotating 90° clockwise gives {{col(2, -4)}}. Adding back onto C(1, 2) lands at P'(3, −2). Reflecting P'(3, −2) in y = x swaps the coordinates to give P''(−2, 3). Both points sit at the same distance from the origin because {{sqrt(3^2 + (-2)^2) = sqrt((-2)^2 + 3^2) = sqrt(13)}} — equivalently, y = x passes through (0, 0) and reflections preserve distance.",
         markScheme: [
           {
-            point: "Finds vector CP = (4, 2) and rotates 90° clockwise to (2, −4)",
+            point: "Finds vector {{CP = col(4, 2)}} and rotates 90° clockwise to {{col(2, -4)}}",
             keywords: ["(4, 2)", "(2, -4)"],
           },
           {
@@ -579,7 +579,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Stopping at {{(2, -4)}} without adding back centre {{C(1, 2)}}, or negating signs when reflecting in {{y = x}} to get {{(2, -3)}}.",
+          "Stopping at the rotated vector {{col(2, -4)}} without adding back centre {{C(1, 2)}}, or negating signs when reflecting in {{y = x}} to get {{(2, -3)}}.",
       },
       {
         id: "transformations-similarity-p4-q08",
@@ -626,15 +626,15 @@ export const morePapers: Paper[] = [
         question:
           "A {{90°}} anticlockwise rotation maps {{A(6, 2)}} onto {{A'(1, 5)}} and {{B(4, 2)}} onto {{B'(1, 3)}}. Set up simultaneous equations for the centre of rotation {{C(a, b)}}, solve them to find {{C}}, and verify your centre on vertex {{B}}.",
         hints: [
-          "From centre {{C(a, b)}}, vector {{CA = (6 - a, 2 - b)}} rotates {{90°}} anticlockwise to {{(b - 2, 6 - a)}}.",
-          "Add {{(b - 2, 6 - a)}} back onto {{(a, b)}} and equate to {{A'(1, 5)}}: {{a + b - 2 = 1}} and {{b + 6 - a = 5}}.",
-          "Solve {{a + b = 3}} and {{a - b = 1}}, then rotate {{CB}} by {{90°}} anticlockwise to verify {{B'(1, 3)}}.",
+          "From centre {{C(a, b)}}, vector {{CA = col(6 - a, 2 - b)}} rotates {{90°}} anticlockwise to {{col(b - 2, 6 - a)}}.",
+          "Add {{col(b - 2, 6 - a)}} back onto {{(a, b)}} and equate to {{A'(1, 5)}}: {{a + b - 2 = 1}} and {{b + 6 - a = 5}}.",
+          "Solve {{a + b = 3}} and {{a - b = 1}}, then rotate vector {{CB}} by {{90°}} anticlockwise to verify {{B'(1, 3)}}.",
         ],
         modelAnswer:
-          "Let centre C = (a, b). Vector CA = (6 − a, 2 − b) rotates 90° anticlockwise to (b − 2, 6 − a). Adding back onto (a, b) must equal A'(1, 5), giving a + b − 2 = 1 and b + 6 − a = 5, which simplify to a + b = 3 and a − b = 1. Adding the equations gives 2a = 4, so a = 2 and b = 1, giving centre C(2, 1). Verification on B(4, 2): vector CB = (2, 1) rotates 90° anticlockwise to (−1, 2), and (2 − 1, 1 + 2) = (1, 3) = B'.",
+          "Let centre C = (a, b). Vector {{CA = col(6 - a, 2 - b)}} rotates 90° anticlockwise to {{col(b - 2, 6 - a)}}. Adding back onto (a, b) must equal A'(1, 5), giving a + b − 2 = 1 and b + 6 − a = 5, which simplify to a + b = 3 and a − b = 1. Adding the equations gives 2a = 4, so a = 2 and b = 1, giving centre C(2, 1). Verification on B(4, 2): vector {{CB = col(2, 1)}} rotates 90° anticlockwise to {{col(-1, 2)}}, and (2 − 1, 1 + 2) = (1, 3) = B'.",
         markScheme: [
           {
-            point: "Applies 90° anticlockwise rule to vector CA to obtain rotated vector (b − 2, 6 − a)",
+            point: "Applies 90° anticlockwise rule to vector CA to obtain rotated vector {{col(b - 2, 6 - a)}}",
             keywords: ["b - 2", "6 - a"],
           },
           {
@@ -646,12 +646,12 @@ export const morePapers: Paper[] = [
             keywords: ["(2, 1)", "(2,1)", "a = 2"],
           },
           {
-            point: "Verifies on B(4, 2) via rotated vector (−1, 2) mapping to (1, 3)",
+            point: "Verifies on B(4, 2) via rotated vector {{col(-1, 2)}} mapping to (1, 3)",
             keywords: ["(-1, 2)", "(-1,2)"],
           },
         ],
         commonError:
-          "Using the {{90°}} clockwise rule {{(2 - b, a - 6)}} instead of anticlockwise {{(b - 2, 6 - a)}}, or taking the midpoint of {{A}} and {{A'}}.",
+          "Using the {{90°}} clockwise rule {{col(2 - b, a - 6)}} instead of anticlockwise {{col(b - 2, 6 - a)}}, or taking the midpoint of {{A}} and {{A'}}.",
       },
       {
         id: "transformations-similarity-p4-q10",

@@ -685,7 +685,7 @@ export const practice: TopicPractice = {
             "Expand {{(x - 1)(x + 4)}}, subtract {{6}} to make {{= 0}}, then factorise.",
           ],
           modelAnswer:
-            "The zero-product property ONLY works when the right-hand side is equal to 0 (not 6), because many factor pairs multiply to 6 without either factor being 6. Expanding gives {{x^2 + 3x - 4 = 6}}, so {{x^2 + 3x - 10 = 0}}. Factorising gives {{(x + 5)(x - 2) = 0}}, so the true solutions are {{x = -5}} and {{x = 2}}; Noah's {{x + 4 = 6}} does give {{x = 2}}, but only by luck, because {{1 * 6 = 6}}. His {{x - 1 = 6}} gives {{x = 7}}, which fails, because {{6 * 11 = 66}}.",
+            "The zero-product property ONLY works when the right-hand side is equal to 0 (not 6), because many factor pairs multiply to 6 without either factor being 6. Expanding gives {{x^2 + 3x - 4 = 6}}, so {{x^2 + 3x - 10 = 0}}. Factorising gives {{(x + 5)(x - 2) = 0}}, so the true solutions are {{x = -5}} and {{x = 2}}; Noah's {{x + 4 = 6}} does give {{x = 2}}, but only by luck: the other bracket is then {{2 - 1 = 1}}, and {{1 * 6 = 6}}. His {{x - 1 = 6}} gives {{x = 7}}, which fails: the other bracket is then {{7 + 4 = 11}}, and {{6 * 11 = 66}}.",
           markScheme: [
             {
               point: "Explains the right-hand side must equal {{0}} for the zero-product property",
@@ -892,7 +892,7 @@ export const practice: TopicPractice = {
           question: "Solve the double inequality {{-7 <= 5 - 3x < 14}}.",
           answer: {
             type: "text",
-            accept: ["-3 < x <= 4","4 >= x > -3","-3 < x =< 4","4 => x > -3","x > -3 and x <= 4","x <= 4 and x > -3","x > -3, x <= 4","x <= 4, x > -3","-3 < x and x <= 4"],
+            accept: ["-3 < x <= 4","4 >= x > -3","-3 < x =< 4","4 => x > -3","x > -3 and x <= 4","x <= 4 and x > -3","x > -3, x <= 4","x <= 4, x > -3","-3 < x and x <= 4","-3 < x, x <= 4","x <= 4 and -3 < x","x <= 4, -3 < x","4 >= x and x > -3"],
             display: "{{-3 < x <= 4}}",
           },
           hints: [

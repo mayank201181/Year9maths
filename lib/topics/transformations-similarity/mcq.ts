@@ -100,7 +100,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "reflection-translation",
-        question: "Point {{(-2, 5)}} is translated by the column vector {{(6, -3)}}. Where does it land?",
+        question: "Point {{(-2, 5)}} is translated by the column vector {{col(6, -3)}}. Where does it land?",
         options: ["{{(4, 2)}}", "{{(-8, 8)}}", "{{(4, 8)}}", "{{(-8, 2)}}"],
         answerIndex: 0,
         hints: [
@@ -116,29 +116,29 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "reflection-translation",
         question: "A translation maps vertex {{(3, -1)}} of Shape {{P}} to the corresponding vertex {{(-2, 4)}} of Shape {{Q}}. What is the translation vector from {{P}} to {{Q}}?",
-        options: ["{{(5, -5)}}", "{{(1, 3)}}", "{{(-5, 3)}}", "{{(-5, 5)}}"],
+        options: ["{{col(5, -5)}}", "{{col(1, 3)}}", "{{col(-5, 3)}}", "{{col(-5, 5)}}"],
         answerIndex: 3,
         hints: [
           "Use Image − Object for both {{x}} and {{y}}.",
           "Compute {{dx = -2 - 3}} and {{dy = 4 - (-1)}} carefully with the double negative.",
         ],
         explanation:
-          "{{dx = -2 - 3 = -5}} and {{dy = 4 - (-1) = 5}}, so the column vector is {{(-5, 5)}}. Writing {{(5, -5)}} gives the reverse translation from {{Q}} to {{P}}.",
+          "{{dx = -2 - 3 = -5}} and {{dy = 4 - (-1) = 5}}, so the column vector is {{col(-5, 5)}}. Writing {{col(5, -5)}} gives the reverse translation from {{Q}} to {{P}}.",
       },
       {
         id: "transformations-similarity-m1-q09",
         kind: "mcq",
         difficulty: "core",
         guideRef: "reflection-translation",
-        question: "Shape {{A}} is mapped onto Shape {{B}} by the translation vector {{(5, -2)}}. Which column vector maps Shape {{B}} back onto Shape {{A}}?",
-        options: ["{{(5, 2)}}", "{{(-5, 2)}}", "{{(-2, 5)}}", "{{(2, -5)}}"],
+        question: "Shape {{A}} is mapped onto Shape {{B}} by the translation vector {{col(5, -2)}}. Which column vector maps Shape {{B}} back onto Shape {{A}}?",
+        options: ["{{col(5, 2)}}", "{{col(-5, 2)}}", "{{col(-2, 5)}}", "{{col(2, -5)}}"],
         answerIndex: 1,
         hints: [
           "To undo a translation, move the exact opposite way horizontally AND vertically.",
-          "Negate both components of {{(5, -2)}}.",
+          "Negate both components of {{col(5, -2)}}.",
         ],
         explanation:
-          "Moving {{5}} right and {{2}} down is undone by moving {{5}} left and {{2}} up, which is {{(-5, 2)}}. Only flipping one sign does not return to the start.",
+          "Moving {{5}} right and {{2}} down is undone by moving {{5}} left and {{2}} up, which is {{col(-5, 2)}}. Only flipping one sign does not return to the start.",
       },
       {
         id: "transformations-similarity-m1-q10",
@@ -194,11 +194,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(-3, 5)}}", "{{(-1, 5)}}", "{{(3, -3)}}", "{{(-2, 4)}}"],
         answerIndex: 1,
         hints: [
-          "First find the vector from centre {{C(1, 1)}} to {{(5, 3)}}: {{(5 - 1, 3 - 1) = (4, 2)}}.",
-          "Rotate {{(4, 2)}} by {{90°}} anticlockwise to get {{(-2, 4)}}, then add it back onto centre {{C(1, 1)}}.",
+          "First find the vector from centre {{C(1, 1)}} to {{(5, 3)}}: {{col(5 - 1, 3 - 1) = col(4, 2)}}.",
+          "Rotate {{col(4, 2)}} by {{90°}} anticlockwise to get {{col(-2, 4)}}, then add it back onto centre {{C(1, 1)}}.",
         ],
         explanation:
-          "Vector from {{C(1, 1)}} is {{(4, 2)}}. Rotating {{90°}} ACW gives {{(-2, 4)}}. Adding back to {{C(1, 1)}} gives {{(1 - 2, 1 + 4) = (-1, 5)}}. Stopping at {{(-2, 4)}} forgets to add back the centre!",
+          "Vector from {{C(1, 1)}} is {{col(4, 2)}}. Rotating {{90°}} ACW gives {{col(-2, 4)}}. Adding back to {{C(1, 1)}} gives {{(1 - 2, 1 + 4) = (-1, 5)}}. Stopping at {{(-2, 4)}} forgets to add back the centre!",
       },
       {
         id: "transformations-similarity-m1-q14",
@@ -210,10 +210,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "The centre {{C(2, 3)}} must be the exact midpoint of {{(6, -1)}} and its image.",
-          "Vector from {{C(2, 3)}} to {{(6, -1)}} is {{(4, -4)}}; reverse it to {{(-4, 4)}} and add to {{C(2, 3)}}.",
+          "Vector from {{C(2, 3)}} to {{(6, -1)}} is {{col(4, -4)}}; reverse it to {{col(-4, 4)}} and add to {{C(2, 3)}}.",
         ],
         explanation:
-          "Vector from {{C(2, 3)}} is {{(4, -4)}}. Reversing gives {{(-4, 4)}}; adding to {{(2, 3)}} gives {{(-2, 7)}}. Check: midpoint of {{(6, -1)}} and {{(-2, 7)}} is {{(2, 3)}}.",
+          "Vector from {{C(2, 3)}} is {{col(4, -4)}}. Reversing gives {{col(-4, 4)}}; adding to {{(2, 3)}} gives {{(-2, 7)}}. Check: midpoint of {{(6, -1)}} and {{(-2, 7)}} is {{(2, 3)}}.",
       },
       {
         id: "transformations-similarity-m1-q15",
@@ -295,26 +295,26 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Find the vector from centre {{C(1, -1)}} to {{M(-2, 4)}}: watch the double negative in {{4 - (-1)}}.",
-          "Vector {{CM = (-3, 5)}}. Rotate {{90°}} clockwise using {{(dx, dy) -> (dy, -dx)}} to get {{(5, 3)}}, then add back onto {{C(1, -1)}}.",
+          "Vector {{CM = col(-3, 5)}}. Rotate {{90°}} clockwise using {{col(dx, dy) -> col(dy, -dx)}} to get {{col(5, 3)}}, then add back onto {{C(1, -1)}}.",
         ],
         explanation:
-          "Vector {{CM = (-2 - 1, 4 - (-1)) = (-3, 5)}}. Rotating {{90°}} clockwise gives {{(5, 3)}}, and adding to {{C(1, -1)}} gives {{(1 + 5, -1 + 3) = (6, 2)}}. Stopping at {{(5, 3)}} forgets to add back the centre, while {{(-4, -4)}} rotates {{90°}} anticlockwise.",
+          "Vector {{CM = col(-2 - 1, 4 - (-1)) = col(-3, 5)}}. Rotating {{90°}} clockwise gives {{col(5, 3)}}, and adding to {{C(1, -1)}} gives {{(1 + 5, -1 + 3) = (6, 2)}}. Stopping at {{(5, 3)}} forgets to add back the centre, while {{(-4, -4)}} rotates {{90°}} anticlockwise.",
       },
       {
         id: "transformations-similarity-m1-q20",
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "reflection-translation",
-        question: "Point {{R(-3, 2)}} is first translated by vector {{(5, -6)}} to {{R'}}, and then {{R'}} is reflected in the vertical line {{x = -1}} to give {{R''}}. What are the coordinates of {{R''}}?",
+        question: "Point {{R(-3, 2)}} is first translated by vector {{col(5, -6)}} to {{R'}}, and then {{R'}} is reflected in the vertical line {{x = -1}} to give {{R''}}. What are the coordinates of {{R''}}?",
         options: ["{{(6, -4)}}", "{{(-2, -4)}}", "{{(-4, -4)}}", "{{(2, 2)}}"],
         answerIndex: 2,
         hints: [
-          "Apply the translation first: add {{(5, -6)}} to {{R(-3, 2)}} to locate {{R'}}.",
+          "Apply the translation first: add {{col(5, -6)}} to {{R(-3, 2)}} to locate {{R'}}.",
           "{{R' = (2, -4)}}. Now reflect {{(2, -4)}} across vertical line {{x = -1}}, keeping {{y = -4}} fixed.",
           "{{x = 2}} is {{3}} units right of {{x = -1}}, so step {{3}} units left of {{-1}}.",
         ],
         explanation:
-          "Translating {{(-3, 2)}} by {{(5, -6)}} gives {{R'(2, -4)}}. Reflecting {{(2, -4)}} in {{x = -1}} gives {{x'' = 2(-1) - 2 = -4}} with {{y'' = -4}}, so {{R''(-4, -4)}}. Performing the steps in reverse order wrongly gives {{(6, -4)}}, while reflecting in {{x = 0}} gives {{(-2, -4)}}.",
+          "Translating {{(-3, 2)}} by {{col(5, -6)}} gives {{R'(2, -4)}}. Reflecting {{(2, -4)}} in {{x = -1}} gives {{x'' = 2(-1) - 2 = -4}} with {{y'' = -4}}, so {{R''(-4, -4)}}. Performing the steps in reverse order wrongly gives {{(6, -4)}}, while reflecting in {{x = 0}} gives {{(-2, -4)}}.",
       },
     ],
   },
@@ -376,11 +376,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(7, 8)}}", "{{(8, 10)}}", "{{(6, 6)}}", "{{(10, 11)}}"],
         answerIndex: 0,
         hints: [
-          "Find the vector from centre {{C(1, 2)}} to {{(4, 5)}}: {{(4 - 1, 5 - 2) = (3, 3)}}.",
-          "Double that vector to {{(6, 6)}}, then add it onto centre {{C(1, 2)}} (not onto {{(4, 5)}}!).",
+          "Find the vector from centre {{C(1, 2)}} to {{(4, 5)}}: {{col(4 - 1, 5 - 2) = col(3, 3)}}.",
+          "Double that vector to {{col(6, 6)}}, then add it onto centre {{C(1, 2)}} (not onto {{(4, 5)}}!).",
         ],
         explanation:
-          "Vector from {{C(1, 2)}} is {{(3, 3)}}; multiplying by {{2}} gives {{(6, 6)}}; adding to {{C(1, 2)}} gives {{(7, 8)}}. Writing {{(8, 10)}} ignores the centre and enlarges from {{(0, 0)}}.",
+          "Vector from {{C(1, 2)}} is {{col(3, 3)}}; multiplying by {{2}} gives {{col(6, 6)}}; adding to {{C(1, 2)}} gives {{(7, 8)}}. Writing {{(8, 10)}} ignores the centre and enlarges from {{(0, 0)}}.",
       },
       {
         id: "transformations-similarity-m2-q05",
@@ -391,11 +391,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(9, -3)}}", "{{(6, -6)}}", "{{(9, -7)}}", "{{(7, -5)}}"],
         answerIndex: 3,
         hints: [
-          "Subtract the centre from the point: {{(3 - 1, -1 - 1) = (2, -2)}}.",
-          "Multiply {{(2, -2)}} by {{3}} to get {{(6, -6)}}, then add back to {{C(1, 1)}}.",
+          "Subtract the centre from the point: {{col(3 - 1, -1 - 1) = col(2, -2)}}.",
+          "Multiply {{col(2, -2)}} by {{3}} to get {{col(6, -6)}}, then add back to {{C(1, 1)}}.",
         ],
         explanation:
-          "Vector {{CP = (2, -2)}}; {{3 * CP = (6, -6)}}; image {{= (1 + 6, 1 - 6) = (7, -5)}}. Adding {{(6, -6)}} to {{(3, -1)}} instead of {{C}} wrongly gives {{(9, -7)}}.",
+          "Vector {{CP = col(2, -2)}}; {{3 * CP = col(6, -6)}}; image {{= (1 + 6, 1 - 6) = (7, -5)}}. Adding {{col(6, -6)}} to {{(3, -1)}} instead of {{C}} wrongly gives {{(9, -7)}}.",
       },
       {
         id: "transformations-similarity-m2-q06",
@@ -406,11 +406,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(4.5, 3.5)}}", "{{(5, 5)}}", "{{(4, 2)}}", "{{(6, 4)}}"],
         answerIndex: 1,
         hints: [
-          "Find the vector from {{C(1, 3)}} to {{(9, 7)}}: {{(8, 4)}}.",
-          "Halve the vector to {{(4, 2)}}, then add it to the centre {{C(1, 3)}}.",
+          "Find the vector from {{C(1, 3)}} to {{(9, 7)}}: {{col(8, 4)}}.",
+          "Halve the vector to {{col(4, 2)}}, then add it to the centre {{C(1, 3)}}.",
         ],
         explanation:
-          "Vector {{CP = (8, 4)}}. Half of that is {{(4, 2)}}. Adding to {{C(1, 3)}} gives {{(1 + 4, 3 + 2) = (5, 5)}} — notice that for {{k = 1/2}}, the image is the exact midpoint of {{C}} and {{P}}!",
+          "Vector {{CP = col(8, 4)}}. Half of that is {{col(4, 2)}}. Adding to {{C(1, 3)}} gives {{(1 + 4, 3 + 2) = (5, 5)}} — notice that for {{k = 1/2}}, the image is the exact midpoint of {{C}} and {{P}}!",
       },
       {
         id: "transformations-similarity-m2-q07",
@@ -421,11 +421,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(3, 3)}}", "{{(3, 4)}}", "{{(4, 7)}}", "{{(7, 10)}}"],
         answerIndex: 2,
         hints: [
-          "Find the vector from centre {{C(1, 4)}} to {{(10, 13)}}: {{(9, 9)}}.",
-          "Divide both components by {{3}} to get {{(3, 3)}}, then add onto {{C(1, 4)}}.",
+          "Find the vector from centre {{C(1, 4)}} to {{(10, 13)}}: {{col(9, 9)}}.",
+          "Divide both components by {{3}} to get {{col(3, 3)}}, then add onto {{C(1, 4)}}.",
         ],
         explanation:
-          "Vector {{CP = (9, 9)}}; one-third of it is {{(3, 3)}}; adding to {{C(1, 4)}} gives {{(4, 7)}}. Stopping at {{(3, 3)}} forgets to start from centre {{C}}.",
+          "Vector {{CP = col(9, 9)}}; one-third of it is {{col(3, 3)}}; adding to {{C(1, 4)}} gives {{(4, 7)}}. Stopping at {{(3, 3)}} forgets to start from centre {{C}}.",
       },
       {
         id: "transformations-similarity-m2-q08",
@@ -437,10 +437,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "With scale factor {{2}}, the distance from centre {{C}} to {{A'}} is twice the distance from {{C}} to {{A}} — so {{A}} is the midpoint of {{C}} and {{A'}}!",
-          "Step backwards from {{A(3, 2)}} by the same vector that goes from {{A'(7, 4)}} to {{A(3, 2)}}: {{(-4, -2)}}.",
+          "Step backwards from {{A(3, 2)}} by the same vector that goes from {{A'(7, 4)}} to {{A(3, 2)}}: {{col(-4, -2)}}.",
         ],
         explanation:
-          "The step from {{A(3, 2)}} to {{A'(7, 4)}} is {{(4, 2)}}, so with {{k = 2}} the centre is {{(4, 2)}} behind {{A}}: {{(3 - 4, 2 - 2) = (-1, 0)}}. Check: vector from {{(-1, 0)}} to {{A}} is {{(4, 2)}} and doubled is {{(8, 4)}}, landing on {{(7, 4)}}.",
+          "The step from {{A(3, 2)}} to {{A'(7, 4)}} is {{col(4, 2)}}, so with {{k = 2}} the centre is {{col(4, 2)}} behind {{A}}: {{(3 - 4, 2 - 2) = (-1, 0)}}. Check: vector from {{(-1, 0)}} to {{A}} is {{col(4, 2)}} and doubled is {{col(8, 4)}}, landing on {{(7, 4)}}.",
       },
       {
         id: "transformations-similarity-m2-q09",
@@ -452,10 +452,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "With scale factor {{3}}, vector {{PP'}} is {{2}} times vector {{CP}} (since {{CP' = 3 * CP}}).",
-          "{{PP' = (4, 4)}}, so {{CP = (2, 2)}}. Subtract {{(2, 2)}} from {{P(2, 4)}} to find {{C}}.",
+          "{{PP' = col(4, 4)}}, so {{CP = col(2, 2)}}. Subtract {{col(2, 2)}} from {{P(2, 4)}} to find {{C}}.",
         ],
         explanation:
-          "Since {{CP' = 3 * CP}}, the gap {{PP' = 2 * CP = (4, 4)}}, so {{CP = (2, 2)}}. Thus {{C = (2 - 2, 4 - 2) = (0, 2)}}. Check: {{3 * (2, 2) = (6, 6)}} from {{(0, 2)}} reaches {{(6, 8)}}.",
+          "Since {{CP' = 3 * CP}}, the gap {{PP' = 2 * CP = col(4, 4)}}, so {{CP = col(2, 2)}}. Thus {{C = (2 - 2, 4 - 2) = (0, 2)}}. Check: {{3 * col(2, 2) = col(6, 6)}} from {{(0, 2)}} reaches {{(6, 8)}}.",
       },
       {
         id: "transformations-similarity-m2-q10",
@@ -516,11 +516,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(7.5, 1.5)}}", "{{(6, 1)}}", "{{(7, 1.5)}}", "{{(7, 1)}}"],
         answerIndex: 3,
         hints: [
-          "Find the vector from {{C(1, 1)}} to {{(5, 1)}}: {{(4, 0)}}.",
-          "Multiply {{(4, 0)}} by {{1.5}} to get {{(6, 0)}}, then add back to {{C(1, 1)}}.",
+          "Find the vector from {{C(1, 1)}} to {{(5, 1)}}: {{col(4, 0)}}.",
+          "Multiply {{col(4, 0)}} by {{1.5}} to get {{col(6, 0)}}, then add back to {{C(1, 1)}}.",
         ],
         explanation:
-          "Vector {{CP = (4, 0)}}; {{1.5 * (4, 0) = (6, 0)}}; adding to {{C(1, 1)}} gives {{(7, 1)}}. Multiplying {{(5, 1)}} directly by {{1.5}} ignores the centre and gives {{(7.5, 1.5)}}.",
+          "Vector {{CP = col(4, 0)}}; {{1.5 * col(4, 0) = col(6, 0)}}; adding to {{C(1, 1)}} gives {{(7, 1)}}. Multiplying {{(5, 1)}} directly by {{1.5}} ignores the centre and gives {{(7.5, 1.5)}}.",
       },
       {
         id: "transformations-similarity-m2-q14",
@@ -533,10 +533,10 @@ export const mcqPapers: Paper[] = [
         hints: [
           "First find the scale factor from the vertical segment: {{AB = 3 - 1 = 2}} and {{A'B' = 11 - 5 = 6}}, so {{k = 6 / 2 = 3}}.",
           "Alternatively, find where the ray line through {{A(2, 1)}} and {{A'(4, 5)}} (gradient {{2}}) crosses the ray through {{B(2, 3)}} and {{B'(4, 11)}} (gradient {{4}}).",
-          "From {{k = 3}}, {{AA' = (2, 4) = 2 * CA}}, so {{CA = (1, 2)}} and {{C = A - (1, 2)}}.",
+          "From {{k = 3}}, {{AA' = col(2, 4) = 2 * CA}}, so {{CA = col(1, 2)}}. Subtract that vector from {{A(2, 1)}} to find {{C}}.",
         ],
         explanation:
-          "Since {{(A'B')/(AB) = 6 / 2 = 3}}, the scale factor is {{3}}. Thus {{2 * CA = AA' = (2, 4)}}, giving {{CA = (1, 2)}} and centre {{C = (2 - 1, 1 - 2) = (1, -1)}}. Check on {{B}}: {{CB = (1, 4)}}, {{3 * CB = (3, 12)}}, landing on {{(4, 11)}}.",
+          "Since {{(A'B')/(AB) = 6 / 2 = 3}}, the scale factor is {{3}}. Thus {{2 * CA = AA' = col(2, 4)}}, giving {{CA = col(1, 2)}} and centre {{C = (2 - 1, 1 - 2) = (1, -1)}}. Check on {{B}}: {{CB = col(1, 4)}}, {{3 * CB = col(3, 12)}}, landing on {{(4, 11)}}.",
       },
       {
         id: "transformations-similarity-m2-q15",
@@ -562,11 +562,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(3, 0)}}", "{{(4, -4)}}", "{{(1, 2)}}", "{{(9, -6)}}"],
         answerIndex: 0,
         hints: [
-          "Find the vector from centre {{C(-1, 4)}} to {{P(5, -2)}}: {{(5 - (-1), -2 - 4) = (6, -6)}}.",
-          "Multiply {{(6, -6)}} by {{2/3}} to get {{(4, -4)}}, then add that vector onto centre {{C(-1, 4)}}.",
+          "Find the vector from centre {{C(-1, 4)}} to {{P(5, -2)}}: {{col(5 - (-1), -2 - 4) = col(6, -6)}}.",
+          "Multiply {{col(6, -6)}} by {{2/3}} to get {{col(4, -4)}}, then add that vector onto centre {{C(-1, 4)}}.",
         ],
         explanation:
-          "Vector {{CP = (6, -6)}}. Scaling by {{2/3}} gives {{(4, -4)}}, and adding to {{C(-1, 4)}} lands at {{(-1 + 4, 4 - 4) = (3, 0)}}. Stopping at {{(4, -4)}} forgets to add centre {{C}}, while adding {{(4, -4)}} onto {{P}} wrongly gives {{(9, -6)}}.",
+          "Vector {{CP = col(6, -6)}}. Scaling by {{2/3}} gives {{col(4, -4)}}, and adding to {{C(-1, 4)}} lands at {{(-1 + 4, 4 - 4) = (3, 0)}}. Stopping at {{(4, -4)}} forgets to add centre {{C}}, while adding {{col(4, -4)}} onto {{P}} wrongly gives {{(9, -6)}}.",
       },
       {
         id: "transformations-similarity-m2-q17",
@@ -578,10 +578,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Work backwards using the inverse scale factor {{2}} from the same centre {{C(2, -3)}}.",
-          "Vector {{CA' = (5 - 2, 1 - (-3)) = (3, 4)}}. Double it to {{(6, 8)}} and add to {{C(2, -3)}}.",
+          "Vector {{CA' = col(5 - 2, 1 - (-3)) = col(3, 4)}}. Double it to {{col(6, 8)}} and add to {{C(2, -3)}}.",
         ],
         explanation:
-          "Since {{CA' = (3, 4)}} is half of {{CA}}, we double it to get {{CA = (6, 8)}} and add to centre {{C(2, -3)}}: {{A = (2 + 6, -3 + 8) = (8, 5)}}. Doubling {{(5, 1)}} directly to {{(10, 2)}} ignores the centre, and {{(3.5, -1)}} halves again instead of reversing.",
+          "Since {{CA' = col(3, 4)}} is half of {{CA}}, we double it to get {{CA = col(6, 8)}} and add to centre {{C(2, -3)}}: {{A = (2 + 6, -3 + 8) = (8, 5)}}. Doubling {{(5, 1)}} directly to {{(10, 2)}} ignores the centre, and {{(3.5, -1)}} halves again instead of reversing.",
       },
       {
         id: "transformations-similarity-m2-q18",
@@ -601,7 +601,7 @@ export const mcqPapers: Paper[] = [
           "Multiplying a vector by {{4}} keeps its direction (gradient) identical while multiplying its length by {{4}}.",
         ],
         explanation:
-          "Under an enlargement of scale factor {{4}}, the vector {{P'Q' = 4 * (3, 1) = (12, 4)}}, so {{P'Q'}} has the exact same gradient {{1/3}} (parallel to {{PQ}}) and is {{4}} times as long. Multiplying the gradient by {{4}} is a classic trap, and {{16}} times applies to area, not side length.",
+          "Under an enlargement of scale factor {{4}}, the vector {{P'Q' = 4 * col(3, 1) = col(12, 4)}}, so {{P'Q'}} has the exact same gradient {{1/3}} (parallel to {{PQ}}) and is {{4}} times as long. Multiplying the gradient by {{4}} is a classic trap, and {{16}} times applies to area, not side length.",
       },
       {
         id: "transformations-similarity-m2-q19",
@@ -613,10 +613,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "With scale factor {{1/2}}, the image {{K'}} sits halfway between the centre {{C}} and the original point {{K}}.",
-          "The step from {{K(10, 2)}} to {{K'(4, 5)}} is {{(-6, 3)}} — repeat that same step from {{K'(4, 5)}} to reach {{C}}.",
+          "The step from {{K(10, 2)}} to {{K'(4, 5)}} is {{col(-6, 3)}} — repeat that same step from {{K'(4, 5)}} to reach {{C}}.",
         ],
         explanation:
-          "Because {{k = 1/2}}, {{K'(4, 5)}} is the midpoint of {{C}} and {{K(10, 2)}}. Stepping by {{(-6, 3)}} again from {{K'}} gives {{C = (4 - 6, 5 + 3) = (-2, 8)}}. Taking {{(7, 3.5)}} finds the midpoint of {{K}} and {{K'}}, placing {{C}} on the wrong side of {{K'}}.",
+          "Because {{k = 1/2}}, {{K'(4, 5)}} is the midpoint of {{C}} and {{K(10, 2)}}. Stepping by {{col(-6, 3)}} again from {{K'}} gives {{C = (4 - 6, 5 + 3) = (-2, 8)}}. Taking {{(7, 3.5)}} finds the midpoint of {{K}} and {{K'}}, placing {{C}} on the wrong side of {{K'}}.",
       },
       {
         id: "transformations-similarity-m2-q20",
@@ -848,10 +848,10 @@ export const mcqPapers: Paper[] = [
         guideRef: "reflection-translation",
         question: "A shape is reflected in the line {{x = 0}} and then reflected in the line {{x = 3}}. What SINGLE transformation maps the original shape directly onto the final image?",
         options: [
-          "Translation by vector {{(6, 0)}}",
-          "Translation by vector {{(3, 0)}}",
+          "Translation by vector {{col(6, 0)}}",
+          "Translation by vector {{col(3, 0)}}",
           "Reflection in the line {{x = 1.5}}",
-          "Translation by vector {{(-6, 0)}}",
+          "Translation by vector {{col(-6, 0)}}",
         ],
         answerIndex: 0,
         hints: [
@@ -859,7 +859,7 @@ export const mcqPapers: Paper[] = [
           "{{(1, 2)}} reflects in {{x = 0}} to {{(-1, 2)}}, which is {{4}} units left of {{x = 3}}, so it reflects to {{(7, 2)}}.",
         ],
         explanation:
-          "Reflecting {{(x, y)}} in {{x = 0}} gives {{(-x, y)}}, and reflecting in {{x = 3}} gives {{(6 - (-x), y) = (x + 6, y)}} — a translation by {{(6, 0)}} (twice the gap between the parallel mirrors!).",
+          "Reflecting {{(x, y)}} in {{x = 0}} gives {{(-x, y)}}, and reflecting in {{x = 3}} gives {{(6 - (-x), y) = (x + 6, y)}} — a translation by vector {{col(6, 0)}} (twice the gap between the parallel mirrors!).",
       },
       {
         id: "transformations-similarity-m3-q14",
@@ -887,15 +887,15 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "reflection-translation",
-        question: "Triangle {{T}} is translated by vector {{(3, -2)}} and then translated by vector {{(-5, 6)}} to give {{T'}}. Which single translation vector maps {{T'}} BACK onto {{T}}?",
-        options: ["{{(-2, 4)}}", "{{(2, -4)}}", "{{(8, -8)}}", "{{(-2, -4)}}"],
+        question: "Triangle {{T}} is translated by vector {{col(3, -2)}} and then translated by vector {{col(-5, 6)}} to give {{T'}}. Which single translation vector maps {{T'}} BACK onto {{T}}?",
+        options: ["{{col(-2, 4)}}", "{{col(2, -4)}}", "{{col(8, -8)}}", "{{col(-2, -4)}}"],
         answerIndex: 1,
         hints: [
-          "First combine the two forward translations by adding their components: {{(3 + (-5), -2 + 6)}}.",
-          "The combined forward vector is {{(-2, 4)}}. Now reverse it to go from {{T'}} back to {{T}}!",
+          "First combine the two forward translations by adding their components: {{col(3 + (-5), -2 + 6)}}.",
+          "The combined forward vector is {{col(-2, 4)}}. Now reverse it to go from {{T'}} back to {{T}}!",
         ],
         explanation:
-          "The net translation from {{T}} to {{T'}} is {{(3 - 5, -2 + 6) = (-2, 4)}}. To map {{T'}} back to {{T}}, negate both components to get {{(2, -4)}}.",
+          "The net translation from {{T}} to {{T'}} is {{col(3 - 5, -2 + 6) = col(-2, 4)}}. To map {{T'}} back to {{T}}, negate both components to get {{col(2, -4)}}.",
       },
       {
         id: "transformations-similarity-m3-q16",
@@ -949,9 +949,9 @@ export const mcqPapers: Paper[] = [
         guideRef: "reflection-translation",
         question: "A triangle is reflected in the horizontal line {{y = 4}} and then its image is reflected in the horizontal line {{y = -1}}. Which SINGLE transformation maps the original triangle directly onto the final image?",
         options: [
-          "Translation by vector {{(0, -5)}}",
-          "Translation by vector {{(0, 10)}}",
-          "Translation by vector {{(0, -10)}}",
+          "Translation by vector {{col(0, -5)}}",
+          "Translation by vector {{col(0, 10)}}",
+          "Translation by vector {{col(0, -10)}}",
           "Reflection in the line {{y = 1.5}}",
         ],
         answerIndex: 2,
@@ -961,7 +961,7 @@ export const mcqPapers: Paper[] = [
           "Find the single vector from {{(2, 3)}} to {{(2, -7)}}.",
         ],
         explanation:
-          "Reflecting {{(x, y)}} in {{y = 4}} gives {{(x, 8 - y)}}, and reflecting that in {{y = -1}} gives {{(x, -2 - (8 - y)) = (x, y - 10)}} — a **translation by vector {{(0, -10)}}** (twice the {{5}}-unit downward step between the parallel mirrors). Shifting by {{(0, -5)}} forgets to double the gap, and {{(0, 10)}} reverses the order.",
+          "Reflecting {{(x, y)}} in {{y = 4}} gives {{(x, 8 - y)}}, and reflecting that in {{y = -1}} gives {{(x, -2 - (8 - y)) = (x, y - 10)}} — a **translation by vector {{col(0, -10)}}** (twice the {{5}}-unit downward step between the parallel mirrors). Shifting by {{col(0, -5)}} forgets to double the gap, and {{col(0, 10)}} reverses the order.",
       },
       {
         id: "transformations-similarity-m3-q20",
@@ -976,7 +976,7 @@ export const mcqPapers: Paper[] = [
           "Which single point stays right underneath the pin?",
         ],
         explanation:
-          "Under any rotation that is not a multiple of {{360°}}, the ONLY invariant point is the centre of rotation itself, {{(-2, 3)}}, because its vector from {{C}} is {{(0, 0)}}. Choosing {{(0, 0)}} assumes rotations always pivot around the origin, and {{(-3, -2)}} mistakenly rotates {{(-2, 3)}} about {{(0, 0)}}.",
+          "Under any rotation that is not a multiple of {{360°}}, the ONLY invariant point is the centre of rotation itself, {{(-2, 3)}}, because its vector from {{C}} is {{col(0, 0)}}. Choosing {{(0, 0)}} assumes rotations always pivot around the origin, and {{(-3, -2)}} mistakenly rotates {{(-2, 3)}} about {{(0, 0)}}.",
       },
     ],
   },
@@ -1019,7 +1019,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "reflection-translation",
-        question: "A drone at grid coordinate {{(-7, 4)}} follows the translation vector {{(9, -6)}}. What is its new position?",
+        question: "A drone at grid coordinate {{(-7, 4)}} follows the translation vector {{col(9, -6)}}. What is its new position?",
         options: ["{{(-16, 10)}}", "{{(2, 10)}}", "{{(-16, -2)}}", "{{(2, -2)}}"],
         answerIndex: 3,
         hints: [
@@ -1094,30 +1094,30 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "reflection-translation",
-        question: "Shape {{S}} is translated by vector {{(-3, 5)}} and then by vector {{(8, -2)}}. Which SINGLE column vector has the exact same effect?",
-        options: ["{{(-11, 7)}}", "{{(-5, -3)}}", "{{(5, 7)}}", "{{(5, 3)}}"],
+        question: "Shape {{S}} is translated by vector {{col(-3, 5)}} and then by vector {{col(8, -2)}}. Which SINGLE column vector has the exact same effect?",
+        options: ["{{col(-11, 7)}}", "{{col(-5, -3)}}", "{{col(5, 7)}}", "{{col(5, 3)}}"],
         answerIndex: 3,
         hints: [
           "Combine two successive translations by adding their horizontal parts together and their vertical parts together.",
-          "Compute {{(-3 + 8, 5 + (-2))}}.",
+          "Compute {{col(-3 + 8, 5 + (-2))}}.",
         ],
         explanation:
-          "Adding the two translation vectors gives {{(-3 + 8, 5 - 2) = (5, 3)}}. Subtracting the second vector wrongly gives {{(-11, 7)}}, while {{(-5, -3)}} gives the inverse vector mapping the image back to {{S}}.",
+          "Adding the two translation vectors gives {{col(-3 + 8, 5 - 2) = col(5, 3)}}. Subtracting the second vector wrongly gives {{col(-11, 7)}}, while {{col(-5, -3)}} gives the inverse vector mapping the image back to {{S}}.",
       },
       {
         id: "transformations-similarity-m4-q09",
         kind: "mcq",
         difficulty: "core",
         guideRef: "reflection-translation",
-        question: "Vertex {{G}} of a tile is translated by vector {{(7, -4)}} to land at {{G'(-1, 3)}}. What were the starting coordinates of {{G}}?",
+        question: "Vertex {{G}} of a tile is translated by vector {{col(7, -4)}} to land at {{G'(-1, 3)}}. What were the starting coordinates of {{G}}?",
         options: ["{{(6, -1)}}", "{{(-8, -1)}}", "{{(-8, 7)}}", "{{(8, -7)}}"],
         answerIndex: 2,
         hints: [
-          "To work backwards from {{G'(-1, 3)}} to {{G}}, undo the vector {{(7, -4)}} by applying {{(-7, +4)}}.",
+          "To work backwards from {{G'(-1, 3)}} to {{G}}, undo the vector {{col(7, -4)}} by applying {{col(-7, 4)}}.",
           "Compute {{(-1 - 7, 3 + 4)}}.",
         ],
         explanation:
-          "Reversing {{(7, -4)}} gives {{(-7, 4)}}, so {{G = (-1 - 7, 3 + 4) = (-8, 7)}} (check: {{(-8 + 7, 7 - 4) = (-1, 3)}}). Adding {{(7, -4)}} again wrongly moves forward to {{(6, -1)}}.",
+          "Reversing {{col(7, -4)}} gives {{col(-7, 4)}}, so {{G = (-1 - 7, 3 + 4) = (-8, 7)}} (check: {{(-8 + 7, 7 - 4) = (-1, 3)}}). Adding {{col(7, -4)}} again wrongly moves forward to {{(6, -1)}}.",
       },
       {
         id: "transformations-similarity-m4-q10",
@@ -1125,14 +1125,14 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "reflection-translation",
         question: "Rectangle {{A}} has left edge on {{x = 1}} and right edge on {{x = 4}}. After a horizontal translation right, Rectangle {{B}} has left edge on {{x = 6}} and right edge on {{x = 9}}. What is the translation vector from {{A}} to {{B}}?",
-        options: ["{{(5, 0)}}", "{{(2, 0)}}", "{{(-5, 0)}}", "{{(8, 0)}}"],
+        options: ["{{col(5, 0)}}", "{{col(2, 0)}}", "{{col(-5, 0)}}", "{{col(8, 0)}}"],
         answerIndex: 0,
         hints: [
           "Never measure the empty gap between the two shapes — track ONE edge to its exact matching image edge!",
           "The left edge moves from {{x = 1}} to {{x = 6}} with no vertical shift.",
         ],
         explanation:
-          "Tracking the left edge from {{x = 1}} to {{x = 6}} gives {{dx = 6 - 1 = 5}} and {{dy = 0}}, so the vector is {{(5, 0)}}. Choosing {{(2, 0)}} falls into the classic trap of counting the {{2}}-unit gap between {{x = 4}} and {{x = 6}}.",
+          "Tracking the left edge from {{x = 1}} to {{x = 6}} gives {{dx = 6 - 1 = 5}} and {{dy = 0}}, so the vector is {{col(5, 0)}}. Choosing {{col(2, 0)}} falls into the classic trap of counting the {{2}}-unit gap between {{x = 4}} and {{x = 6}}.",
       },
       {
         id: "transformations-similarity-m4-q11",
@@ -1173,11 +1173,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(3, 3)}}", "{{(1, 4)}}", "{{(-5, -2)}}", "{{(2, 1)}}"],
         answerIndex: 1,
         hints: [
-          "Find the vector from centre {{C(-2, 1)}} to {{(1, -2)}}: {{(1 - (-2), -2 - 1) = (3, -3)}}.",
-          "Rotate {{(3, -3)}} by {{90°}} anticlockwise using {{(dx, dy) -> (-dy, dx)}} to get {{(3, 3)}}, then add back onto {{C(-2, 1)}}.",
+          "Find the vector from centre {{C(-2, 1)}} to {{(1, -2)}}: {{col(1 - (-2), -2 - 1) = col(3, -3)}}.",
+          "Rotate {{col(3, -3)}} by {{90°}} anticlockwise using {{col(dx, dy) -> col(-dy, dx)}} to get {{col(3, 3)}}, then add back onto {{C(-2, 1)}}.",
         ],
         explanation:
-          "Vector from {{C(-2, 1)}} is {{(3, -3)}}. Rotating {{90°}} ACW gives {{(3, 3)}}, and adding to {{C(-2, 1)}} gives {{(-2 + 3, 1 + 3) = (1, 4)}}. Stopping at {{(3, 3)}} forgets to add back the centre, while {{(-5, -2)}} rotates {{90°}} clockwise.",
+          "Vector from {{C(-2, 1)}} is {{col(3, -3)}}. Rotating {{90°}} ACW gives {{col(3, 3)}}, and adding to {{C(-2, 1)}} gives {{(-2 + 3, 1 + 3) = (1, 4)}}. Stopping at {{(3, 3)}} forgets to add back the centre, while {{(-5, -2)}} rotates {{90°}} clockwise.",
       },
       {
         id: "transformations-similarity-m4-q14",
@@ -1234,7 +1234,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "reflection-translation",
-        question: "Under a translation by a non-zero column vector {{(dx, dy)}}, how many points on the coordinate plane are **invariant**?",
+        question: "Under a translation by a non-zero column vector {{col(dx, dy)}}, how many points on the coordinate plane are **invariant**?",
         options: [
           "Exactly one point, at the origin",
           "Every point along one straight line",
@@ -1258,12 +1258,12 @@ export const mcqPapers: Paper[] = [
         options: ["{{(3, 3)}}", "{{(1, 2)}}", "{{(2, 1)}}", "{{(5, 4)}}"],
         answerIndex: 1,
         hints: [
-          "Let the centre be {{C(a, b)}}. Vector {{CP = (4 - a, 1 - b)}} rotates {{90°}} anticlockwise to {{(b - 1, 4 - a)}}.",
+          "Let the centre be {{C(a, b)}}. Vector {{CP = col(4 - a, 1 - b)}} rotates {{90°}} anticlockwise to {{col(b - 1, 4 - a)}}.",
           "Adding back to {{(a, b)}} gives {{a + b - 1 = 2}} and {{b + 4 - a = 5}}, so {{a + b = 3}} and {{b - a = 1}}.",
           "Solve those two equations and check your centre on {{Q(4, 3) -> Q'(0, 5)}}!",
         ],
         explanation:
-          "Solving {{a + b = 3}} and {{b - a = 1}} gives {{b = 2}} and {{a = 1}}, so {{C(1, 2)}}. Check: {{CP = (3, -1) -> (1, 3)}} gives {{(2, 5)}}, and {{CQ = (3, 1) -> (-1, 3)}} gives {{(0, 5)}}. Choosing {{(3, 3)}} takes the midpoint of {{P}} and {{P'}} (only valid for {{180°}}), while {{(5, 4)}} solves for {{90°}} clockwise on {{P}} and fails on {{Q}}.",
+          "Solving {{a + b = 3}} and {{b - a = 1}} gives {{b = 2}} and {{a = 1}}, so {{C(1, 2)}}. Check: {{CP = col(3, -1) -> col(1, 3)}} gives {{(2, 5)}}, and {{CQ = col(3, 1) -> col(-1, 3)}} gives {{(0, 5)}}. Choosing {{(3, 3)}} takes the midpoint of {{P}} and {{P'}} (only valid for {{180°}}), while {{(5, 4)}} solves for {{90°}} clockwise on {{P}} and fails on {{Q}}.",
       },
       {
         id: "transformations-similarity-m4-q19",
@@ -1363,10 +1363,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Every point moves along a ray away from the centre {{C}} by multiplying its vector from {{C}} by {{3}}.",
-          "Which point has vector {{(0, 0)}} from centre {{C(-2, 5)}}?",
+          "Which point has vector {{col(0, 0)}} from centre {{C(-2, 5)}}?",
         ],
         explanation:
-          "The centre of enlargement {{(-2, 5)}} has vector {{(0, 0)}} from itself, and {{3 * (0, 0) = (0, 0)}}, so {{(-2, 5)}} is the unique invariant point. The origin {{(0, 0)}} moves unless the centre is at {{(0, 0)}}.",
+          "The centre of enlargement {{(-2, 5)}} has vector {{col(0, 0)}} from itself, and {{3 * col(0, 0) = col(0, 0)}}, so {{(-2, 5)}} is the unique invariant point. The origin {{(0, 0)}} moves unless the centre is at {{(0, 0)}}.",
       },
       {
         id: "transformations-similarity-m5-q05",
@@ -1377,11 +1377,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(8, -12)}}", "{{(12, -8)}}", "{{(14, -11)}}", "{{(11, -9)}}"],
         answerIndex: 3,
         hints: [
-          "Find the vector from {{C(-1, -1)}} to {{A(2, -3)}}: {{(2 - (-1), -3 - (-1)) = (3, -2)}}.",
-          "Multiply {{(3, -2)}} by {{4}} to get {{(12, -8)}}, then add back onto centre {{C(-1, -1)}}.",
+          "Find the vector from {{C(-1, -1)}} to {{A(2, -3)}}: {{col(2 - (-1), -3 - (-1)) = col(3, -2)}}.",
+          "Multiply {{col(3, -2)}} by {{4}} to get {{col(12, -8)}}, then add back onto centre {{C(-1, -1)}}.",
         ],
         explanation:
-          "Vector {{CA = (3, -2)}}; scaling by {{4}} gives {{(12, -8)}}; adding to centre {{C(-1, -1)}} gives {{(-1 + 12, -1 - 8) = (11, -9)}}. Adding {{(12, -8)}} to {{A(2, -3)}} instead of {{C}} wrongly lands at {{(14, -11)}}, and {{(8, -12)}} enlarges from {{(0, 0)}}.",
+          "Vector {{CA = col(3, -2)}}; scaling by {{4}} gives {{col(12, -8)}}; adding to centre {{C(-1, -1)}} gives {{(-1 + 12, -1 - 8) = (11, -9)}}. Adding {{col(12, -8)}} to {{A(2, -3)}} instead of {{C}} wrongly lands at {{(14, -11)}}, and {{(8, -12)}} enlarges from {{(0, 0)}}.",
       },
       {
         id: "transformations-similarity-m5-q06",
@@ -1392,11 +1392,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(-2, 3)}}", "{{(0, 2)}}", "{{(-1.5, 2.75)}}", "{{(-8, 14)}}"],
         answerIndex: 1,
         hints: [
-          "Compute vector {{CB = (-6 - 2, 11 - (-1)) = (-8, 12)}}.",
-          "Divide both components of {{(-8, 12)}} by {{4}} to get {{(-2, 3)}}, then add onto centre {{C(2, -1)}}.",
+          "Compute vector {{CB = col(-6 - 2, 11 - (-1)) = col(-8, 12)}}.",
+          "Divide both components of {{col(-8, 12)}} by {{4}} to get {{col(-2, 3)}}, then add onto centre {{C(2, -1)}}.",
         ],
         explanation:
-          "Vector {{CB = (-8, 12)}}; multiplying by {{1/4}} gives {{(-2, 3)}}; adding to {{C(2, -1)}} gives {{(2 - 2, -1 + 3) = (0, 2)}}. Stopping at {{(-2, 3)}} forgets to start from centre {{C}}, and {{(-1.5, 2.75)}} divides {{B}} directly by {{4}}.",
+          "Vector {{CB = col(-8, 12)}}; multiplying by {{1/4}} gives {{col(-2, 3)}}; adding to {{C(2, -1)}} gives {{(2 - 2, -1 + 3) = (0, 2)}}. Stopping at {{(-2, 3)}} forgets to start from centre {{C}}, and {{(-1.5, 2.75)}} divides {{B}} directly by {{4}}.",
       },
       {
         id: "transformations-similarity-m5-q07",
@@ -1407,11 +1407,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(5, 6)}}", "{{(6, 6)}}", "{{(1, 2)}}", "{{(5.25, 6)}}"],
         answerIndex: 0,
         hints: [
-          "Find vector {{CP = (7 - (-1), 8 - 0) = (8, 8)}}.",
-          "Multiply {{(8, 8)}} by {{3/4}} to get {{(6, 6)}}, then add onto centre {{C(-1, 0)}}.",
+          "Find vector {{CP = col(7 - (-1), 8 - 0) = col(8, 8)}}.",
+          "Multiply {{col(8, 8)}} by {{3/4}} to get {{col(6, 6)}}, then add onto centre {{C(-1, 0)}}.",
         ],
         explanation:
-          "Vector {{CP = (8, 8)}}; {{(3/4) * (8, 8) = (6, 6)}}; adding to {{C(-1, 0)}} gives {{(-1 + 6, 0 + 6) = (5, 6)}}. Writing {{(6, 6)}} forgets to add centre {{C}}, and {{(1, 2)}} uses {{1/4}} instead of {{3/4}}.",
+          "Vector {{CP = col(8, 8)}}; {{(3/4) * col(8, 8) = col(6, 6)}}; adding to {{C(-1, 0)}} gives {{(-1 + 6, 0 + 6) = (5, 6)}}. Writing {{(6, 6)}} forgets to add centre {{C}}, and {{(1, 2)}} uses {{1/4}} instead of {{3/4}}.",
       },
       {
         id: "transformations-similarity-m5-q08",
@@ -1422,11 +1422,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(10, 7.5)}}", "{{(5, 10)}}", "{{(7, 9)}}", "{{(9, 13)}}"],
         answerIndex: 2,
         hints: [
-          "Find the vector from centre {{C(2, -1)}} to {{R(4, 3)}}: {{(4 - 2, 3 - (-1)) = (2, 4)}}.",
-          "Multiply {{(2, 4)}} by {{2.5}} to get {{(5, 10)}}, then add back to {{C(2, -1)}}.",
+          "Find the vector from centre {{C(2, -1)}} to {{R(4, 3)}}: {{col(4 - 2, 3 - (-1)) = col(2, 4)}}.",
+          "Multiply {{col(2, 4)}} by {{2.5}} to get {{col(5, 10)}}, then add back to {{C(2, -1)}}.",
         ],
         explanation:
-          "Vector {{CR = (2, 4)}}; scaling by {{2.5}} gives {{(5, 10)}}; adding to {{C(2, -1)}} gives {{(2 + 5, -1 + 10) = (7, 9)}}. Writing {{(10, 7.5)}} ignores the centre and enlarges from {{(0, 0)}}, while {{(9, 13)}} adds {{(5, 10)}} onto {{R}} instead of {{C}}.",
+          "Vector {{CR = col(2, 4)}}; scaling by {{2.5}} gives {{col(5, 10)}}; adding to {{C(2, -1)}} gives {{(2 + 5, -1 + 10) = (7, 9)}}. Writing {{(10, 7.5)}} ignores the centre and enlarges from {{(0, 0)}}, while {{(9, 13)}} adds {{col(5, 10)}} onto {{R}} instead of {{C}}.",
       },
       {
         id: "transformations-similarity-m5-q09",
@@ -1438,10 +1438,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Since {{CD' = 4 * CD}}, the step from {{D}} to {{D'}} equals {{4 - 1 = 3}} copies of {{CD}}!",
-          "{{DD' = (6, 6)}}, so {{CD = (6/3, 6/3) = (2, 2)}}. Subtract {{(2, 2)}} from {{D(2, 1)}}.",
+          "{{DD' = col(6, 6)}}. Divide both numbers by {{3}}: {{CD = col(2, 2)}}. Subtract {{col(2, 2)}} from {{D(2, 1)}}.",
         ],
         explanation:
-          "Because {{DD' = 3 * CD = (6, 6)}}, we get {{CD = (2, 2)}} and centre {{C = (2 - 2, 1 - 2) = (0, -1)}} (check: {{4 * (2, 2) = (8, 8)}} from {{(0, -1)}} lands on {{(8, 7)}}). Dividing {{(6, 6)}} by {{4}} instead of {{3}} wrongly gives {{(0.5, -0.5)}}.",
+          "Because {{DD' = 3 * CD = col(6, 6)}}, we get {{CD = col(2, 2)}} and centre {{C = (2 - 2, 1 - 2) = (0, -1)}} (check: {{4 * col(2, 2) = col(8, 8)}} from {{(0, -1)}} lands on {{(8, 7)}}). Dividing {{col(6, 6)}} by {{4}} instead of {{3}} wrongly gives {{(0.5, -0.5)}}.",
       },
       {
         id: "transformations-similarity-m5-q10",
@@ -1453,10 +1453,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "With scale factor {{1/3}}, {{E'}} sits one-third of the way from {{C}} to {{E}}, so {{E}} to {{E'}} covers {{2}} equal parts and {{E'}} to {{C}} covers {{1}} part.",
-          "Vector from {{E(11, 5)}} to {{E'(5, 3)}} is {{(-6, -2)}}; halve it to {{(-3, -1)}} and step from {{E'(5, 3)}} to {{C}}.",
+          "Vector from {{E(11, 5)}} to {{E'(5, 3)}} is {{col(-6, -2)}}; halve it to {{col(-3, -1)}} and step from {{E'(5, 3)}} to {{C}}.",
         ],
         explanation:
-          "The {{2}}-part step from {{E}} to {{E'}} is {{(-6, -2)}}, so the final {{1}}-part step from {{E'}} to {{C}} is {{(-3, -1)}}: {{C = (5 - 3, 3 - 1) = (2, 2)}}. Stepping the full {{(-6, -2)}} again wrongly assumes {{k = 1/2}} and gives {{(-1, 1)}}.",
+          "The {{2}}-part step from {{E}} to {{E'}} is {{col(-6, -2)}}, so the final {{1}}-part step from {{E'}} to {{C}} is {{col(-3, -1)}}: {{C = (5 - 3, 3 - 1) = (2, 2)}}. Stepping the full {{col(-6, -2)}} again wrongly assumes {{k = 1/2}} and gives {{(-1, 1)}}.",
       },
       {
         id: "transformations-similarity-m5-q11",
@@ -1574,10 +1574,10 @@ export const mcqPapers: Paper[] = [
         hints: [
           "First find the scale factor from horizontal segment {{PQ = 4 - 1 = 3}} and {{P'Q' = 11 - 5 = 6}}, giving {{k = 2}}.",
           "With {{k = 2}}, {{P}} is the midpoint of centre {{C}} and image {{P'}}.",
-          "Since {{PP' = (4, 2)}}, step backwards by {{(-4, -2)}} from {{P(1, 3)}} to reach {{C}}.",
+          "Since {{PP' = col(4, 2)}}, step backwards by {{col(-4, -2)}} from {{P(1, 3)}} to reach {{C}}.",
         ],
         explanation:
-          "Since {{(P'Q')/(PQ) = 6 / 3 = 2}}, the scale factor is {{2}}, so {{CP = PP' = (4, 2)}} and {{C = (1 - 4, 3 - 2) = (-3, 1)}} (check on {{Q}}: {{2 * (7, 2) = (14, 4)}} from {{(-3, 1)}} hits {{(11, 5)}}). Choosing {{(3, 4)}} mistakenly takes the midpoint of {{P}} and {{P'}}.",
+          "Since {{(P'Q')/(PQ) = 6 / 3 = 2}}, the scale factor is {{2}}, so {{CP = PP' = col(4, 2)}} and {{C = (1 - 4, 3 - 2) = (-3, 1)}} (check on {{Q}}: {{2 * col(7, 2) = col(14, 4)}} from {{(-3, 1)}} hits {{(11, 5)}}). Choosing {{(3, 4)}} mistakenly takes the midpoint of {{P}} and {{P'}}.",
       },
       {
         id: "transformations-similarity-m5-q18",
@@ -1595,10 +1595,10 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Compare horizontal segment {{AB = 9 - 5 = 4}} with image {{A'B' = 5 - 3 = 2}}: the shape shrank to half its size!",
           "With {{k = 1/2}}, image {{A'(3, 4)}} is the midpoint of centre {{C}} and object {{A(5, 8)}}.",
-          "Step from {{A(5, 8)}} to {{A'(3, 4)}} by {{(-2, -4)}}, then repeat {{(-2, -4)}} from {{A'(3, 4)}} to find {{C}}.",
+          "Step from {{A(5, 8)}} to {{A'(3, 4)}} by {{col(-2, -4)}}, then repeat {{col(-2, -4)}} from {{A'(3, 4)}} to find {{C}}.",
         ],
         explanation:
-          "Scale factor {{k = 2 / 4 = 1/2}}. Since {{A'(3, 4)}} is halfway from {{C}} to {{A(5, 8)}}, repeating the step {{(-2, -4)}} from {{(3, 4)}} gives centre {{(1, 0)}} (checked on {{B}}: midpoint of {{(1, 0)}} and {{(9, 8)}} is {{(5, 4)}}). Choosing {{k = 2}} divides object by image, and {{(4, 6)}} is the midpoint of {{A}} and {{A'}}.",
+          "Scale factor {{k = 2 / 4 = 1/2}}. Since {{A'(3, 4)}} is halfway from {{C}} to {{A(5, 8)}}, repeating the step {{col(-2, -4)}} from {{(3, 4)}} gives centre {{(1, 0)}} (checked on {{B}}: midpoint of {{(1, 0)}} and {{(9, 8)}} is {{(5, 4)}}). Choosing {{k = 2}} divides object by image, and {{(4, 6)}} is the midpoint of {{A}} and {{A'}}.",
       },
       {
         id: "transformations-similarity-m5-q19",
@@ -1625,10 +1625,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "Measure BOTH vectors starting from the centre {{C(2, -3)}}, not from the origin!",
-          "Find {{CT = (4, 8)}} and {{CT' = (3, 6)}}, then divide the image vector by the object vector.",
+          "Find {{CT = col(4, 8)}} and {{CT' = col(3, 6)}}, then divide the image vector by the object vector.",
         ],
         explanation:
-          "From centre {{C(2, -3)}}, {{CT = (4, 8)}} and {{CT' = (3, 6)}}, so {{k = 3 / 4 = 6 / 8 = 3/4}}. Dividing the raw coordinates {{5/6}} or {{3/5}} ignores the centre of enlargement, while {{4/3}} divides object by image.",
+          "From centre {{C(2, -3)}}, {{CT = col(4, 8)}} and {{CT' = col(3, 6)}}, so {{k = 3 / 4 = 6 / 8 = 3/4}}. Dividing the raw coordinates {{5/6}} or {{3/5}} ignores the centre of enlargement, while {{4/3}} divides object by image.",
       },
     ],
   },
@@ -1866,7 +1866,7 @@ export const mcqPapers: Paper[] = [
           "A reflection across any diagonal mirror line",
           "A rotation of {{180°}} about any non-origin centre",
           "An enlargement with scale factor {{1/3}}",
-          "A translation by the column vector {{(-5, 4)}}",
+          "A translation by the column vector {{col(-5, 4)}}",
         ],
         answerIndex: 2,
         hints: [

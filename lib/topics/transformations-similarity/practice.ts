@@ -20,7 +20,7 @@ export const practice: TopicPractice = {
       kind: "short",
       difficulty: "warmup",
       guideRef: "reflection-translation",
-      question: "Translate the point {{(2, -5)}} by the column vector {{(-6, 8)}}. Write the coordinates of the image.",
+      question: "Translate the point {{(2, -5)}} by the column vector {{col(-6, 8)}}. Write the coordinates of the image.",
       answer: { type: "list", values: [-4, 3], ordered: true, display: "(−4, 3)" },
       traps: [
         { spec: { type: "list", values: [8, -13], ordered: true }, feedback: "Add the vector components rather than subtracting them." },
@@ -70,12 +70,12 @@ export const practice: TopicPractice = {
         { spec: { type: "list", values: [-4, -7], ordered: true }, feedback: "That rotates about the origin (0, 0) instead of centre C(1, 3)." },
       ],
       hints: [
-        "Find the vector from centre {{C(1, 3)}} to {{(4, 7)}}: {{(3, 4)}}.",
-        "Negate that vector to {{(-3, -4)}} and add it back onto centre {{C(1, 3)}}.",
+        "Find the vector from centre {{C(1, 3)}} to {{(4, 7)}}: {{col(3, 4)}}.",
+        "Negate that vector to {{col(-3, -4)}} and add it back onto centre {{C(1, 3)}}.",
       ],
       solution: [
-        "Vector from {{C(1, 3)}} to {{(4, 7)}} is {{(4 - 1, 7 - 3) = (3, 4)}}.",
-        "Rotate {{180°}}: {{(-3, -4)}}.",
+        "Vector from {{C(1, 3)}} to {{(4, 7)}} is {{col(4 - 1, 7 - 3) = col(3, 4)}}.",
+        "Rotate {{180°}}: {{col(-3, -4)}}.",
         "Add to {{C(1, 3)}}: {{(1 - 3, 3 - 4) = (-2, -1)}}.",
       ],
     },
@@ -90,12 +90,12 @@ export const practice: TopicPractice = {
         { spec: { type: "list", values: [12, 9], ordered: true }, feedback: "You enlarged from (0, 0) instead of centre C(1, 1). Find the vector from C first!" },
       ],
       hints: [
-        "Find the vector from {{C(1, 1)}} to {{(4, 3)}}: {{(3, 2)}}.",
-        "Multiply {{(3, 2)}} by {{3}} to get {{(9, 6)}}, then add onto centre {{C(1, 1)}}.",
+        "Find the vector from {{C(1, 1)}} to {{(4, 3)}}: {{col(3, 2)}}.",
+        "Multiply {{col(3, 2)}} by {{3}} to get {{col(9, 6)}}, then add onto centre {{C(1, 1)}}.",
       ],
       solution: [
-        "Vector {{CP = (4 - 1, 3 - 1) = (3, 2)}}.",
-        "Scale by {{3}}: {{(9, 6)}}.",
+        "Vector {{CP = col(4 - 1, 3 - 1) = col(3, 2)}}.",
+        "Scale by {{3}}: {{col(9, 6)}}.",
         "Add to {{C(1, 1)}}: {{(1 + 9, 1 + 6) = (10, 7)}}.",
       ],
     },
@@ -107,15 +107,15 @@ export const practice: TopicPractice = {
       question: "Enlarge the point {{(11, 7)}} by fractional scale factor {{1/2}} from centre {{C(3, 1)}}. Write the image coordinates.",
       answer: { type: "list", values: [7, 4], ordered: true, display: "(7, 4)" },
       traps: [
-        { spec: { type: "list", values: [4, 3], ordered: true }, feedback: "Don't forget to add the halved vector (4, 3) back onto centre C(3, 1)." },
+        { spec: { type: "list", values: [4, 3], ordered: true }, feedback: "Don't forget to add the halved vector {{col(4, 3)}} back onto centre C(3, 1)." },
       ],
       hints: [
-        "Find the vector from {{C(3, 1)}} to {{(11, 7)}}: {{(8, 6)}}.",
-        "Halve it to {{(4, 3)}} and add onto centre {{C(3, 1)}}.",
+        "Find the vector from {{C(3, 1)}} to {{(11, 7)}}: {{col(8, 6)}}.",
+        "Halve it to {{col(4, 3)}} and add onto centre {{C(3, 1)}}.",
       ],
       solution: [
-        "Vector {{CP = (11 - 3, 7 - 1) = (8, 6)}}.",
-        "Multiply by {{1/2}}: {{(4, 3)}}.",
+        "Vector {{CP = col(11 - 3, 7 - 1) = col(8, 6)}}.",
+        "Multiply by {{1/2}}: {{col(4, 3)}}.",
         "Add to {{C(3, 1)}}: {{(3 + 4, 1 + 3) = (7, 4)}}.",
       ],
     },
@@ -164,7 +164,7 @@ export const practice: TopicPractice = {
       hints: [
         "Compare the shapes: the horizontal base of length {{2}} from {{(2, 1)}} to {{(4, 1)}} becomes a vertical edge from {{(0, 3)}} to {{(0, 5)}} — it turned by {{90°}}!",
         "Check orientation: going around {{(2,1) -> (4,1) -> (4,2)}} is anticlockwise, and {{(0,3) -> (0,5) -> (-1,5)}} is also anticlockwise, so it is a rotation, not a reflection.",
-        "Test centre {{(0, 1)}}: vector {{(2, 0)}} turns {{90°}} anticlockwise to {{(0, 2)}}, landing on {{(0, 3)}}!",
+        "Test centre {{(0, 1)}}: vector {{col(2, 0)}} turns {{90°}} anticlockwise to {{col(0, 2)}}, landing on {{(0, 3)}}!",
       ],
       modelAnswer: "A rotation of 90° anticlockwise about the centre (0, 1).",
       markScheme: [
@@ -227,7 +227,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "warmup",
           guideRef: "reflection-translation",
-          question: "Translate the point {{(5, -4)}} by the column vector {{(-8, 9)}}. Write the coordinates of its image.",
+          question: "Translate the point {{(5, -4)}} by the column vector {{col(-8, 9)}}. Write the coordinates of its image.",
           answer: { type: "list", values: [-3, 5], ordered: true, display: "(−3, 5)" },
           hints: ["Compute {{(5 - 8, -4 + 9)}}."],
           solution: ["{{(5 + (-8), -4 + 9) = (-3, 5)}}."],
@@ -237,7 +237,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "reflection-translation",
-          question: "A translation maps vertex {{(-1, 6)}} onto {{(5, -2)}}. Write the translation column vector as {{(dx, dy)}}.",
+          question: "A translation maps vertex {{(-1, 6)}} onto {{(5, -2)}}. Find its column vector. Type it on one line as {{(dx, dy)}}, top number first.",
           answer: { type: "list", values: [6, -8], ordered: true, display: "(6, −8)" },
           traps: [
             { spec: { type: "list", values: [-6, 8], ordered: true }, feedback: "That's the reverse vector (Object − Image). Always calculate Image − Object." },
@@ -246,7 +246,7 @@ export const practice: TopicPractice = {
             "Calculate {{dx = x' - x}} and {{dy = y' - y}}.",
             "{{dx = 5 - (-1) = 6}} and {{dy = -2 - 6 = -8}}.",
           ],
-          solution: ["{{dx = 5 - (-1) = 6}}, {{dy = -2 - 6 = -8}}, so the vector is {{(6, -8)}}."],
+          solution: ["{{dx = 5 - (-1) = 6}}, {{dy = -2 - 6 = -8}}, so the vector is {{col(6, -8)}}."],
         },
         {
           id: "transformations-similarity-p1-q06",
@@ -290,12 +290,12 @@ export const practice: TopicPractice = {
             { spec: { type: "list", values: [1, -4], ordered: true }, feedback: "That's the rotated vector — remember to add it back onto centre C(2, 1)." },
           ],
           hints: [
-            "Find the vector from {{C(2, 1)}} to {{(6, 2)}}: {{(4, 1)}}.",
-            "Rotate {{(4, 1)}} by {{90°}} clockwise using {{(dx, dy) -> (dy, -dx)}} to get {{(1, -4)}}, then add to {{C(2, 1)}}.",
+            "Find the vector from {{C(2, 1)}} to {{(6, 2)}}: {{col(4, 1)}}.",
+            "Rotate {{col(4, 1)}} by {{90°}} clockwise using {{col(dx, dy) -> col(dy, -dx)}} to get {{col(1, -4)}}, then add to {{C(2, 1)}}.",
           ],
           solution: [
-            "Vector {{CP = (6 - 2, 2 - 1) = (4, 1)}}.",
-            "Rotate {{90°}} CW: {{(1, -4)}}.",
+            "Vector {{CP = col(6 - 2, 2 - 1) = col(4, 1)}}.",
+            "Rotate {{90°}} CW: {{col(1, -4)}}.",
             "Add to {{C(2, 1)}}: {{(2 + 1, 1 - 4) = (3, -3)}}.",
           ],
         },
@@ -310,12 +310,12 @@ export const practice: TopicPractice = {
             { spec: { type: "list", values: [6, 10], ordered: true }, feedback: "That enlarges from the origin (0, 0) instead of centre C(−1, 2)." },
           ],
           hints: [
-            "Vector from {{C(-1, 2)}} to {{(3, 5)}} is {{(3 - (-1), 5 - 2) = (4, 3)}}.",
-            "Double to {{(8, 6)}}, then add back to {{C(-1, 2)}}.",
+            "Vector from {{C(-1, 2)}} to {{(3, 5)}} is {{col(3 - (-1), 5 - 2) = col(4, 3)}}.",
+            "Double to {{col(8, 6)}}, then add back to {{C(-1, 2)}}.",
           ],
           solution: [
-            "Vector {{CP = (4, 3)}}.",
-            "Multiply by {{2}}: {{(8, 6)}}.",
+            "Vector {{CP = col(4, 3)}}.",
+            "Multiply by {{2}}: {{col(8, 6)}}.",
             "Add to {{C(-1, 2)}}: {{(-1 + 8, 2 + 6) = (7, 8)}}.",
           ],
         },
@@ -327,15 +327,15 @@ export const practice: TopicPractice = {
           question: "Enlarge the point {{(14, 10)}} by fractional scale factor {{1/4}} from centre {{C(2, 2)}}. Write the image coordinates.",
           answer: { type: "list", values: [5, 4], ordered: true, display: "(5, 4)" },
           traps: [
-            { spec: { type: "list", values: [3, 2], ordered: true }, feedback: "Add the scaled vector (3, 2) onto centre C(2, 2)!" },
+            { spec: { type: "list", values: [3, 2], ordered: true }, feedback: "Add the scaled vector {{col(3, 2)}} onto centre C(2, 2)!" },
           ],
           hints: [
-            "Vector from {{C(2, 2)}} to {{(14, 10)}} is {{(12, 8)}}.",
-            "Divide both components by {{4}} to get {{(3, 2)}}, then add to {{C(2, 2)}}.",
+            "Vector from {{C(2, 2)}} to {{(14, 10)}} is {{col(12, 8)}}.",
+            "Divide both components by {{4}} to get {{col(3, 2)}}, then add to {{C(2, 2)}}.",
           ],
           solution: [
-            "Vector {{CP = (12, 8)}}.",
-            "Multiply by {{1/4}}: {{(3, 2)}}.",
+            "Vector {{CP = col(12, 8)}}.",
+            "Multiply by {{1/4}}: {{col(3, 2)}}.",
             "Add to {{C(2, 2)}}: {{(2 + 3, 2 + 2) = (5, 4)}}.",
           ],
         },
@@ -404,7 +404,7 @@ export const practice: TopicPractice = {
             "Triangle {{A}} has vertices {{(3, 2)}}, {{(5, 2)}} and {{(3, 4)}}. Triangle {{B}} has vertices {{(7, 4)}}, {{(13, 4)}} and {{(7, 10)}}. Describe fully the single transformation that maps triangle {{A}} onto triangle {{B}}.",
           hints: [
             "Compare the horizontal base lengths: {{A}} has base {{2}} and {{B}} has base {{6}}, so every side tripled!",
-            "To find the centre {{C}}, draw rays joining {{(3, 2)}} to {{(7, 4)}} and {{(3, 4)}} to {{(7, 10)}} — or use {{2 * CA = AA' = (4, 2)}}.",
+            "To find the centre {{C}}, draw rays joining {{(3, 2)}} to {{(7, 4)}} and {{(3, 4)}} to {{(7, 10)}} — or, for {{P(3, 2)}} and its image {{P'(7, 4)}}, use {{2 * CP = PP' = col(4, 2)}}.",
           ],
           modelAnswer: "An enlargement with scale factor 3 and centre of enlargement (1, 1).",
           markScheme: [
@@ -429,9 +429,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "In a parallelogram, opposite sides are equal, so AB = CD and BC = DA. Diagonal AC is a common side shared by both triangles. Since all three pairs of corresponding sides are equal, the triangles are congruent by SSS.",
           markScheme: [
-            { point: "Gives two pairs of equal parts with a reason: opposite sides of a parallelogram (AB = CD and BC = DA), or alternate angles (∠BAC = ∠DCA and ∠BCA = ∠DAC), or one of each", keywords: ["opposite sides","ab = cd","ab=cd","bc = da","bc=da","alternate"] },
-            { point: "Gives the third fact needed: AC is a common / shared side (or the opposite angles ∠ABC and ∠CDA are equal)", keywords: ["common side", "shared side", "common", "shared"] },
-            { point: "Concludes with a valid congruence condition (SSS, SAS, or ASA)", keywords: ["sss", "sas", "asa"] },
+            { point: "Gives two pairs of equal parts with a reason, e.g. opposite sides of a parallelogram (AB = CD and BC = DA), or alternate angles (∠BAC = ∠DCA and ∠BCA = ∠DAC), or one side and the alternate angle between it and AC (AB = CD and ∠BAC = ∠DCA)", keywords: ["opposite sides","ab = cd","ab=cd","bc = da","bc=da","alternate"] },
+            { point: "Gives the third fact needed, e.g. AC is a common / shared side (or, after both pairs of sides, ∠ABC = ∠CDA because opposite angles of a parallelogram are equal)", keywords: ["common side","shared side","common","shared","opposite angles"] },
+            { point: "Concludes with the congruence condition that fits the three facts used (SSS, SAS, ASA or AAS)", keywords: ["sss","sas","asa","aas"] },
           ],
           commonError: "Simply stating 'they look identical' without justifying each of the three equal elements.",
         },
@@ -472,16 +472,16 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "reflection-translation",
-          question: "Point {{A}} is translated by the column vector {{(-4, 7)}} and lands at {{A'(3, 2)}}. Find the starting coordinates of {{A}}.",
+          question: "Point {{A}} is translated by the column vector {{col(-4, 7)}} and lands at {{A'(3, 2)}}. Find the starting coordinates of {{A}}.",
           answer: { type: "list", values: [7, -5], ordered: true, display: "(7, −5)" },
           traps: [
-            { spec: { type: "list", values: [-1, 9], ordered: true }, feedback: "You translated forward again! To work backwards to A, apply the reverse vector (+4, −7)." },
+            { spec: { type: "list", values: [-1, 9], ordered: true }, feedback: "You translated forward again! To work backwards to A, apply the reverse vector {{col(4, -7)}}." },
           ],
           hints: [
-            "Work backwards from {{A'(3, 2)}} by reversing the translation vector {{(-4, 7)}} to {{(4, -7)}}.",
+            "Work backwards from {{A'(3, 2)}} by reversing the translation vector {{col(-4, 7)}} to {{col(4, -7)}}.",
             "Compute {{(3 + 4, 2 - 7)}}.",
           ],
-          solution: ["Reverse vector is {{(4, -7)}}. Starting point {{A = (3 + 4, 2 - 7) = (7, -5)}}."],
+          solution: ["Reverse vector is {{col(4, -7)}}. Starting point {{A = (3 + 4, 2 - 7) = (7, -5)}}."],
         },
         {
           id: "transformations-similarity-p2-q04",
@@ -491,15 +491,15 @@ export const practice: TopicPractice = {
           question: "Rotate the point {{(-1, 5)}} by {{90°}} clockwise about the centre {{C(2, 3)}}. Write the coordinates of the image.",
           answer: { type: "list", values: [4, 6], ordered: true, display: "(4, 6)" },
           traps: [
-            { spec: { type: "list", values: [2, 3], ordered: true }, feedback: "Remember to add the rotated vector (2, 3) onto centre C(2, 3)." },
+            { spec: { type: "list", values: [2, 3], ordered: true }, feedback: "Remember to add the rotated vector {{col(2, 3)}} onto centre C(2, 3)." },
           ],
           hints: [
-            "Find vector {{CP = (-1 - 2, 5 - 3) = (-3, 2)}}.",
-            "Rotate {{(-3, 2)}} by {{90°}} clockwise: {{(2, 3)}}. Add back to {{C(2, 3)}}.",
+            "Find vector {{CP = col(-1 - 2, 5 - 3) = col(-3, 2)}}.",
+            "Rotate {{col(-3, 2)}} by {{90°}} clockwise: {{col(2, 3)}}. Add back to {{C(2, 3)}}.",
           ],
           solution: [
-            "Vector {{CP = (-3, 2)}}.",
-            "Rotate {{90°}} CW using {{(dx, dy) -> (dy, -dx)}}: {{(2, 3)}}.",
+            "Vector {{CP = col(-3, 2)}}.",
+            "Rotate {{90°}} CW using {{col(dx, dy) -> col(dy, -dx)}}: {{col(2, 3)}}.",
             "Add to {{C(2, 3)}}: {{(2 + 2, 3 + 3) = (4, 6)}}.",
           ],
         },
@@ -527,12 +527,12 @@ export const practice: TopicPractice = {
             { spec: { type: "list", values: [5, 15], ordered: true }, feedback: "That enlarges from (0, 0). Subtract centre C(0, 2) first, scale, then add back C(0, 2)." },
           ],
           hints: [
-            "Vector {{CP = (2 - 0, 6 - 2) = (2, 4)}}.",
-            "Multiply {{(2, 4)}} by {{2.5}} to get {{(5, 10)}}, then add back onto {{C(0, 2)}}.",
+            "Vector {{CP = col(2 - 0, 6 - 2) = col(2, 4)}}.",
+            "Multiply {{col(2, 4)}} by {{2.5}} to get {{col(5, 10)}}, then add back onto {{C(0, 2)}}.",
           ],
           solution: [
-            "Vector {{CP = (2, 4)}}.",
-            "Scale by {{2.5}}: {{(5, 10)}}.",
+            "Vector {{CP = col(2, 4)}}.",
+            "Scale by {{2.5}}: {{col(5, 10)}}.",
             "Add to {{C(0, 2)}}: {{(0 + 5, 2 + 10) = (5, 12)}}.",
           ],
         },
@@ -560,15 +560,15 @@ export const practice: TopicPractice = {
           question: "Enlarge the point {{A(4, 5)}} by scale factor {{1/3}} from centre {{C(-2, 2)}}. Write the coordinates of {{A'}}.",
           answer: { type: "list", values: [0, 3], ordered: true, display: "(0, 3)" },
           traps: [
-            { spec: { type: "list", values: [2, 1], ordered: true }, feedback: "Add the scaled vector (2, 1) onto centre C(−2, 2)." },
+            { spec: { type: "list", values: [2, 1], ordered: true }, feedback: "Add the scaled vector {{col(2, 1)}} onto centre C(−2, 2)." },
           ],
           hints: [
-            "Vector {{CA = (4 - (-2), 5 - 2) = (6, 3)}}.",
-            "Divide by {{3}} to get {{(2, 1)}}, then add to {{C(-2, 2)}}.",
+            "Vector {{CA = col(4 - (-2), 5 - 2) = col(6, 3)}}.",
+            "Divide by {{3}} to get {{col(2, 1)}}, then add to {{C(-2, 2)}}.",
           ],
           solution: [
-            "Vector {{CA = (6, 3)}}.",
-            "Multiply by {{1/3}}: {{(2, 1)}}.",
+            "Vector {{CA = col(6, 3)}}.",
+            "Multiply by {{1/3}}: {{col(2, 1)}}.",
             "Add to {{C(-2, 2)}}: {{(-2 + 2, 2 + 1) = (0, 3)}}.",
           ],
         },
@@ -720,7 +720,7 @@ export const practice: TopicPractice = {
       guideRef: "reflection-translation",
       strategy: "Test a sample point and look for a general invariant",
       question:
-        "A shape is reflected in the vertical line {{x = 2}} and then its image is reflected in the vertical line {{x = 7}}. Write the single translation column vector {{(dx, dy)}} that produces the exact same result.",
+        "A shape is reflected in the vertical line {{x = 2}} and then its image is reflected in the vertical line {{x = 7}}. Find the column vector of the single translation that produces the exact same result. Type it on one line as {{(dx, dy)}}, top number first.",
       answer: { type: "list", values: [10, 0], ordered: true, display: "(10, 0)" },
       traps: [
         { spec: { type: "list", values: [5, 0], ordered: true }, feedback: "Two parallel reflections shift by TWICE the distance between the mirrors (2 × 5 = 10)." },
@@ -734,7 +734,7 @@ export const practice: TopicPractice = {
       solution: [
         "First reflection in {{x = 2}} maps {{(x, y) -> (4 - x, y)}}.",
         "Second reflection in {{x = 7}} maps {{(4 - x, y) -> (14 - (4 - x), y) = (x + 10, y)}}.",
-        "Every point shifts by {{(10, 0)}} — twice the gap between the parallel mirror lines.",
+        "Every point shifts by {{col(10, 0)}} — twice the gap between the parallel mirror lines.",
       ],
     },
     {
@@ -771,14 +771,14 @@ export const practice: TopicPractice = {
         "A {{90°}} clockwise rotation maps {{A(5, 4)}} onto {{A'(2, -1)}} and {{B(3, 4)}} onto {{B'(2, 1)}}. Find the coordinates of the centre of rotation {{C}}.",
       answer: { type: "list", values: [1, 3], ordered: true, display: "(1, 3)" },
       hints: [
-        "For centre {{C(a, b)}}, the vector from {{C}} to {{A}} is {{(5 - a, 4 - b)}}.",
-        "Rotating {{90°}} clockwise turns {{(5 - a, 4 - b)}} into {{(4 - b, a - 5)}}; adding to {{C(a, b)}} must equal {{(2, -1)}}.",
+        "For centre {{C(a, b)}}, the vector from {{C}} to {{A}} is {{col(5 - a, 4 - b)}}.",
+        "Rotating {{90°}} clockwise turns {{col(5 - a, 4 - b)}} into {{col(4 - b, a - 5)}}; adding to {{C(a, b)}} must equal {{(2, -1)}}.",
         "Solve {{a + 4 - b = 2}} (so {{a - b = -2}}) and {{b + a - 5 = -1}} (so {{a + b = 4}}).",
       ],
       solution: [
-        "Let centre be {{C(a, b)}}. Rotating {{(5 - a, 4 - b)}} by {{90°}} CW gives {{(4 - b, -(5 - a))}}.",
+        "Let centre be {{C(a, b)}}. Rotating {{col(5 - a, 4 - b)}} by {{90°}} CW gives {{col(4 - b, -(5 - a))}}.",
         "Adding back to {{(a, b)}} gives {{a + 4 - b = 2 => a - b = -2}} and {{b + a - 5 = -1 => a + b = 4}}.",
-        "Adding both equations: {{2a = 2 => a = 1}}, so {{b = 3}}. Check on {{B(3, 4)}}: vector {{(2, 1) -> (1, -2)}}, landing on {{(2, 1)}}!",
+        "Adding both equations: {{2a = 2 => a = 1}}, so {{b = 3}}. Check on {{B(3, 4)}}: vector {{col(2, 1) -> col(1, -2)}}, landing on {{(2, 1)}}!",
       ],
     },
     {
@@ -793,12 +793,12 @@ export const practice: TopicPractice = {
       hints: [
         "Find the scale factor by comparing vertical segment lengths {{PQ}} and {{P'Q'}}.",
         "{{PQ = 5 - 2 = 3}} and {{P'Q' = 13 - 4 = 9}}, so scale factor {{k = 9 / 3 = 3}}.",
-        "With {{k = 3}}, {{CP' = 3 * CP}}, so the gap {{PP' = 2 * CP = (6, 2)}}. Thus {{CP = (3, 1)}} — subtract from {{P(3, 2)}}!",
+        "With {{k = 3}}, {{CP' = 3 * CP}}, so the gap {{PP' = 2 * CP = col(6, 2)}}. Thus {{CP = col(3, 1)}} — subtract from {{P(3, 2)}}!",
       ],
       solution: [
         "Length {{PQ = 3}} and {{P'Q' = 9}}, so scale factor {{k = 3}}.",
-        "Vector {{PP' = (9 - 3, 4 - 2) = (6, 2)}} equals {{(k - 1) * CP = 2 * CP}}, so {{CP = (3, 1)}}.",
-        "Centre {{C = P - CP = (3 - 3, 2 - 1) = (0, 1)}}. Check on {{Q(3, 5)}}: {{3 * (3, 4) = (9, 12)}} from {{(0, 1)}} gives {{(9, 13)}}.",
+        "Vector {{PP' = col(9 - 3, 4 - 2) = col(6, 2)}} equals {{(k - 1) * CP = 2 * CP}}, so {{CP = col(3, 1)}}.",
+        "Centre {{C = P - CP = (3 - 3, 2 - 1) = (0, 1)}}. Check on {{Q(3, 5)}}: {{3 * col(3, 4) = col(9, 12)}} from {{(0, 1)}} gives {{(9, 13)}}.",
       ],
     },
     {

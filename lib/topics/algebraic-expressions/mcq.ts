@@ -679,7 +679,7 @@ export const mcqPapers: Paper[] = [
           "Undo in reverse order: divide by {{pi}} FIRST, then take the square root of the whole fraction.",
         ],
         explanation:
-          "Dividing by {{pi}} gives {{r^2 = A/pi}}, and taking the positive square root gives {{r = sqrt(A/pi)}}. Taking the square root before dividing gives the wrong formula {{(sqrt(A))/pi}}.",
+          "Dividing by {{pi}} gives {{r^2 = A/pi}}, and taking the positive square root gives {{r = sqrt(A/pi)}}. Square-rooting only the {{A}} and then dividing by {{pi}} gives the wrong formula {{(sqrt(A))/pi}}.",
       },
       {
         id: "algebraic-expressions-m2-q16",
@@ -1532,7 +1532,7 @@ export const mcqPapers: Paper[] = [
           "Divide both sides by {{4pi}} to get {{r^2 = S/(4pi)}}, then square-root the whole fraction.",
         ],
         explanation:
-          "Dividing by {{4pi}} gives {{r^2 = S/(4pi)}}, and taking the positive square root of the entire fraction gives {{r = sqrt(S/(4pi))}}. Square-rooting before dividing gives the classic error {{(sqrt(S))/(4pi)}}.",
+          "Dividing by {{4pi}} gives {{r^2 = S/(4pi)}}, and taking the positive square root of the entire fraction gives {{r = sqrt(S/(4pi))}}. Square-rooting only the {{S}} and then dividing by {{4pi}} gives the classic error {{(sqrt(S))/(4pi)}}.",
       },
       {
         id: "algebraic-expressions-m4-q20",
@@ -1670,7 +1670,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "geometric-algebra",
         question:
-          "A simple L-shape is cut from one corner of a rectangle of width {{(3x + 5)}} cm and height {{(2x + 4)}} cm. Using the push-out trick, what is the **perimeter** of the L-shape in cm?",
+          "A simple L-shape is made by cutting a small rectangle out of one corner of a rectangle of width {{(3x + 5)}} cm and height {{(2x + 4)}} cm. Using the push-out trick, what is the **perimeter** of the L-shape in cm?",
         options: [
           "{{5x + 9}}",
           "{{10x + 18}}",
@@ -2064,7 +2064,7 @@ export const mcqPapers: Paper[] = [
           "Set {{4s = 8x + 16}} and divide BOTH terms by {{4}}.",
         ],
         explanation:
-          "Rectangle perimeter {{= 2(4x + 8) = 8x + 16}}, so each of the {{4}} equal sides of the square is {{s = (8x + 16)/4 = 2x + 4}} cm. Dividing by {{2}} instead of {{4}} gives {{4x + 8}}, and forgetting to divide {{8}} gives {{2x + 8}}.",
+          "Rectangle perimeter {{= 2(4x + 8) = 8x + 16}}, so each of the {{4}} equal sides of the square is {{s = (8x + 16)/4 = 2x + 4}} cm. Dividing by {{2}} instead of {{4}} gives {{4x + 8}}, and dividing {{8x}} by {{4}} but {{16}} only by {{2}} gives {{2x + 8}}.",
       },
       {
         id: "algebraic-expressions-m6-q07",

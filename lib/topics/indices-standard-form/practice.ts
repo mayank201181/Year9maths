@@ -294,7 +294,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "standard-form-conversions",
           question: "Write {{3.08 * 10^5}} as an ordinary number.",
-          answer: { type: "number", value: 308000, allowFraction: false, display: "308,000" },
+          answer: {"type":"number","value":308000,"allowFraction":false,"standardForm":false,"display":"308,000"},
           hints: [
             "Shift the decimal point 5 places to the right (two jumps past 08, then add 3 trailing zeros).",
           ],
@@ -308,7 +308,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "standard-form-conversions",
           question: "Write {{7.5 * 10^(-4)}} as an ordinary decimal.",
-          answer: { type: "number", value: 0.00075, allowFraction: false, display: "0.00075" },
+          answer: {"type":"number","value":0.00075,"allowFraction":false,"standardForm":false,"display":"0.00075"},
           hints: [
             "Shift the decimal point 4 places left.",
             "Check: power −4 gives 4 leading zeros in total (`0.000…`).",

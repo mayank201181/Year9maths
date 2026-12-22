@@ -2,13 +2,13 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Every time you compute {{99 * 101 = 9999}} in your head or ask a phone map for arrival time {{t = d/v}}, you are silently using double-bracket identities and formula rearranging.",
+    "Every time you compute {{99 * 101 = 9999}} in your head or ask a phone map for a journey time {{t = d/v}}, you are silently using double-bracket identities and formula rearranging.",
   didYouKnow: [
-    "The word **algebra** comes directly from the Arabic *al-jabr* ('reunion of broken parts'), the title of al-Khwarizmi's 9th-century textbook on balancing and rearranging equations.",
-    "Before modern symbols (`+`, `−`, `=`, `x²`) were invented in the 1500s–1600s, mathematicians wrote entire expansions in full sentences — a style called **rhetorical algebra**.",
+    "The word **algebra** comes from the Arabic *al-jabr* ('reunion of broken parts'), a word in the title of al-Khwarizmi's 9th-century textbook on balancing and rearranging equations.",
+    "Before modern symbols (`+`, `−`, `=`, `x²`) came into use between the late 1400s and the 1600s, most mathematicians wrote their algebra out in words, often in full sentences — a style called **rhetorical algebra**.",
     "The equals sign `=` was invented in 1557 by Welsh mathematician Robert Recorde because, in his words, *'no two things can be more equal'* than two parallel lines of the same length.",
     "In 1637, René Descartes started the convention of using early letters (`a, b, c`) for known constants and late letters (`x, y, z`) for unknowns — a habit every school still uses today.",
-    "Expanding {{(a + b)^2}} into a square of four pieces was first proved geometrically by Euclid in *Elements* Book II around 300 BCE, long before algebraic symbols existed!",
+    "Expanding {{(a + b)^2}} into a square of four pieces was proved geometrically in Euclid's *Elements* (Book II, Proposition 4) around 300 BCE, long before algebraic symbols existed!",
   ],
   activities: [
     {
@@ -23,7 +23,7 @@ export const extras: TopicExtras = {
         "Measure the new rectangle's dimensions: height {{a - b = 7}} cm and length {{a + b = 13}} cm, giving area {{13 * 7 = 91}} {{cm^2}}.",
       ],
       maths:
-        "Because cutting and re-arranging paper preserves total area, you have physically proved {{a^2 - b^2 = (a + b)(a - b)}} for ANY {{a > b > 0}}!",
+        "Cutting and re-arranging paper never changes the total area, and the same cut works for ANY {{a > b > 0}} — so this is a picture proof that {{a^2 - b^2 = (a + b)(a - b)}}, not just a check for 10 and 3!",
     },
     {
       title: "Think-of-a-Number Mind-Reader Trick",
@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
     {
       title: "Geometric Proof of Difference of Two Squares: a² − b² = (a + b)(a − b)",
       caption:
-        "Cut a b × b square off an a × a square, slice along the dashed line, and swing the side strip around to form a clean (a + b) by (a − b) rectangle.",
+        "Cut a b × b square off an a × a square, slice the L-shape where the blue and green pieces meet, and swing the green strip round to form a clean (a + b) by (a − b) rectangle.",
       svg: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometric cut-and-rearrange proof showing a squared minus b squared equals (a + b)(a - b)">
   <rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>
   <text x="280" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Visual Proof: a² − b² = (a + b)(a − b)</text>
@@ -66,7 +66,8 @@ export const extras: TopicExtras = {
   <rect x="286" y="72" width="150" height="100" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
   <rect x="436" y="72" width="50" height="100" fill="var(--good-soft)" stroke="var(--good)" stroke-width="2"/>
   <text x="361" y="126" text-anchor="middle" font-size="14" font-weight="700" fill="var(--brand)">a × (a − b)</text>
-  <text x="461" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good)">b × (a−b)</text>
+  <text x="461" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good)">b ×</text>
+  <text x="461" y="135" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good)">(a − b)</text>
   <text x="361" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">a</text>
   <text x="461" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="var(--good)">+ b</text>
   <text x="508" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">a − b</text>
@@ -109,6 +110,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Al-Khwarizmi and the Birth of Al-Jabr (c. 820 CE)",
     story:
-      "Working in the House of Wisdom in Baghdad around 820 CE, Persian scholar Muhammad ibn Musa al-Khwarizmi wrote a groundbreaking book whose title gave us the word **algebra** (*al-jabr*, meaning restoring a subtracted term by adding it to both sides). Remarkably, he solved quadratic identities by literally drawing squares and rectangles — just like the area grid in this unit! His Latinised name, *Algoritmi*, also gave the modern world the word **algorithm**.",
+      "Working in the House of Wisdom in Baghdad around 820 CE, Persian scholar Muhammad ibn Musa al-Khwarizmi wrote a groundbreaking book whose title gave us the word **algebra** (*al-jabr*, meaning restoring a subtracted term by adding it to both sides). Remarkably, he solved quadratic equations by literally drawing squares and rectangles — just like the area grid in this unit! His Latinised name, *Algoritmi*, also gave the modern world the word **algorithm**.",
   },
 };

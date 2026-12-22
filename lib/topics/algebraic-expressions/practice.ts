@@ -14,7 +14,7 @@ export const practice: TopicPractice = {
       answer: {
         type: "expression",
         expr: "x^2 + 8x + 15",
-        form: "expanded",
+        form: "simplified",
         display: "{{x^2 + 8x + 15}}",
       },
       traps: [
@@ -45,7 +45,7 @@ export const practice: TopicPractice = {
       answer: {
         type: "expression",
         expr: "x^2 - 12x + 36",
-        form: "expanded",
+        form: "simplified",
         display: "{{x^2 - 12x + 36}}",
       },
       traps: [
@@ -129,7 +129,7 @@ export const practice: TopicPractice = {
       answer: {
         type: "expression",
         expr: "x^2 + 5x - 14",
-        form: "expanded",
+        form: "simplified",
         display: "{{x^2 + 5x - 14}}",
       },
       traps: [
@@ -270,7 +270,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "x^2 + 5x - 36",
-            form: "expanded",
+            form: "simplified",
             display: "{{x^2 + 5x - 36}}",
           },
           traps: [
@@ -296,7 +296,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "12x^2 + 7x - 10",
-            form: "expanded",
+            form: "simplified",
             display: "{{12x^2 + 7x - 10}}",
           },
           traps: [
@@ -322,7 +322,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "4x^2 + 28x + 49",
-            form: "expanded",
+            form: "simplified",
             display: "{{4x^2 + 28x + 49}}",
           },
           traps: [
@@ -352,7 +352,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "16x^2 - 9",
-            form: "expanded",
+            form: "simplified",
             display: "{{16x^2 - 9}}",
           },
           traps: [
@@ -386,15 +386,15 @@ export const practice: TopicPractice = {
             "First expand {{(x + 5)^2 = x^2 + 10x + 25}} and {{(x - 3)^2 = x^2 - 6x + 9}}. Subtracting with brackets gives {{(x^2 + 10x + 25) - (x^2 - 6x + 9) = x^2 + 10x + 25 - x^2 + 6x - 9 = 16x + 16}}. Factorising gives {{16(x + 1)}}; since {{x + 1}} is an integer whenever {{x}} is an integer, the expression is always a multiple of {{16}}.",
           markScheme: [
             {
-              point: "Correctly expands {{(x + 5)^2 = x^2 + 10x + 25}}",
+              point: "Correctly expands {{(x + 5)^2 = x^2 + 10x + 25}} (or uses the difference of two squares: {{((x + 5) + (x - 3))((x + 5) - (x - 3))}})",
               keywords: ["10x", "25"],
             },
             {
-              point: "Correctly expands {{(x - 3)^2 = x^2 - 6x + 9}} and subtracts all terms",
+              point: "Correctly expands {{(x - 3)^2 = x^2 - 6x + 9}} and subtracts all terms (or simplifies the two brackets to {{(2x + 2) * 8}})",
               keywords: ["6x", "9"],
             },
             {
-              point: "Factorises to {{16(x + 1)}} and states {{x + 1}} is an integer",
+              point: "Explains why it is always a multiple of {{16}}, e.g. factorises to {{16(x + 1)}} where {{x + 1}} is an integer, or says {{16x}} and {{16}} are both multiples of {{16}}",
               keywords: ["16(x + 1)", "16(x+1)", "factoris"],
             },
           ],
@@ -411,7 +411,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "2x^2 + 13x + 15",
-            form: "expanded",
+            form: "simplified",
             display: "{{2x^2 + 13x + 15}}",
           },
           hints: [
@@ -432,7 +432,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "3x^2 + 4x - 4",
-            form: "expanded",
+            form: "simplified",
             display: "{{3x^2 + 4x - 4}}",
           },
           traps: [
@@ -460,7 +460,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "4x + 16",
-            form: "expanded",
+            form: "simplified",
             display: "{{4x + 16}}",
           },
           traps: [
@@ -619,7 +619,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "evaluating-expressions",
           question:
-            "Maya says that when {{x = -4}}, the value of {{-x^2}} is {{16}} because 'two negatives make a positive'. Explain Maya's mistake, state the correct value of {{-x^2}}, and give an expression using {{x}} and a power of {{2}} that DOES equal {{16}} when {{x = -4}}.",
+            "Maya says that when {{x = -4}}, the value of {{-x^2}} is {{16}} because 'two negatives make a positive'. Explain Maya's mistake, state the correct value of {{-x^2}}, and give an expression in {{x}} with an index of {{2}} that DOES equal {{16}} when {{x = -4}}.",
           marks: 3,
           hints: [
             "Think about BIDMAS: does the square act before or after the minus sign in front?",
@@ -638,7 +638,7 @@ export const practice: TopicPractice = {
               keywords: ["-16"],
             },
             {
-              point: "Gives {{(-x)^2}} or {{x^2}} (brackets around the negative base)",
+              point: "Gives an expression in {{x}} with an index of {{2}} that equals {{16}} when {{x = -4}}, such as {{(-x)^2}} or {{x^2}}",
               keywords: ["(-x)^2", "brackets", "x^2"],
             },
           ],
@@ -664,7 +664,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "10x^2 - 41x + 21",
-            form: "expanded",
+            form: "simplified",
             display: "{{10x^2 - 41x + 21}}",
           },
           traps: [
@@ -690,7 +690,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "24x",
-            form: "expanded",
+            form: "simplified",
             display: "{{24x}}",
           },
           traps: [
@@ -717,7 +717,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "2x^2 + 2x - 24",
-            form: "expanded",
+            form: "simplified",
             display: "{{2x^2 + 2x - 24}}",
           },
           traps: [
@@ -745,7 +745,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "expression",
             expr: "20x + 16",
-            form: "expanded",
+            form: "simplified",
             display: "{{20x + 16}}",
           },
           traps: [
@@ -902,8 +902,8 @@ export const practice: TopicPractice = {
             "Inside the bracket, {{x^2 - 4}} is a difference of two squares ({{x^2 - 2^2}}), so it can be factorised further into {{(x + 2)(x - 2)}}. Keeping the common factor of {{3}} outside gives the complete factorisation {{3(x + 2)(x - 2)}}.",
           markScheme: [
             {
-              point: "Recognises {{x^2 - 4}} as a difference of two squares",
-              keywords: ["difference of two squares", "squares", "dots"],
+              point: "Explains that the bracket {{x^2 - 4}} can still be factorised (e.g. it is a difference of two squares)",
+              keywords: ["difference of two squares","squares","dots","factorised further","factorised again","still be factorised"],
             },
             {
               point: "Factorises {{x^2 - 4}} into {{(x + 2)(x - 2)}}",
@@ -1026,7 +1026,7 @@ export const practice: TopicPractice = {
               keywords: ["x(y - a)", "x(y-a)", "x(a - y)", "x(a-y)"],
             },
             {
-              point: "Divides to isolate {{x = (b + cy)/(y - a)}}",
+              point: "Divides to isolate {{x = (b + cy)/(y - a)}} (or equivalent, e.g. {{x = (-b - cy)/(a - y)}})",
               keywords: ["(b + cy)/(y - a)", "(cy + b)/(y - a)", "(b+cy)/(y-a)", "(cy+b)/(y-a)"],
             },
           ],
@@ -1076,7 +1076,7 @@ export const practice: TopicPractice = {
       answer: {
         type: "expression",
         expr: "x^3 + 6x^2 + 11x + 6",
-        form: "expanded",
+        form: "simplified",
         display: "{{x^3 + 6x^2 + 11x + 6}}",
       },
       hints: [

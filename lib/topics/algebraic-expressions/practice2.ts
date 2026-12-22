@@ -52,15 +52,15 @@ export const morePapers: Paper[] = [
           "Expanding each squared bracket gives {{(x + 7)^2 = x^2 + 14x + 49}} and {{(x + 1)^2 = x^2 + 2x + 1}}. Subtracting with brackets gives {{(x^2 + 14x + 49) - (x^2 + 2x + 1) = x^2 + 14x + 49 - x^2 - 2x - 1 = 12x + 48}}. Factorising gives {{12(x + 4)}}; since {{x + 4}} is an integer whenever {{x}} is an integer, the expression is always a multiple of {{12}}.",
         markScheme: [
           {
-            point: "Correctly expands {{(x + 7)^2 = x^2 + 14x + 49}}",
+            point: "Correctly expands {{(x + 7)^2 = x^2 + 14x + 49}} (or uses the difference of two squares: {{((x + 7) + (x + 1))((x + 7) - (x + 1))}})",
             keywords: ["14x", "49"],
           },
           {
-            point: "Correctly expands {{(x + 1)^2 = x^2 + 2x + 1}} and subtracts all three terms",
+            point: "Correctly expands {{(x + 1)^2 = x^2 + 2x + 1}} and subtracts all three terms (or simplifies the two brackets to {{(2x + 8) * 6}})",
             keywords: ["2x + 1", "2x+1", "- 2x - 1", "-2x-1"],
           },
           {
-            point: "Factorises to {{12(x + 4)}} and concludes it is always divisible by {{12}} for integer {{x}}",
+            point: "Explains why it is always a multiple of {{12}}, e.g. factorises to {{12(x + 4)}} where {{x + 4}} is an integer, or says {{12x}} and {{48}} are both multiples of {{12}}",
             keywords: ["12(x + 4)", "12(x+4)", "factoris"],
           },
         ],
@@ -114,8 +114,8 @@ export const morePapers: Paper[] = [
           "Using {{A = (1/2) * base * height}}, first halve the even base {{(4x + 10)}} to get {{(2x + 5)}}. Then multiply by the height: {{A = (2x + 5)(2x - 3) = 4x^2 - 6x + 10x - 15 = 4x^2 + 4x - 15}} {{cm^2}}.",
         markScheme: [
           {
-            point: "Applies {{A = (1/2) * base * height}} (halving to {{2x + 5}} or computing full product {{8x^2 + 8x - 30}})",
-            keywords: ["2x + 5", "2x+5", "8x^2", "1/2"],
+            point: "Halves correctly using {{A = (1/2) * base * height}}: the base to {{2x + 5}}, or the full product {{8x^2 + 8x - 30}} at the end",
+            keywords: ["2x + 5","2x+5","1/2","half","halv"],
           },
           {
             point: "Shows accurate four-term expansion ({{4x^2 - 6x + 10x - 15}} or equivalent)",
@@ -307,11 +307,11 @@ export const morePapers: Paper[] = [
           "First subtract {{9}} from both sides to get {{v - 9 = 5t - mt}}. Factorise {{t}} out of the right-hand side: {{v - 9 = t(5 - m)}}. Divide both sides by {{(5 - m)}} to isolate {{t}}: {{t = (v - 9)/(5 - m)}}. Writing {{t = (v - 9 + mt)/5}} is invalid because {{t}} still appears on both sides (it is still on the right-hand side), so {{t}} has not been isolated as the subject.",
         markScheme: [
           {
-            point: "Subtracts {{9}} and factorises {{t}} out to get {{t(5 - m) = v - 9}}",
+            point: "Moves the {{9}} and factorises {{t}} out to get {{t(5 - m) = v - 9}} (or equivalent, e.g. {{t(m - 5) = 9 - v}})",
             keywords: ["t(5 - m)", "t(5-m)", "(5 - m)t"],
           },
           {
-            point: "Divides both sides by {{(5 - m)}} to isolate {{t = (v - 9)/(5 - m)}}",
+            point: "Divides both sides by the bracket to isolate {{t = (v - 9)/(5 - m)}} (or equivalent, e.g. {{t = (9 - v)/(m - 5)}})",
             keywords: ["(v - 9)/(5 - m)", "(v-9)/(5-m)"],
           },
           {
@@ -384,15 +384,15 @@ export const morePapers: Paper[] = [
             keywords: ["2n + 1", "2n+1", "2n - 1", "2n-1", "2n + 3", "2n+3"],
           },
           {
-            point: "Expands both squared brackets accurately ({{4n^2 + 4n + 1}} and {{4n^2 - 4n + 1}}, or {{4n^2 + 12n + 9}})",
+            point: "Expands both squares accurately, e.g. {{4n^2 + 4n + 1}} and {{4n^2 - 4n + 1}}, or uses the difference of two squares, e.g. {{((2n + 1) + (2n - 1))((2n + 1) - (2n - 1))}}",
             keywords: ["4n^2 + 4n + 1", "4n^2+4n+1", "4n^2 + 12n + 9", "4n^2+12n+9"],
           },
           {
-            point: "Subtracts accurately to obtain {{8n}} (or {{8n + 8 = 8(n + 1)}})",
+            point: "Simplifies accurately to {{8n}} (or an equivalent result, e.g. {{8(n + 1)}}, or {{4(n + 1)}} with {{n}} odd)",
             keywords: ["8n", "8(n + 1)", "8(n+1)"],
           },
           {
-            point: "Concludes that because {{n}} is an integer, the expression has factor {{8}} and is divisible by {{8}}",
+            point: "Concludes that the result has a factor of {{8}}, so it is always a multiple of {{8}}",
             keywords: ["integer", "factor", "divisible"],
           },
         ],
@@ -500,7 +500,7 @@ export const morePapers: Paper[] = [
             keywords: ["x^2 + 12x + 27", "x^2+12x+27", "27"],
           },
           {
-            point: "Subtracts with brackets showing {{x^2}} and {{12x}} cancel to leave constant {{36 - 27 = 9}}",
+            point: "Shows {{x^2}} and {{12x}} cancel, so the areas always differ by {{36 - 27 = 9}}",
             keywords: ["cancel", "36 - 27", "36-27"],
           },
         ],

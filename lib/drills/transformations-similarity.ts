@@ -48,7 +48,7 @@ export const drills: Drill[] = [
         const nx = x + dx;
         const ny = y + dy;
         return {
-          prompt: `Translate the point {{(${x}, ${y})}} by the column vector {{(${dx}, ${dy})}}. Write the image coordinates.`,
+          prompt: `Translate the point {{(${x}, ${y})}} by the column vector {{col(${dx}, ${dy})}}. Write the image coordinates.`,
           answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
           hint: "Add dx to x and dy to y.",
           traps: [{ spec: { type: "list", values: [x - dx, y - dy], ordered: true }, feedback: "Add the vector components rather than subtracting them." }],
@@ -107,11 +107,11 @@ export const drills: Drill[] = [
         const ix = x + dx;
         const iy = y + dy;
         return {
-          prompt: `A translation maps {{(${x}, ${y})}} onto {{(${ix}, ${iy})}}. Write the column vector {{(dx, dy)}}.`,
+          prompt: `A translation maps {{(${x}, ${y})}} onto {{(${ix}, ${iy})}}. Find its column vector. Type it on one line as {{(dx, dy)}}, top number first.`,
           answer: { type: "list", values: [dx, dy], ordered: true, display: fmtPt(dx, dy) },
           hint: "Compute Image − Object for both x and y.",
           traps: [{ spec: { type: "list", values: [-dx, -dy], ordered: true }, feedback: "You did Object − Image! Subtract Image − Object." }],
-          solution: [`{{dx = ${ix} - (${x}) = ${dx}}} and {{dy = ${iy} - (${y}) = ${dy}}}, giving {{(${dx}, ${dy})}}.`],
+          solution: [`{{dx = ${ix} - (${x}) = ${dx}}} and {{dy = ${iy} - (${y}) = ${dy}}}, giving {{col(${dx}, ${dy})}}.`],
         };
       }
 
@@ -125,7 +125,7 @@ export const drills: Drill[] = [
         const ix = x + dx;
         const iy = y + dy;
         return {
-          prompt: `After a translation by column vector {{(${dx}, ${dy})}}, point {{P}} lands at {{(${ix}, ${iy})}}. Find the original coordinates of {{P}}.`,
+          prompt: `After a translation by column vector {{col(${dx}, ${dy})}}, point {{P}} lands at {{(${ix}, ${iy})}}. Find the original coordinates of {{P}}.`,
           answer: { type: "list", values: [x, y], ordered: true, display: fmtPt(x, y) },
           hint: "Work backwards by subtracting the translation vector from the image.",
           traps: [{ spec: { type: "list", values: [ix + dx, iy + dy], ordered: true }, feedback: "To go backwards to P, reverse the signs of the vector." }],
@@ -224,11 +224,11 @@ export const drills: Drill[] = [
       return {
         prompt: `Rotate the point {{(${px}, ${py})}} by ${label} about the centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
         answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
-        hint: `Find vector CP = (${dx}, ${dy}), rotate that vector by ${label}, then add back onto C(${cx}, ${cy}).`,
+        hint: `Find vector {{CP = col(${dx}, ${dy})}}, rotate that vector by ${label}, then add back onto C(${cx}, ${cy}).`,
         traps: [{ spec: { type: "list", values: [rdx, rdy], ordered: true }, feedback: `Don't stop at the rotated vector — add it back onto centre C(${cx}, ${cy})!` }],
         solution: [
-          `Vector from {{C(${cx}, ${cy})}} to {{(${px}, ${py})}} is {{(${dx}, ${dy})}}.`,
-          `Rotate {{(${dx}, ${dy})}} by ${label} to get {{(${rdx}, ${rdy})}}.`,
+          `Vector from {{C(${cx}, ${cy})}} to {{(${px}, ${py})}} is {{col(${dx}, ${dy})}}.`,
+          `Rotate {{col(${dx}, ${dy})}} by ${label} to get {{col(${rdx}, ${rdy})}}.`,
           `Add to {{C(${cx}, ${cy})}}: {{(${nx}, ${ny})}}.`,
         ],
       };
@@ -264,10 +264,10 @@ export const drills: Drill[] = [
         return {
           prompt: `Enlarge the point {{(${px}, ${py})}} by scale factor {{2}} from centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
           answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
-          hint: `Find vector CP = (${dx}, ${dy}), double it, and add onto C(${cx}, ${cy}).`,
+          hint: `Find vector {{CP = col(${dx}, ${dy})}}, double it, and add onto C(${cx}, ${cy}).`,
           traps: [{ spec: { type: "list", values: [2 * px, 2 * py], ordered: true }, feedback: `That enlarges from (0, 0). Measure from centre C(${cx}, ${cy}) first!` }],
           solution: [
-            `Vector {{CP = (${dx}, ${dy})}}; doubled is {{(${2 * dx}, ${2 * dy})}}.`,
+            `Vector {{CP = col(${dx}, ${dy})}}; doubled is {{col(${2 * dx}, ${2 * dy})}}.`,
             `Add to {{C(${cx}, ${cy})}}: {{(${nx}, ${ny})}}.`,
           ],
         };
@@ -295,11 +295,11 @@ export const drills: Drill[] = [
         return {
           prompt: `Enlarge the point {{(${px}, ${py})}} by scale factor {{${spec.txt}}} from centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
           answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
-          hint: `Vector CP = (${dx}, ${dy}). Multiply both components by ${spec.txt}, then add to C(${cx}, ${cy}).`,
+          hint: `Vector {{CP = col(${dx}, ${dy})}}. Multiply both components by ${spec.txt}, then add to C(${cx}, ${cy}).`,
           traps: [{ spec: { type: "list", values: [ndx, ndy], ordered: true }, feedback: `Add the scaled vector onto centre C(${cx}, ${cy})!` }],
           solution: [
-            `Vector {{CP = (${dx}, ${dy})}}.`,
-            `Multiply by {{${spec.txt}}}: {{(${ndx}, ${ndy})}}.`,
+            `Vector {{CP = col(${dx}, ${dy})}}.`,
+            `Multiply by {{${spec.txt}}}: {{col(${ndx}, ${ndy})}}.`,
             `Add to {{C(${cx}, ${cy})}}: {{(${nx}, ${ny})}}.`,
           ],
         };
@@ -321,7 +321,7 @@ export const drills: Drill[] = [
           answer: { type: "list", values: [cx, cy], ordered: true, display: fmtPt(cx, cy) },
           hint: `Since CP' = ${k} × CP, the vector PP' equals ${k - 1} × CP. Divide PP' by ${k - 1} to get CP, then subtract from P.`,
           solution: [
-            `Vector {{PP' = (${ix - px}, ${iy - py}) = ${k - 1} * CP}}, so {{CP = (${dx}, ${dy})}}.`,
+            `Vector {{PP' = col(${ix - px}, ${iy - py}) = ${k - 1} * CP}}, so {{CP = col(${dx}, ${dy})}}.`,
             `Centre {{C = P - CP = (${px} - (${dx}), ${py} - (${dy})) = (${cx}, ${cy})}}.`,
           ],
         };
@@ -347,10 +347,10 @@ export const drills: Drill[] = [
       return {
         prompt: `Enlarge the point {{(${px}, ${py})}} by scale factor {{${spec.txt}}} from centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
         answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
-        hint: `Find CP = (${dx}, ${dy}), multiply by ${spec.txt}, and add onto C(${cx}, ${cy}).`,
+        hint: `Find vector {{CP = col(${dx}, ${dy})}}, multiply by ${spec.txt}, and add onto C(${cx}, ${cy}).`,
         solution: [
-          `Vector {{CP = (${dx}, ${dy})}}.`,
-          `Multiply by {{${spec.txt}}}: {{(${ndx}, ${ndy})}}.`,
+          `Vector {{CP = col(${dx}, ${dy})}}.`,
+          `Multiply by {{${spec.txt}}}: {{col(${ndx}, ${ndy})}}.`,
           `Add to {{C(${cx}, ${cy})}}: {{(${nx}, ${ny})}}.`,
         ],
       };

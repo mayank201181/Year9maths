@@ -242,7 +242,7 @@ export const morePapers: Paper[] = [
           "Check whether {{(0, 0)}} lies above or below the boundary line {{y = 3x - 6}}.",
         ],
         modelAnswer:
-          "The sign only tells you above or below once y is on its own and positive. Adding y to both sides of 3x − y ≤ 6 and subtracting 6 gives 3x − 6 ≤ y, which is the same as y ≥ 3x − 6, so the wanted region lies ABOVE the solid line. (Dividing −y ≤ 6 − 3x by −1 gives the same result, because dividing by a negative number flips the sign.) Checking the test point (0, 0) gives 3(0) − 0 = 0 ≤ 6, which is true; since (0, 0) sits above the line y = 3x − 6 (whose y-intercept is at −6), this confirms the required region is above the line rather than below.",
+          "The sign only tells you above or below once y (not −y) is on its own. Adding y to both sides of 3x − y ≤ 6 and subtracting 6 gives 3x − 6 ≤ y, which is the same as y ≥ 3x − 6, so the wanted region lies ABOVE the solid line. (Dividing −y ≤ 6 − 3x by −1 gives the same result, because dividing by a negative number flips the sign.) Checking the test point (0, 0) gives 3(0) − 0 = 0 ≤ 6, which is true; since (0, 0) sits above the line y = 3x − 6 (whose y-intercept is at −6), this confirms the required region is above the line rather than below.",
         markScheme: [
           {
             point: "Rearrange correctly to y ≥ 3x − 6 (by adding y and subtracting 6, or by dividing by −1 and flipping the sign)",
@@ -395,7 +395,7 @@ export const morePapers: Paper[] = [
             keywords: ["9 / 6","9/6","1.5x + 8","3/2 x + 8","3/2x + 8","same gradient","equal gradient","identical gradient"],
           },
           {
-            point: "Find L2's y-intercept c = 8 and the vertical distance between the lines, 8 − (−6) = 14 units",
+            point: "Find the vertical distance between the lines, 14 units, e.g. L2's y-intercept is 8, so 8 − (−6) = 14",
             keywords: ["14 units", "= 14", "8 - (-6)"],
           },
           {

@@ -173,8 +173,8 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Let x = 0.3666…. Multiply by 10 to get 10x = 3.6666… and by 100 to get 100x = 36.6666…. Subtracting gives 90x = 33, so x = 33/90. Dividing numerator and denominator by 3 simplifies this to 11/30.",
       markScheme: [
-        { point: "Form aligned multiples: 10x = 3.666… and 100x = 36.666…", keywords: ["100x", "36.666", "3.666"] },
-        { point: "Subtract equations cleanly to obtain 90x = 33", keywords: ["90x", "33"] },
+        { point: "Form aligned multiples: 10x = 3.666… and 100x = 36.666… (or x = 0.366… and 10x = 3.666…)", keywords: ["100x", "36.666", "3.666"] },
+        { point: "Subtract equations cleanly to obtain 90x = 33 (or 9x = 3.3)", keywords: ["90x","33","9x = 3.3","9x=3.3"] },
         { point: "Write x = 33/90 and simplify by dividing by 3 to reach 11/30", keywords: ["33/90", "divide by 3", "simplif"] },
       ],
       commonError: "Writing 36/99, which treats both digits as recurring (0.3̇6̇), when only the 6 recurs. (Subtracting 10x − x is not a slip: 9x = 3.3 also gives x = 33/90 = 11/30.)",

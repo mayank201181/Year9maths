@@ -87,7 +87,7 @@ Add all four terms and collect the middle terms: {{acx^2 + (ad + bc)x + bd}}.
         "Difference of two squares {{(a + b)(a - b) = a^2 - b^2}} has NO middle term because {{+ab - ab = 0}}.",
       ],
       strategies: [
-        "Grid first when minus signs or leading coefficients like {{3x}} appear — it prevents sign slips.",
+        "Grid first when minus signs or leading terms like {{3x}} appear — it prevents sign slips.",
         "Spot special patterns (perfect squares and difference of two squares) to work faster and double-check.",
         "Quick sanity check: substitute {{x = 1}} or {{x = 2}} into both the original brackets and your expanded answer — they MUST match!",
       ],
@@ -111,7 +111,7 @@ Add all four terms and collect the middle terms: {{acx^2 + (ad + bc)x + bd}}.
             answer: {
               type: "expression",
               expr: "8x^2 - 14x + 3",
-              form: "expanded",
+              form: "simplified",
               display: "{{8x^2 - 14x + 3}}",
             },
             solution:
@@ -134,7 +134,7 @@ Add all four terms and collect the middle terms: {{acx^2 + (ad + bc)x + bd}}.
             answer: {
               type: "expression",
               expr: "10x + 29",
-              form: "expanded",
+              form: "simplified",
               display: "{{10x + 29}}",
             },
             solution:
@@ -170,7 +170,7 @@ Perimeter is the **total distance around the outside** — add every side once.
 ### 3. Shaded Regions, Frames & Compound Shapes
 There are two classic strategies for compound or shaded areas:
 - **Outer minus Inner (Cutout method):** Ideal for picture frames, borders, and lawns with a pond/patio inside. Always put **brackets around the entire inner area** before subtracting!
-- **Split and Add:** Slice an L-shape or T-shape horizontally or vertically into two clean rectangles, find each area, and add them together.
+- **Split and Add:** Slice an L-shape (horizontally or vertically) or a T-shape (where the stem meets the bar) into two clean rectangles, find each area, and add them together.
 
 Always double-check whether your answer makes sense physically by testing a valid positive value of {{x}} (large enough that every side length is positive).`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rectangular frame of outer dimensions (2x + 5) by (x + 4) with inner unshaded rectangle (x + 1) by x">
@@ -202,7 +202,7 @@ Always double-check whether your answer makes sense physically by testing a vali
       whyItWorks:
         "Area is additive: if a large region is partitioned into non-overlapping pieces, Total Area = Piece 1 + Piece 2. Rearranging gives Shaded Area = Outer Area − Cutout Area, which stays algebraically valid for all values of {{x}} that keep every length positive.",
       keyPoints: [
-        "Always check whether a question asks for **perimeter** (add sides, linear in {{x}}) or **area** (multiply sides, often quadratic in {{x^2}}).",
+        "Always check whether a question asks for **perimeter** (add sides, linear in {{x}}) or **area** (multiply sides, often quadratic, with an {{x^2}} term).",
         "When subtracting a cutout area, wrap the entire inner expression in brackets: {{(A_1) - (A_2)}}.",
         "For a uniform border of width {{w}} all the way around a rectangle of {{L * H}}, the outer dimensions are {{L + 2w}} and {{H + 2w}} (add {{w}} on BOTH sides!).",
         "Check compound L-shapes by verifying that opposite parallel segments add up to the same total length.",
@@ -233,7 +233,7 @@ Always double-check whether your answer makes sense physically by testing a vali
             answer: {
               type: "expression",
               expr: "6x + 10",
-              form: "expanded",
+              form: "simplified",
               display: "{{6x + 10}}",
             },
             solution:
@@ -257,7 +257,7 @@ Always double-check whether your answer makes sense physically by testing a vali
             answer: {
               type: "expression",
               expr: "2x^2 + 5x - 3",
-              form: "expanded",
+              form: "simplified",
               display: "{{2x^2 + 5x - 3}}",
             },
             solution:
@@ -279,7 +279,7 @@ Always double-check whether your answer makes sense physically by testing a vali
         idea:
           "In BIDMAS, **Indices come BEFORE unary negation and BEFORE multiplication**! So {{-3^2}} means {{-(3^2) = -9}}, whereas {{(-3)^2 = (-3) * (-3) = +9}}. When substituting {{x = -3}}, wrap the substituted value in brackets first: {{x^2 = (-3)^2 = 9}}, {{-x^2 = -(-3)^2 = -9}}, and {{2x^2 = 2(-3)^2 = 2 * 9 = 18}}.",
       },
-      body: `Substitution looks simple until negative numbers and powers appear together. Almost every lost mark in Year 9 and IGCSE substitution comes from one habit: **forgetting to put brackets around a negative number when you substitute it**.
+      body: `Substitution looks simple until negative numbers and powers appear together. Many of the marks lost in Year 9 and IGCSE substitution come from one habit: **forgetting to put brackets around a negative number when you substitute it**.
 
 ### The Golden Rule of Substitution
 Whenever you substitute a negative number (or fraction) for a letter, **replace the letter with brackets containing that value**!
@@ -290,7 +290,7 @@ If {{x = -4}}:
 - {{3x^2 -> 3(-4)^2 = 3 * 16 = 48}} (NOT {{(3 * (-4))^2 = 144}}!)
 - {{(3x)^2 -> (3 * (-4))^2 = (-12)^2 = 144}} (brackets mean multiply FIRST, then square!)
 
-### Comparing the Four Classic Pairs (at {{x = -3}})
+### Comparing Four Classic Expressions (at {{x = -3}})
 | Expression | BIDMAS Order | Substitution | Value |
 |---|---|---|---|
 | {{x^2}} | Square {{x}} | {{(-3)^2}} | {{9}} |
@@ -335,7 +335,7 @@ When substituting a fraction like {{x = -1/2}}, square numerator and denominator
       ],
       strategies: [
         "Rewrite every letter as empty brackets `()` first, then drop the numbers inside.",
-        "Evaluate all powers on one clean line before doing any multiplication, addition, or subtraction.",
+        "Work out anything inside brackets first, then evaluate all powers on one clean line before any other multiplication, addition, or subtraction.",
         "Check parity of exponents: even powers erase a minus inside brackets, odd powers preserve it.",
       ],
       thinkDeeper:
@@ -453,10 +453,10 @@ To make a letter the **subject**, isolate it on one side using **inverse operati
   <!-- Step 4 -->
   <rect x="452" y="48" width="90" height="104" rx="10" fill="var(--surface-2)" stroke="var(--good)" stroke-width="2"/>
   <text x="497" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good)">4. Divide</text>
-  <text x="497" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">d − b</text>
-  <line x1="474" y1="104" x2="520" y2="104" stroke="var(--ink)" stroke-width="1.5"/>
-  <text x="497" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">a − c</text>
-  <text x="497" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">x =</text>
+  <text x="471" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="var(--good)">x =</text>
+  <text x="510" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">d − b</text>
+  <line x1="488" y1="104" x2="532" y2="104" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="510" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">a − c</text>
   <!-- Bottom concrete example bar -->
   <rect x="30" y="174" width="500" height="56" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="280" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Example: Make x the subject of  y = 3x + kx − 5</text>
@@ -600,7 +600,7 @@ To make a letter the **subject**, isolate it on one side using **inverse operati
     misconceptions: [
       {
         wrong: "{{(x + 5)^2 = x^2 + 25}} (squaring each term separately).",
-        right: "{{(x + 5)^2 = (x + 5)(x + 5) = x^2 + 10x + 25}} — always keep the middle {{2ab}} term.",
+        right: "{{(x + 5)^2 = (x + 5)(x + 5)}} {{= x^2 + 10x + 25}} — always keep the middle {{2ab}} term.",
       },
       {
         wrong: "When {{x = -4}}, writing {{x^2 = -4^2 = -16}}.",
@@ -629,7 +629,7 @@ To make a letter the **subject**, isolate it on one side using **inverse operati
       "Forgetting the factor of {{1/2}} when writing an algebraic expression for the area of a triangle.",
       "Typing `-3^2` on a calculator without brackets when substituting {{x = -3}} into {{x^2}}.",
       "Stopping after a partial factorisation when the question says 'Factorise **completely**'.",
-      "Trying to take the square root BEFORE dividing when rearranging {{A = pi r^2}} (giving {{(sqrt(A))/pi}} instead of {{sqrt(A/pi)}}).",
+      "Square-rooting only the {{A}} when rearranging {{A = pi r^2}} (giving {{(sqrt(A))/pi}} instead of {{sqrt(A/pi)}}). Divide by {{pi}} first, then root the whole fraction.",
       "Forgetting to include brackets when subtracting an entire expanded bracket like {{(x + 3)^2 - (x - 1)(x + 4)}}.",
     ],
     mnemonics: [

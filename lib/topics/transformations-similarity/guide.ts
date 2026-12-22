@@ -25,11 +25,11 @@ export const guide: TopicGuide = {
         "- **Horizontal line {{y = b}}**: the {{x}}-coordinate stays fixed; the new {{y}}-coordinate is {{2b - y}}.\n" +
         "- **Diagonal line {{y = x}}**: swap the coordinates — {{(x, y) -> (y, x)}}.\n" +
         "- **Diagonal line {{y = -x}}**: swap and negate both — {{(x, y) -> (-y, -x)}}.\n\n" +
-        "A **translation** slides every point of a shape by the exact same distance in the exact same direction, without turning or flipping it. We write a translation using a **column vector** {{(dx, dy)}} with {{dx}} on top and {{dy}} underneath. This app has to type it on one line, but on paper and in exams you must ALWAYS write it **vertically**, inside one tall pair of brackets with no line between the numbers. (Written sideways, it is a pair of coordinates, not a vector.) Read it like this:\n\n" +
+        "A **translation** slides every point of a shape by the exact same distance in the exact same direction, without turning or flipping it. We write a translation using a **column vector** {{col(dx, dy)}}, with {{dx}} on top and {{dy}} underneath, inside one tall pair of brackets with no line between the numbers. ALWAYS write it **vertically** on paper and in exams: written sideways, {{(dx, dy)}} is a pair of coordinates, not a vector. (When an answer box in this app asks for a vector, type it on one line with the top number first, e.g. `(4, -3)`.) Read it like this:\n\n" +
         "- Top number {{dx}}: **positive = right**, **negative = left**.\n" +
         "- Bottom number {{dy}}: **positive = up**, **negative = down**.\n\n" +
-        "To describe a transformation fully in an exam, name the **single** transformation type plus its defining property: for a **reflection**, state the **equation of the mirror line** (e.g. *reflection in the line {{x = 2}}*); for a **translation**, state the **column vector** (e.g. *translation by vector {{(4, -3)}}*).",
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate diagram showing reflection across the diagonal line y = x on the left and translation by vector (4, -2) on the right">
+        "To describe a transformation fully in an exam, name the **single** transformation type plus its defining property: for a **reflection**, state the **equation of the mirror line** (e.g. *reflection in the line {{x = 2}}*); for a **translation**, state the **column vector** (e.g. *translation by vector {{col(4, -3)}}*).",
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate diagram showing, on the left, reflection across the diagonal line y = x and, on the right, translation by the column vector with 4 on top and -2 below">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <!-- Left panel: Reflection in y = x -->
   <text x="140" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Reflection in y = x</text>
@@ -65,7 +65,7 @@ export const guide: TopicGuide = {
     <text x="195" y="140" font-size="10" fill="var(--ink)">(6, 1)</text>
   </g>
   <!-- Right panel: Translation -->
-  <text x="420" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Translation by vector (4, −2)</text>
+  <text x="409" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Translation by vector</text><path d="M490 5 Q483 18 490 31" fill="none" stroke="var(--ink)" stroke-width="1.4"/><text x="499" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">4</text><text x="499" y="29" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">−2</text><path d="M508 5 Q515 18 508 31" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
   <g transform="translate(300, 34)">
     <rect x="0" y="0" width="240" height="196" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
     <g stroke="var(--line)" stroke-width="0.8">
@@ -92,23 +92,23 @@ export const guide: TopicGuide = {
     <polygon points="168,120 158,119 162,112" fill="var(--ink)"/>
     <circle cx="24" cy="24" r="3.5" fill="var(--brand)"/>
     <circle cx="120" cy="72" r="3.5" fill="var(--good)"/>
-    <text x="120" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink-2)">Every vertex moves (+4, −2)</text>
+    <text x="120" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink-2)">Every vertex moves 4 right, 2 down</text>
   </g>
 </svg>`,
       diagramCaption:
         "Reflection flips the shape over: the mirror line cuts every line from a point to its image in half, at right angles (left); translation slides every vertex by the same column vector without turning or flipping (right).",
       whyItWorks:
-        "In a reflection across {{y = x}}, the mirror makes a {{45°}} angle with both axes, so going horizontally by {{x}} and vertically by {{y}} becomes going vertically by {{x}} and horizontally by {{y}} — swapping the coordinates! In a translation, every vertex moves by the same displacement {{(dx, dy)}}, so the vector between any two vertices of the shape is unchanged, guaranteeing all lengths and angles stay identical.",
+        "In a reflection across {{y = x}}, the mirror makes a {{45°}} angle with both axes, so going horizontally by {{x}} and vertically by {{y}} becomes going vertically by {{x}} and horizontally by {{y}} — swapping the coordinates! In a translation, every vertex moves by the same displacement {{col(dx, dy)}}, so the vector between any two vertices of the shape is unchanged, guaranteeing all lengths and angles stay identical.",
       keyPoints: [
         "Reflection across {{x = a}} keeps {{y}} fixed and sends {{x -> 2a - x}}; reflection across {{y = b}} keeps {{x}} fixed and sends {{y -> 2b - y}}.",
         "Reflection in {{y = x}} maps {{(x, y) -> (y, x)}}; reflection in {{y = -x}} maps {{(x, y) -> (-y, -x)}}.",
-        "Translation by column vector {{(dx, dy)}} maps {{(x, y) -> (x + dx, y + dy)}} — track ONE chosen vertex to its matching image vertex, never the gap between shapes.",
+        "Translation by column vector {{col(dx, dy)}} maps {{(x, y) -> (x + dx, y + dy)}} — track ONE chosen vertex to its matching image vertex, never the gap between shapes.",
         "Reflections reverse orientation (clockwise vertex order becomes anticlockwise), whereas translations preserve orientation.",
       ],
       strategies: [
         "Always transform shapes vertex by vertex, then join the image vertices cleanly with a ruler.",
         "For diagonal mirror lines ({{y = x}} or {{y = -x}}), count grid diagonals perpendicularly across the mirror line, or verify with the coordinate swap rule.",
-        "To find a translation vector, subtract: Image − Object = {{(x' - x, y' - y)}}.",
+        "To find a translation vector, subtract: Image − Object = {{col(x' - x, y' - y)}}.",
       ],
       thinkDeeper:
         "Suppose you reflect a triangle in the vertical line {{x = 1}}, and then reflect the image in the vertical line {{x = 4}}. What SINGLE transformation has the exact same effect? Does the order of the two reflections matter?",
@@ -137,12 +137,12 @@ export const guide: TopicGuide = {
           steps: [
             "Horizontal shift: {{dx = 4 - (-2) = +6}} (6 units right).",
             "Vertical shift: {{dy = -1 - 3 = -4}} (4 units down).",
-            "So the translation vector from {{A}} to {{B}} is {{(6, -4)}}.",
-            "To reverse the slide from {{B}} back to {{A}}, negate both components: {{(-6, 4)}}.",
+            "So the translation vector from {{A}} to {{B}} is {{col(6, -4)}}.",
+            "To reverse the slide from {{B}} back to {{A}}, negate both components: {{col(-6, 4)}}.",
           ],
-          answer: "{{(6, -4)}} from {{A}} to {{B}}; {{(-6, 4)}} from {{B}} to {{A}}",
+          answer: "{{col(6, -4)}} from {{A}} to {{B}}; {{col(-6, 4)}} from {{B}} to {{A}}",
           yourTurn: {
-            question: "Translate the point {{(-3, 5)}} by the column vector {{(7, -2)}}. Write the coordinates of the image.",
+            question: "Translate the point {{(-3, 5)}} by the column vector {{col(7, -2)}}. Write the coordinates of the image.",
             answer: { type: "list", values: [4, 3], ordered: true, display: "(4, 3)" },
             solution: "Add the vector components: {{(-3 + 7, 5 + (-2)) = (4, 3)}}.",
           },
@@ -159,19 +159,7 @@ export const guide: TopicGuide = {
           "The {{3}}-unit horizontal leg swings up to become {{3}} units straight up, and the {{1}}-unit upward leg swings left to become {{1}} unit left! So {{(3, 1)}} lands at {{(-1, 3)}} — every {{90°}} anticlockwise turn about the origin obeys {{(x, y) -> (-y, x)}}.",
       },
       body:
-        "A **rotation** turns a shape around a fixed **centre of rotation** by a given **angle** and **direction** (clockwise or anticlockwise). Every point stays at the exact same distance from the centre, travelling along a circular arc.\n\n" +
-        "**Coordinate rules about the origin {{(0, 0)}}:**\n" +
-        "- **{{90°}} anticlockwise** (same as {{270°}} clockwise): {{(x, y) -> (-y, x)}}\n" +
-        "- **{{90°}} clockwise** (same as {{270°}} anticlockwise): {{(x, y) -> (y, -x)}}\n" +
-        "- **{{180°}}** (half-turn — direction doesn't matter!): {{(x, y) -> (-x, -y)}}\n\n" +
-        "**Rotating about ANY centre {{C(a, b)}} using the L-arm (vector) method:**\n" +
-        "1. Find the vector from centre {{C}} to vertex {{P}}: {{(dx, dy) = (x - a, y - b)}}.\n" +
-        "2. Rotate that vector {{(dx, dy)}} using the origin rules above.\n" +
-        "3. Add the rotated vector back onto the centre {{C(a, b)}}.\n\n" +
-        "**Describing a rotation fully (3 marks = 3 facts!):** You MUST state:\n" +
-        "1. The word **rotation**,\n" +
-        "2. The **angle and direction** (e.g. *{{90°}} clockwise* — for {{180°}}, no direction is needed),\n" +
-        "3. The **centre of rotation** as coordinates, e.g. *about {{(1, -2)}}*.",
+        "A **rotation** turns a shape around a fixed **centre of rotation** by a given **angle** and **direction** (clockwise or anticlockwise). Every point stays at the exact same distance from the centre, travelling along a circular arc.\n\n**Coordinate rules about the origin {{(0, 0)}}:**\n- **{{90°}} anticlockwise** (same as {{270°}} clockwise): {{(x, y) -> (-y, x)}}\n- **{{90°}} clockwise** (same as {{270°}} anticlockwise): {{(x, y) -> (y, -x)}}\n- **{{180°}}** (half-turn — direction doesn't matter!): {{(x, y) -> (-x, -y)}}\n\n**Rotating about ANY centre {{C(a, b)}} using the L-arm (vector) method:**\n1. Find the vector from centre {{C}} to vertex {{P}}: {{col(dx, dy) = col(x - a, y - b)}}.\n2. Rotate that vector {{col(dx, dy)}} using the origin rules above.\n3. Add the rotated vector back onto the centre {{C(a, b)}}.\n\n**Describing a rotation fully (3 marks = 3 facts!):** You MUST state:\n1. The word **rotation**,\n2. The **angle and direction** (e.g. *{{90°}} clockwise* — for {{180°}}, no direction is needed),\n3. The **centre of rotation** as coordinates, e.g. *about {{(1, -2)}}*.",
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate diagram illustrating a 90 degree anticlockwise rotation and a 180 degree rotation about centre C(1, 1) using L-shaped vector arms">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="280" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Rotating by 90° Anticlockwise and 180° About Centre C(1, 1)</text>
@@ -222,12 +210,12 @@ export const guide: TopicGuide = {
     <line x1="14" y1="104" x2="170" y2="104" stroke="var(--line)"/>
     <text x="14" y="124" font-size="11" font-weight="700" fill="var(--good)">T → T₁: 90° ACW, C(1,1)</text>
     <text x="14" y="146" font-size="11" font-weight="700" fill="var(--ink)">T → T₂: 180°, C(1,1)</text>
-    <text x="14" y="172" font-size="10.5" fill="var(--ink-2)">Tip: vector (2, 0) turns to</text>
-    <text x="14" y="184" font-size="10.5" fill="var(--ink-2)">(0, 2) under 90° ACW.</text>
+    <text x="14" y="172" font-size="10.5" fill="var(--ink-2)">Tip: a 90° ACW turn sends</text>
+    <text x="14" y="184" font-size="10.5" fill="var(--ink-2)">2 right to 2 up.</text>
   </g>
 </svg>`,
       diagramCaption:
-        "Using L-shaped vector arms from the centre C(1, 1): a 90° anticlockwise turn swings vector (2, 0) to (0, 2) (T → T₁), while a 180° turn reverses every vector to its opposite (T → T₂).",
+        "Using L-shaped vector arms from the centre C(1, 1): a 90° anticlockwise turn swings vector {{col(2, 0)}} to {{col(0, 2)}} (T → T₁), while a 180° turn reverses every vector to its opposite (T → T₂).",
       whyItWorks:
         "Turning a right-angled L-arm of horizontal length {{dx}} and vertical length {{dy}} through {{90°}} turns every horizontal step into a vertical step and every vertical step into a horizontal step. Because the lengths of the two legs never change, the distance from the centre {{C}} is {{sqrt(dx^2 + dy^2)}} before and after — keeping every rotated vertex on the same circle around {{C}}!",
       keyPoints: [
@@ -249,8 +237,8 @@ export const guide: TopicGuide = {
           problem:
             "Rotate the point {{A(4, 2)}} by {{90°}} clockwise about the centre {{C(1, 1)}}. Find the coordinates of {{A'}}.",
           steps: [
-            "Find the vector from centre {{C(1, 1)}} to {{A(4, 2)}}: {{(4 - 1, 2 - 1) = (3, 1)}} (3 right, 1 up).",
-            "Apply the {{90°}} clockwise rule {{(dx, dy) -> (dy, -dx)}} to {{(3, 1)}}: the rotated vector is {{(1, -3)}} (1 right, 3 down).",
+            "Find the vector from centre {{C(1, 1)}} to {{A(4, 2)}}: {{col(4 - 1, 2 - 1) = col(3, 1)}} (3 right, 1 up).",
+            "Apply the {{90°}} clockwise rule {{col(dx, dy) -> col(dy, -dx)}} to {{col(3, 1)}}: the rotated vector is {{col(1, -3)}} (1 right, 3 down).",
             "Add the rotated vector back to the centre {{C(1, 1)}}: {{(1 + 1, 1 + (-3)) = (2, -2)}}.",
           ],
           answer: "{{A'(2, -2)}}",
@@ -265,8 +253,8 @@ export const guide: TopicGuide = {
           problem:
             "Find the image of {{P(5, 4)}} after a rotation of {{180°}} about {{C(2, 1)}}.",
           steps: [
-            "Find the vector from {{C(2, 1)}} to {{P(5, 4)}}: {{(5 - 2, 4 - 1) = (3, 3)}}.",
-            "A {{180°}} rotation reverses the vector: {{(-3, -3)}}.",
+            "Find the vector from {{C(2, 1)}} to {{P(5, 4)}}: {{col(5 - 2, 4 - 1) = col(3, 3)}}.",
+            "A {{180°}} rotation reverses the vector: {{col(-3, -3)}}.",
             "Add to {{C(2, 1)}}: {{P' = (2 - 3, 1 - 3) = (-1, -2)}}.",
             "Quick midpoint check: midpoint of {{(5, 4)}} and {{(-1, -2)}} is {{((5-1)/2, (4-2)/2) = (2, 1) = C}}!",
           ],
@@ -274,7 +262,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question: "Rotate {{M(6, 2)}} by {{180°}} about the centre {{C(2, 5)}}.",
             answer: { type: "list", values: [-2, 8], ordered: true, display: "(−2, 8)" },
-            solution: "Vector {{CM = (6 - 2, 2 - 5) = (4, -3)}}. Negate to {{(-4, 3)}} and add to {{(2, 5)}}: {{(2 - 4, 5 + 3) = (-2, 8)}}.",
+            solution: "Vector {{CM = col(6 - 2, 2 - 5) = col(4, -3)}}. Negate to {{col(-4, 3)}} and add to {{(2, 5)}}: {{(2 - 4, 5 + 3) = (-2, 8)}}.",
           },
         },
       ],
@@ -289,15 +277,7 @@ export const guide: TopicGuide = {
           "Every enlargement obeys the single scaling law **image vector = {{k *}} object vector** measured from the centre. When {{k > 1}} the shape gets larger, when {{k = 1}} it stays the same size, and when {{0 < k < 1}} (a fractional scale factor) the exact same rule shrinks the shape towards the centre!",
       },
       body:
-        "An **enlargement** scales every length of a shape by a **scale factor {{k}}** from a fixed **centre of enlargement {{C(a, b)}}**. Unlike reflections, translations and rotations, an enlargement changes the size (unless {{k = 1}}) while keeping every angle identical and every image side parallel to its original side.\n\n" +
-        "**Vector-ray method for enlarging any vertex {{P}} from centre {{C}} by scale factor {{k}}:**\n" +
-        "1. Find the vector from {{C}} to {{P}}: {{CP = (x - a, y - b)}}.\n" +
-        "2. Multiply both components by {{k}}: {{CP' = (k(x - a), k(y - b))}}.\n" +
-        "3. Measure this scaled vector from {{C}} (not from {{P}}!) to locate {{P'}}.\n\n" +
-        "**Fractional scale factors ({{0 < k < 1}}):** If {{k = 1/2}}, every distance from the centre is halved, so the image sits *closer* to the centre than the original shape. Always remember:\n" +
-        "- **Scale factor {{k}}** = {{(" + '"image length"' + ")/(" + '"object length"' + ")}} — NEVER object divided by image!\n\n" +
-        "**Finding the centre of enlargement:** Draw straight **ray lines** through at least two (ideally three) pairs of corresponding vertices ({{P}} through {{P'}}, {{Q}} through {{Q'}}, {{R}} through {{R'}}). Where all the rays intersect is the **centre of enlargement**.\n\n" +
-        "**Describing an enlargement fully (3 facts):** state **enlargement**, the **scale factor {{k}}**, and the **centre coordinates {{(a, b)}}**.",
+        "An **enlargement** scales every length of a shape by a **scale factor {{k}}** from a fixed **centre of enlargement {{C(a, b)}}**. Unlike reflections, translations and rotations, an enlargement changes the size (unless {{k = 1}}) while keeping every angle identical and every image side parallel to its original side.\n\n**Vector-ray method for enlarging any vertex {{P}} from centre {{C}} by scale factor {{k}}:**\n1. Find the vector from {{C}} to {{P}}: {{CP = col(x - a, y - b)}}.\n2. Multiply both components by {{k}}: {{CP' = k * col(x - a, y - b)}}.\n3. Measure this scaled vector from {{C}} (not from {{P}}!) to locate {{P'}}.\n\n**Fractional scale factors ({{0 < k < 1}}):** If {{k = 1/2}}, every distance from the centre is halved, so the image sits *closer* to the centre than the original shape. Always remember:\n- **Scale factor {{k}}** = {{(\"image length\")/(\"object length\")}} — NEVER object divided by image!\n\n**Finding the centre of enlargement:** Draw straight **ray lines** through at least two (ideally three) pairs of corresponding vertices ({{P}} through {{P'}}, {{Q}} through {{Q'}}, {{R}} through {{R'}}). Where all the rays intersect is the **centre of enlargement**.\n\n**Describing an enlargement fully (3 facts):** state **enlargement**, the **scale factor {{k}}**, and the **centre coordinates {{(a, b)}}**.",
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Enlargement diagram showing ray lines from centre C(1, 1) scaling the object triangle by scale factor 2 to a larger image and by fractional scale factor 1/2 to a smaller image">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="280" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Enlargement Rays from Centre C(1, 1): k = 2 and k = ½</text>
@@ -368,15 +348,15 @@ export const guide: TopicGuide = {
           problem:
             "Vertex {{A(3, 5)}} is enlarged by scale factor {{3}} with centre of enlargement {{C(1, 2)}}. Find the coordinates of the image {{A'}}.",
           steps: [
-            "Find the vector from centre {{C(1, 2)}} to {{A(3, 5)}}: {{(3 - 1, 5 - 2) = (2, 3)}}.",
-            "Multiply the vector by scale factor {{3}}: {{(3 * 2, 3 * 3) = (6, 9)}}.",
+            "Find the vector from centre {{C(1, 2)}} to {{A(3, 5)}}: {{col(3 - 1, 5 - 2) = col(2, 3)}}.",
+            "Multiply the vector by scale factor {{3}}: {{3 * col(2, 3) = col(6, 9)}}.",
             "Add this scaled vector to the **centre** {{C(1, 2)}}: {{(1 + 6, 2 + 9) = (7, 11)}}.",
           ],
           answer: "{{A'(7, 11)}}",
           yourTurn: {
             question: "Enlarge the point {{P(5, 4)}} by scale factor {{2}} from the centre {{C(2, 1)}}.",
             answer: { type: "list", values: [8, 7], ordered: true, display: "(8, 7)" },
-            solution: "Vector {{CP = (5 - 2, 4 - 1) = (3, 3)}}. Multiply by {{2}} to get {{(6, 6)}}. Add to {{C(2, 1)}}: {{(2 + 6, 1 + 6) = (8, 7)}}.",
+            solution: "Vector {{CP = col(5 - 2, 4 - 1) = col(3, 3)}}. Multiply by {{2}} to get {{col(6, 6)}}. Add to {{C(2, 1)}}: {{(2 + 6, 1 + 6) = (8, 7)}}.",
           },
         },
         {
@@ -384,15 +364,15 @@ export const guide: TopicGuide = {
           problem:
             "Point {{B(9, 10)}} is enlarged by scale factor {{1/3}} from centre {{C(3, 1)}}. Find the coordinates of {{B'}}.",
           steps: [
-            "Find the vector from {{C(3, 1)}} to {{B(9, 10)}}: {{(9 - 3, 10 - 1) = (6, 9)}}.",
-            "Multiply by {{1/3}} (divide both components by {{3}}): {{(2, 3)}}.",
+            "Find the vector from {{C(3, 1)}} to {{B(9, 10)}}: {{col(9 - 3, 10 - 1) = col(6, 9)}}.",
+            "Multiply by {{1/3}} (divide both components by {{3}}): {{col(2, 3)}}.",
             "Add to centre {{C(3, 1)}}: {{B' = (3 + 2, 1 + 3) = (5, 4)}}.",
           ],
           answer: "{{B'(5, 4)}}",
           yourTurn: {
             question: "Enlarge {{D(10, 6)}} by scale factor {{1/2}} from centre {{C(2, 2)}}.",
             answer: { type: "list", values: [6, 4], ordered: true, display: "(6, 4)" },
-            solution: "Vector {{CD = (10 - 2, 6 - 2) = (8, 4)}}. Half of {{(8, 4)}} is {{(4, 2)}}. Add to {{(2, 2)}}: {{(6, 4)}}.",
+            solution: "Vector {{CD = col(10 - 2, 6 - 2) = col(8, 4)}}. Half of {{col(8, 4)}} is {{col(4, 2)}}. Add to {{(2, 2)}}: {{(6, 4)}}.",
           },
         },
       ],
@@ -532,7 +512,7 @@ export const guide: TopicGuide = {
         back: "Swap AND negate both coordinates: {{(x, y) -> (-y, -x)}}.",
       },
       {
-        front: "What does the column vector {{(-3, 5)}} mean in a translation?",
+        front: "What does the column vector {{col(-3, 5)}} mean in a translation?",
         back: "Move every point {{3}} units **left** and {{5}} units **up**.",
       },
       {
@@ -582,7 +562,7 @@ export const guide: TopicGuide = {
     ],
     mustKnow: [
       "Reflect any 2D shape in {{x = a}}, {{y = b}}, {{y = x}}, and {{y = -x}}.",
-      "Translate any 2D shape using a column vector {{(dx, dy)}} and find the vector from an object to its image.",
+      "Translate any 2D shape using a column vector {{col(dx, dy)}} and find the vector from an object to its image.",
       "Rotate any 2D shape by {{90°}} CW, {{90°}} ACW, or {{180°}} about the origin or any centre {{(a, b)}}.",
       "State ALL required details when describing a single transformation (mirror line / column vector / rotation angle + direction + centre / enlargement scale factor + centre).",
       "Enlarge a 2D shape from a given centre using both integer and fractional ({{0 < k < 1}}) scale factors.",
@@ -594,7 +574,7 @@ export const guide: TopicGuide = {
     misconceptions: [
       {
         wrong: "Never write: 'Move the shape 4 right and 2 down' without stating the transformation type or vector.",
-        right: "Write instead: 'Translation by column vector {{(4, -2)}}' — always name the single transformation and give the vector (on paper, written vertically: {{4}} above {{-2}}).",
+        right: "Write instead: 'Translation by column vector {{col(4, -2)}}' — always name the single transformation and give the vector, written vertically with {{4}} above {{-2}}.",
       },
       {
         wrong: "Never write: 'Reflect in the line {{x = 3}}' as a horizontal line.",
@@ -716,7 +696,7 @@ export const guide: TopicGuide = {
         note: "Swap and change both signs.",
       },
       {
-        name: "Translation by vector (dx, dy)",
+        name: "Translation by vector {{col(dx, dy)}}",
         formula: "{{(x, y) -> (x + dx, y + dy)}}",
         note: "Top = right(+)/left(−), bottom = up(+)/down(−).",
       },

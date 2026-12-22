@@ -31,6 +31,10 @@ function fmtSignedTerm(n: number, suffix = ""): string {
   return `${sign}${mag}${suffix}`;
 }
 
+/** A minus sign (not a hyphen) for a negative number, with brackets when it follows a × sign. */
+const minus = (n: number) => (n < 0 ? `−${Math.abs(n)}` : `${n}`);
+const bracketed = (n: number) => (n < 0 ? `(${minus(n)})` : `${n}`);
+
 function AreaGridExpander() {
   const [a, setA] = useState(2);
   const [b, setB] = useState(3);
@@ -118,12 +122,12 @@ function AreaGridExpander() {
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div className="space-y-2 rounded-xl border border-line bg-surface-2 p-3 min-w-0">
-            <div className="text-xs font-bold uppercase tracking-wide text-ink-2">First Bracket ({fmtLin(a, b)})</div>
+            <div className="text-xs font-bold uppercase tracking-wide text-ink-2">First Bracket <span className="normal-case">({fmtLin(a, b)})</span></div>
             <Stepper label="Coefficient a" value={a} min={1} max={4} onChange={setA} />
             <Stepper label="Constant b" value={b} min={-6} max={6} onChange={setB} />
           </div>
           <div className="space-y-2 rounded-xl border border-line bg-surface-2 p-3 min-w-0">
-            <div className="text-xs font-bold uppercase tracking-wide text-ink-2">Second Bracket ({fmtLin(c, d)})</div>
+            <div className="text-xs font-bold uppercase tracking-wide text-ink-2">Second Bracket <span className="normal-case">({fmtLin(c, d)})</span></div>
             <Stepper label="Coefficient c" value={c} min={1} max={4} onChange={setC} />
             <Stepper label="Constant d" value={d} min={-6} max={6} onChange={setD} />
           </div>
@@ -187,11 +191,11 @@ function AreaGridExpander() {
           <Slider label="Sanity check at x =" value={testX} min={-4} max={5} onChange={setTestX} />
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             <Readout
-              label="Factored Product"
-              value={`${a * testX + b} × ${c * testX + d} = ${lhsVal}`}
+              label="Factorised Product"
+              value={`${bracketed(a * testX + b)} × ${bracketed(c * testX + d)} = ${minus(lhsVal)}`}
               tone="brand"
             />
-            <Readout label="Expanded Quadratic" value={`${rhsVal}`} tone="good" />
+            <Readout label="Expanded Quadratic" value={minus(rhsVal)} tone="good" />
           </div>
         </div>
       </div>
@@ -220,8 +224,8 @@ function SignPowerLab() {
   ];
 
   const maxAbs = Math.max(1, ...items.map((it) => Math.abs(it.val)));
-  const zeroX = 270;
-  const halfSpan = 145;
+  const zeroX = 285;
+  const halfSpan = 125;
 
   return (
     <WidgetFrame
@@ -311,9 +315,9 @@ function SignPowerLab() {
         </div>
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-          <Readout label={`−x${n === 2 ? "²" : "³"}`} value={negXPow < 0 ? `−${Math.abs(negXPow)}` : `${negXPow}`} tone="bad" />
-          <Readout label={`(−x)${n === 2 ? "²" : "³"}`} value={parenNegX < 0 ? `−${Math.abs(parenNegX)}` : `${parenNegX}`} tone="good" />
-          <Readout label={`(${k}x)${n === 2 ? "²" : "³"}`} value={parenKX < 0 ? `−${Math.abs(parenKX)}` : `${parenKX}`} tone="brand" />
+          <Readout label={<span className="normal-case">{`−x${n === 2 ? "²" : "³"}`}</span>} value={negXPow < 0 ? `−${Math.abs(negXPow)}` : `${negXPow}`} tone="bad" />
+          <Readout label={<span className="normal-case">{`(−x)${n === 2 ? "²" : "³"}`}</span>} value={parenNegX < 0 ? `−${Math.abs(parenNegX)}` : `${parenNegX}`} tone="good" />
+          <Readout label={<span className="normal-case">{`(${k}x)${n === 2 ? "²" : "³"}`}</span>} value={parenKX < 0 ? `−${Math.abs(parenKX)}` : `${parenKX}`} tone="brand" />
         </div>
       </div>
     </WidgetFrame>
