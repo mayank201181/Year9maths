@@ -355,7 +355,7 @@ export const morePapers: Paper[] = [
             keywords: ["revers", "flip", "4 > n >= -3"],
           },
           {
-            point: "Writes the ordered final inequality {{-3 <= n < 4}}",
+            point: "Gives the solution as {{-3 <= n < 4}} ({{4 > n >= -3}} is equally correct)",
             keywords: ["-3 <= n < 4", "-3<=n<4", "4 > n >= -3"],
           },
           {
@@ -590,11 +590,11 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point:
-              "Forms {{3r + 5s = 135}} and {{2r + 7s = 123}} and scales accurately ({{6r + 10s = 270}} and {{6r + 21s = 369}})",
-            keywords: ["270", "369", "11s = 99", "11y = 99"],
+              "Forms both correct equations: {{3r + 5s = 135}} and {{2r + 7s = 123}} (any letters)",
+            keywords: ["3r + 5s = 135","2r + 7s = 123","3x + 5y = 135","2x + 7y = 123","3r+5s=135","3x+5y=135","270","369"],
           },
           {
-            point: "Finds the price of one pack of shuttlecocks is {{£9}} ({{s = 9}})",
+            point: "Solves correctly, by elimination or substitution, to find that one pack of shuttlecocks costs {{£9}} ({{s = 9}})",
             keywords: ["s = 9", "y = 9", "£9"],
           },
           {

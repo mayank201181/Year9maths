@@ -104,7 +104,10 @@ export const drills: Drill[] = [
         // Ensure s1 <= n1 and s2 <= n2
         const maxS1 = Math.min(n1 - 5, totalSucc - 10);
         const minS1 = Math.max(10, totalSucc - n2 + 5);
-        const s1 = rng.int(minS1, maxS1);
+        // One wheel: keep the two relative frequencies close, as real trials would be.
+        const share = Math.round((totalSucc * n1) / 500);
+        const wobble = Math.max(2, Math.round(n1 * 0.03));
+        const s1 = rng.int(Math.max(minS1, share - wobble), Math.min(maxS1, share + wobble));
         const s2 = totalSucc - s1;
         const ans = clean(totalSucc / 500);
         return {

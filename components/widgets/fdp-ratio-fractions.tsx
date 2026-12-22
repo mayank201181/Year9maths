@@ -25,10 +25,15 @@ function MultiplierMachine() {
   const [years, setYears] = useState(3);
 
   const mult = mode === "inc" ? +(1 + rate / 100).toFixed(4) : +(1 - rate / 100).toFixed(4);
-  const series = Array.from({ length: years + 1 }, (_, t) => +(original * mult ** t).toFixed(2));
+  const exactMult = mult ** years;
+  // Round halves up, as she is taught: 200 × 1.15³ = £304.175 → £304.18 (toFixed alone gives 304.17).
+  const series = Array.from({ length: years + 1 }, (_, t) => Math.round(original * mult ** t * 100 + 1e-8) / 100);
   const finalVal = series[years];
-  const compoundMult = +(mult ** years).toFixed(4);
-  const netPct = +((compoundMult - 1) * 100).toFixed(1);
+  const compoundMult = +exactMult.toFixed(4);
+  const multIsExact = Math.abs(compoundMult - exactMult) < 1e-9;
+  const finalIsExact = Math.abs(original * exactMult - finalVal) < 1e-8;
+  const net = (exactMult - 1) * 100;
+  const netPct = (Math.sign(net) * Math.round(Math.abs(net) * 10 + 1e-8)) / 10;
   const simpleFinal = +(original * (mode === "inc" ? 1 + (years * rate) / 100 : Math.max(0, 1 - (years * rate) / 100))).toFixed(2);
 
   const maxBar = Math.max(original, ...series, 1) * 1.15;
@@ -54,8 +59,14 @@ function MultiplierMachine() {
       caption={
         <span>
           Each year multiplies by <strong>{mult}</strong>, so after {years} year{years === 1 ? "" : "s"} the combined multiplier is{" "}
-          <M>{`${mult}^${years}`}</M> = <strong>{compoundMult}</strong>. Reverse check:{" "}
-          <strong>£{finalVal.toFixed(2)} ÷ {compoundMult} = £{original}</strong>. Simple change would have given £{simpleFinal.toFixed(2)} instead of £{finalVal.toFixed(2)}.
+          <M>{`${mult}^${years}`}</M> {multIsExact ? "=" : "≈"} <strong>{compoundMult}</strong>. Reverse check:{" "}
+          <strong>
+            £{finalVal.toFixed(2)} ÷ <M>{`${mult}^${years}`}</M> {finalIsExact ? "=" : "≈"} £{original}
+          </strong>
+          .{" "}
+          {years === 1
+            ? "For just 1 year, simple change gives the same answer."
+            : `Simple change would have given £${simpleFinal.toFixed(2)} instead of £${finalVal.toFixed(2)}.`}
         </span>
       }
     >
@@ -151,7 +162,16 @@ function RatioBridgeLab() {
         <span>
           The shared part <strong>B</strong> appears as {b1} and {b2}, whose LCM is <strong>{bridge}</strong>. Scale{" "}
           <strong>{a} : {b1}</strong> by <strong>×{k1}</strong> (→ {rawA} : {rawB}) and <strong>{b2} : {c}</strong> by{" "}
-          <strong>×{k2}</strong> (→ {rawB} : {rawC}) to bridge all three into <strong>{sA} : {sB} : {sC}</strong>.
+          <strong>×{k2}</strong> (→ {rawB} : {rawC}) to bridge all three into{" "}
+          <strong>
+            {rawA} : {rawB} : {rawC}
+          </strong>
+          {g > 1 ? (
+            <>
+              , then divide by {g} to get <strong>{sA} : {sB} : {sC}</strong>
+            </>
+          ) : null}
+          .
         </span>
       }
     >

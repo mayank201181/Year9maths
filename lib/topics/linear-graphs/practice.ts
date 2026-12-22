@@ -277,7 +277,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "explicit-implicit-graphs",
           question: "Write the equation of the **vertical** straight line passing through {{(5, -2)}}.",
-          answer: { type: "text", accept: ["x = 5", "x=5"], display: "{{x = 5}}" },
+          answer: { type: "text", accept: ["x = 5","5 = x","x = 5.0","x equals 5","x is 5","x - 5 = 0","1x = 5"], display: "{{x = 5}}" },
           hints: [
             "All points on a vertical line have the exact same {{x}}-coordinate.",
             "Remember VUX: Vertical lines have equation {{x = k}}.",
@@ -398,7 +398,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Rearrange L1 correctly to y = 3x − 5", keywords: ["3x - 5", "3x-5", "2y = 6x - 10"] },
             { point: "State both lines have equal gradient m = 3 (hence parallel)", keywords: ["same gradient", "equal gradient", "gradient is 3", "m = 3", "gradients are 3"] },
-            { point: "Note different y-intercepts (−5 and 4) so they never intersect", keywords: ["-5", "intercept", "different"] },
+            { point: "Explain why they never meet: different y-intercepts (−5 and 4), or 3x − 5 = 3x + 4 has no solution", keywords: ["-5", "intercept", "different"] },
           ],
         },
         {
@@ -428,7 +428,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "82 means the initial starting temperature of the tea at m = 0 is 82 °C. −3.5 means the temperature decreases (cools) at a steady rate of 3.5 °C per minute.",
           markScheme: [
-            { point: "Identify 82 as the initial/starting temperature (82 °C at t = 0)", keywords: ["initial", "starting", "starts", "at 0", "beginning"] },
+            { point: "Identify 82 as the initial/starting temperature (82 °C at m = 0)", keywords: ["initial", "starting", "starts", "at 0", "beginning"] },
             { point: "Identify −3.5 as a decrease/cooling rate of 3.5 °C per minute", keywords: ["decreases", "drops", "falls", "cools", "per minute", "every minute"] },
           ],
         },
@@ -659,7 +659,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "gradients-intercepts-context",
           marks: 3,
-          question: "A van leaves a depot at {{08:00}}, travels steadily to a town {{45}} km away by {{09:30}}, pauses until {{10:30}}, and drives steadily back to the depot by {{12:00}}. Describe all three stages of its distance–time graph using speeds and gradients.",
+          question: "A van leaves a depot at 08:00, travels steadily to a town {{45}} km away by 09:30, pauses until 10:30, and drives steadily back to the depot by 12:00. Describe all three stages of its distance–time graph using speeds and gradients.",
           hints: [
             "Stage 1 (08:00–09:30): {{45}} km in {{1.5}} hours.",
             "Stage 2 (09:30–10:30): distance stays constant at {{45}} km.",
@@ -749,7 +749,7 @@ export const practice: TopicPractice = {
             "Substitute {{(2, 2)}} into the slanted inequality.",
           ],
           modelAnswer:
-            "The three inequalities are x >= 0, y >= 0, and x + y < 4 (equivalently y < −x + 4). At the point (2, 2), we get 2 + 2 = 4, which lies directly on the boundary line. Because the slanted inequality is strict (<) and drawn dashed, boundary points are excluded, so (2, 2) is not inside R.",
+            "The three inequalities are x ≥ 0, y ≥ 0, and x + y < 4 (equivalently y < −x + 4). At the point (2, 2), we get 2 + 2 = 4, which lies directly on the boundary line. Because the slanted inequality is strict (<) and drawn dashed, boundary points are excluded, so (2, 2) is not inside R.",
           markScheme: [
             { point: "State x ≥ 0 and y ≥ 0 for the solid axis boundaries", keywords: ["x >= 0", "x ≥ 0", "y >= 0", "y ≥ 0"] },
             { point: "State x + y < 4 (or y < −x + 4) for the dashed slanted boundary", keywords: ["x + y < 4", "y < -x + 4", "y < 4 - x"] },
@@ -861,10 +861,10 @@ export const practice: TopicPractice = {
         "Notice the counts per column form a triangular number: {{4 + 3 + 2 + 1}}.",
       ],
       solution: [
-        "For {{x = 1}}: {{y in {1, 2, 3, 4}}} → {{4}} points.",
-        "For {{x = 2}}: {{y in {1, 2, 3}}} → {{3}} points.",
-        "For {{x = 3}}: {{y in {1, 2}}} → {{2}} points.",
-        "For {{x = 4}}: {{y in {1}}} → {{1}} point. Total {{= 4 + 3 + 2 + 1 = 10}}.",
+        "For {{x = 1}}: {{y}} is in the set {1, 2, 3, 4} → {{4}} points.",
+        "For {{x = 2}}: {{y}} is in the set {1, 2, 3} → {{3}} points.",
+        "For {{x = 3}}: {{y}} is in the set {1, 2} → {{2}} points.",
+        "For {{x = 4}}: {{y}} is in the set {1} → {{1}} point. Total {{= 4 + 3 + 2 + 1 = 10}}.",
       ],
     },
     {

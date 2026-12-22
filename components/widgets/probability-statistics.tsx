@@ -52,12 +52,12 @@ function VennDiagramLab() {
     onlyA: {
       label: "P(A only)",
       count: onlyA,
-      desc: "In circle A but NOT in B: always compute |A| − |A ∩ B|.",
+      desc: "In circle A but NOT in B: always compute n(A) − n(A ∩ B).",
     },
     neither: {
       label: "P(neither)",
       count: neither,
-      desc: "Outside both circles: ξ − (A only + both + B only).",
+      desc: "Outside both circles: total − (A only + both + B only).",
     },
   };
 
@@ -68,7 +68,7 @@ function VennDiagramLab() {
     <WidgetFrame
       title="Interactive Venn Diagram Lab"
       tryThis={[
-        "Increase the **Overlap (both)** while watching how {{|A|}} and {{|B|}} change — notice why {{|A ∪ B| = |A| + |B| - |A ∩ B|}}.",
+        "Increase the **Overlap (both)** while watching how {{n(A)}} and {{n(B)}}, the totals in each circle, change — notice why {{n(A ∪ B) = n(A) + n(B) - n(A ∩ B)}}.",
         "Switch between **A ∩ B**, **A ∪ B**, **A only**, and **Neither** to see which region of the diagram lights up.",
       ]}
       caption={
@@ -100,8 +100,8 @@ function VennDiagramLab() {
               stroke="var(--ink-2)"
               strokeWidth={1.6}
             />
-            <text x={24} y={32} fontSize={12} fontWeight={800} fill="var(--ink-2)">
-              ξ = {effectiveTotal}
+            <text x={22} y={29} fontSize={11} fontWeight={800} fill="var(--ink-2)">
+              n(ξ) = {effectiveTotal}
             </text>
 
             {/* Circle A */}
@@ -229,7 +229,7 @@ function VennDiagramLab() {
             }}
           />
           <Slider
-            label="Total population (ξ)"
+            label="Total population, n(ξ)"
             value={effectiveTotal}
             min={Math.max(10, used)}
             max={60}
@@ -261,12 +261,12 @@ function BoxPlotComparator() {
   const [iqrB, setIqrB] = useState(14);
 
   const lqA = Math.max(10, Math.round(medA - iqrA / 2));
-  const uqA = Math.min(92, lqA + iqrA);
+  const uqA = lqA + iqrA;
   const minA = Math.max(2, lqA - 12);
   const maxA = Math.min(98, uqA + 10);
 
   const lqB = Math.max(10, Math.round(medB - iqrB / 2));
-  const uqB = Math.min(92, lqB + iqrB);
+  const uqB = lqB + iqrB;
   const minB = Math.max(2, lqB - 10);
   const maxB = Math.min(98, uqB + 12);
 

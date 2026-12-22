@@ -75,7 +75,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Rewrite the equation in the standard order {{y = mx + c}}.",
-          "The gradient {{m}} is ALWAYS the coefficient multiplying {{x}}, including its sign.",
+          "When {{y}} is on its own, the gradient {{m}} is the coefficient multiplying {{x}}, including its sign.",
         ],
         explanation:
           "Rewriting {{y = 7 - 2x}} as {{y = -2x + 7}} shows {{m = -2}} and {{c = 7}}. Picking {{m = 7}} happens when you read the first number instead of the coefficient of {{x}}.",
@@ -1544,7 +1544,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "gradients-intercepts-context",
-        question: "A hot-air balloon rises steadily from a height of {{120}} m at {{10:00}} to {{450}} m at {{10:15}}. What is its rate of ascent in metres per minute?",
+        question: "A hot-air balloon rises steadily from a height of {{120}} m at 10:00 to {{450}} m at 10:15. What is its rate of ascent in metres per minute?",
         options: ["30 m/min", "28 m/min", "22 m/min", "18 m/min"],
         answerIndex: 2,
         hints: [
@@ -1785,12 +1785,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "gradients-intercepts-context",
-        question: "A water butt holds {{85}} litres at {{09:00}}. Steady rain adds water until it holds {{145}} litres at {{11:30}}. What is the inflow rate in litres per hour?",
+        question: "A water butt holds {{85}} litres at 09:00. Steady rain adds water until it holds {{145}} litres at 11:30. What is the inflow rate in litres per hour?",
         options: ["24 litres/hour", "26.1 litres/hour", "58 litres/hour", "30 litres/hour"],
         answerIndex: 0,
         hints: [
           "Calculate the volume added: {{145 - 85 = 60}} litres.",
-          "Convert {{09:00}} to {{11:30}} into decimal hours: {{2.5}} hours (NOT {{2.3}} hours!).",
+          "Convert 09:00 to 11:30 into decimal hours: {{2.5}} hours (NOT {{2.3}} hours!).",
         ],
         explanation:
           "Volume increases by {{145 - 85 = 60}} litres in {{2.5}} hours, giving an inflow rate of {{60 / 2.5 = 24}} litres/hour. Getting {{26.1}} uses {{2.3}} hours instead of {{2.5}}, and {{58}} divides {{145}} by {{2.5}} forgetting the starting {{85}} litres.",

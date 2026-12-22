@@ -1,17 +1,17 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "Over 1,000 years BEFORE Pythagoras was even born, Babylonian scribes were already carving giant Pythagorean triples like (119, 120, 169) and (12709, 13500, 18541) into clay tablets!",
+  hook: "Over 1,000 years BEFORE Pythagoras was even born, Babylonian scribes were already pressing numbers from giant Pythagorean triples like (119, 120, 169) and (12709, 13500, 18541) into clay tablets!",
   didYouKnow: [
-    "There are over 370 published proofs of Pythagoras' theorem — including an original trapezoid proof discovered by U.S. President James A. Garfield in 1876!",
-    "Ancient Egyptian 'rope stretchers' knotted a loop of rope into 12 equal spaces and pulled it tight into a 3–4–5 triangle to lay out exact 90° temple corners.",
+    "There are over 370 published proofs of Pythagoras' theorem — including an original trapezium proof found in 1876 by James A. Garfield, five years before he became U.S. President!",
+    "Ancient Egyptian 'rope stretchers' marked out temples with ropes. Many books say they pulled a loop with 12 equal spaces into a 3–4–5 triangle to get exact 90° corners. The trick really works, but historians have found no firm evidence that the Egyptians used it!",
     "The word 'sine' took a wild translation journey: Sanskrit 'jya' (bowstring) → Arabic 'jiba' → misread as 'jaib' (bay/fold) → Latin 'sinus' (curve/pocket) → English 'sine'!",
     "In 1852, Indian mathematician Radhanath Sikdar used precision angle-of-elevation measurements and trigonometry from over 170 km away to identify Peak XV (Mount Everest) as the highest mountain on Earth.",
-    "Every time your smartphone renders a 3D video game or computes your GPS location from satellites, it runs millions of Pythagoras and SOHCAHTOA calculations per second!",
+    "When your smartphone draws a 3D video game, it does millions of Pythagoras and trigonometry calculations every second — and GPS uses Pythagoras in 3D to turn your distances from several satellites into your position!",
   ],
   activities: [
     {
-      title: "Build an Egyptian 12-Knot Right-Angle Rope",
+      title: "Build a 12-Knot Right-Angle Rope",
       emoji: "🪢",
       materials: ["A 1.5 m piece of string", "A ruler and marker pen", "Three push-pins or tape on a flat surface"],
       steps: [
@@ -28,11 +28,11 @@ export const extras: TopicExtras = {
       materials: ["A protractor", "A drinking straw taped along the straight edge", "A small weight (paperclip) hanging on thread from the centre hole", "A tape measure"],
       steps: [
         "Stand a measured horizontal distance d (e.g. 10 m) from a tall school building, flagpole, or basketball hoop.",
-        "Look through the straw at the very top of the object while a partner reads where the hanging thread crosses the protractor scale: elevation angle θ = 90° − reading.",
+        "Look through the straw at the very top of the object (never point it at or near the Sun) while a partner reads where the hanging thread crosses the protractor scale, using the scale that shows less than 90°: elevation angle θ = 90° − reading.",
         "Calculate the height above eye level using h = d × tan(θ), then add your own eye height off the ground!",
       ],
       maths:
-        "Your eye, the building base, and the building top form a right-angled triangle where horizontal distance d is Adjacent and vertical rise h is Opposite — unlocking unreachable heights with TOA!",
+        "Your eye, the point on the building level with your eye, and the building top form a right-angled triangle where horizontal distance d is Adjacent and vertical rise h is Opposite — unlocking unreachable heights with TOA!",
     },
   ],
   bonusDiagrams: [
@@ -64,7 +64,7 @@ export const extras: TopicExtras = {
     <text x="125" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">c</text>
     <text x="208" y="122" font-size="11.5" font-weight="700" fill="var(--ink)">c</text>
     <text x="95" y="75" font-size="10.5" font-weight="700" fill="var(--brand)">b</text>
-    <text x="175" y="88" font-size="10.5" font-weight="700" fill="var(--good)">a</text>
+    <text x="165" y="80" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--good)">a</text>
   </g>
   <!-- Right algebra box -->
   <g transform="translate(244, 44)">
@@ -77,7 +77,7 @@ export const extras: TopicExtras = {
     <text x="28" y="139" font-size="12.5" font-weight="800" fill="var(--good)">c² = 2ab + b² − 2ab + a² = a² + b² ✓</text>
   </g>
 </svg>`,
-      caption: "Indian mathematician Bhāskara II drew this exact square dissection and wrote a single word underneath: 'Behold!'",
+      caption: "Indian mathematician Bhāskara II gave this square dissection in the 12th century. The story goes that his only explanation was one word: 'Behold!'",
     },
     {
       title: "Angle of Elevation vs Angle of Depression (Always from Horizontal!)",
@@ -113,6 +113,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Plimpton 322 & Hipparchus: 3,800 Years of Right Triangles",
     story:
-      "Around 1800 BCE in ancient Babylon — more than a millennium before Pythagoras of Samos was born — an unknown mathematician pressed 15 rows of cuneiform numbers into a palm-sized clay tablet now called **Plimpton 322**. Decoded in the 20th century, the tablet turned out to be an astonishingly accurate list of exact right-angled triangles (Pythagorean triples), including massive whole-number triples like (4601, 4800, 6649)! Centuries later, around 140 BCE, the Greek astronomer **Hipparchus of Nicaea** built the first systematic table of chord lengths in circles to predict eclipses and track planets — inventing **trigonometry** ('triangle measurement'). Indian astronomers like Āryabhaṭa later replaced full chords with half-chords (modern **sine**), laying the exact mathematical foundation behind the sin, cos, and tan buttons on your calculator today!",
+      "Around 1800 BCE in ancient Babylon — more than a millennium before Pythagoras of Samos was born — an unknown mathematician pressed 15 rows of cuneiform numbers into a palm-sized clay tablet now called **Plimpton 322**. Decoded in the 20th century, the tablet turned out to be an astonishingly accurate list of exact right-angled triangles (Pythagorean triples), including massive whole-number triples like (4601, 4800, 6649)! Centuries later, around 140 BCE, the Greek astronomer **Hipparchus of Nicaea** built the first systematic table of chord lengths in circles to model the paths of the Sun and Moon and predict eclipses — inventing **trigonometry** ('triangle measurement'). Indian astronomers like Āryabhaṭa later replaced full chords with half-chords (modern **sine**), laying the exact mathematical foundation behind the sin, cos, and tan buttons on your calculator today!",
   },
 };

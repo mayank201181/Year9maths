@@ -65,7 +65,7 @@ For an equation like {{(x + 2)/3 - (x - 1)/4 = 2}}:
   <text x="460" y="156" text-anchor="middle" font-size="16" font-weight="800" fill="var(--good)">x = 13</text>
   <text x="460" y="180" text-anchor="middle" font-size="12" fill="var(--ink)">15/3 − 12/4 = 5 − 3 = 2 ✓</text>
 
-  <text x="280" y="232" text-anchor="middle" font-size="12" fill="var(--ink-2)">Watch the two biggest traps: multiplying the constant 2 by 12, and turning −3(−1) into +3.</text>
+  <text x="280" y="232" text-anchor="middle" font-size="12" fill="var(--ink-2)">Two traps to avoid: forgetting to multiply the 2 by 12, and writing −3(−1) as −3 (it is +3).</text>
 </svg>`,
       diagramCaption:
         "Multiplying every single term by the LCM removes every denominator in one clean line — always wrap numerators in brackets.",
@@ -73,7 +73,7 @@ For an equation like {{(x + 2)/3 - (x - 1)/4 = 2}}:
         "If two expressions are equal ({{L = R}}), multiplying both sides by any non-zero number {{k}} preserves equality ({{kL = kR}}) because the distributive law scales every additive term equally.",
       keyPoints: [
         "When multiplying by a denominator (or LCM), multiply **every single term** on BOTH sides, including plain integers.",
-        "Always put invisible brackets around fraction numerators when there is a minus sign in front of the fraction.",
+        "A fraction line acts like invisible brackets around the numerator, so write real brackets in when you clear the fraction. This matters most when there is a minus sign in front of it.",
         "Collect the unknown on whichever side currently has the **larger** coefficient of {{x}} to avoid negative coefficients.",
         "Never leave an equation unchecked — a 5-second substitution catches 100% of sign slips.",
       ],
@@ -136,10 +136,10 @@ For an equation like {{(x + 2)/3 - (x - 1)/4 = 2}}:
         idea:
           "BOTH {{+5}} and {{-5}} square to give {{25}}! So {{x - 3}} can equal {{+5}} (giving {{x = 8}}) OR {{x - 3}} can equal {{-5}} (giving {{x = -2}}). Check both: {{(8 - 3)^2 = 5^2 = 25}} and {{(-2 - 3)^2 = (-5)^2 = 25}}!",
       },
-      body: `A **quadratic equation** contains {{x^2}} (and no higher power). Unlike a linear equation (which has one solution), a quadratic equation typically has **TWO solutions** — and losing the second solution is the single most common exam mistake!
+      body: `A **quadratic equation** contains {{x^2}} (and no higher power). Unlike a linear equation (which normally has one solution), a quadratic equation typically has **TWO solutions** — and losing the second one is a very common exam mistake!
 
 ### Type 1: Direct Square Root ({{x^2 = k}} and {{a(x + b)^2 = c}})
-1. Isolate the squared part first (undo addition/subtraction and division BEFORE taking any square root!).
+1. Isolate the squared part first (undo any adding, subtracting, multiplying or dividing outside the square BEFORE you take the square root!).
 2. Take the square root of both sides, ALWAYS writing **{{+-}}** (plus or minus):
    - If {{x^2 = 36}}, then {{x = 6}} **or** {{x = -6}}.
    - If {{3(x + 1)^2 = 48}}, divide by {{3}} to get {{(x + 1)^2 = 16}}, then {{x + 1 = +-4}}, giving {{x = 3}} or {{x = -5}}.
@@ -200,7 +200,7 @@ The Zero-Product Property ONLY works when the right-hand side is **ZERO**!
         "Check BOTH answers in the original equation — each one should make LHS = RHS.",
       ],
       thinkDeeper:
-        "Why doesn't the zero-product rule work for {{(x - 2)(x + 1) = 6}}? You CANNOT say {{x - 2 = 6}} or {{x + 1 = 6}} — give a counterexample of two numbers multiplying to {{6}} where neither is {{6}}, then find the true solutions by expanding and setting {{= 0}}.",
+        "Why doesn't the zero-product rule work for {{(x - 2)(x - 1) = 6}}? You CANNOT say {{x - 2 = 6}} or {{x - 1 = 6}} — give a counterexample of two numbers multiplying to {{6}} where neither is {{6}}, then find the true solutions by expanding and setting {{= 0}}.",
       workedExamples: [
         {
           title: "Solving by Isolating a Squared Bracket",
@@ -321,7 +321,7 @@ When one equation looks like {{y = 2x - 1}} or {{x = 5 - 3y}}, substitute that e
       keyPoints: [
         "When scaling an equation, multiply **ALL THREE** parts (the {{x}}-term, the {{y}}-term, AND the constant).",
         "Remember **SSS / DSA**: Same Signs Subtract; Different Signs Add.",
-        "Always find **BOTH** unknowns ({{x}} AND {{y}}) — stopping after finding {{x}} loses half the marks!",
+        "Always find **BOTH** unknowns ({{x}} AND {{y}}) — stopping after finding {{x}} loses marks!",
         "Check your pair {{(x, y)}} in the equation you did NOT use for substitution.",
       ],
       strategies: [
@@ -457,7 +457,7 @@ When one equation looks like {{y = 2x - 1}} or {{x = 5 - 3y}}, substitute that e
   <line x1="160" y1="104" x2="160" y2="176" stroke="var(--good)" stroke-width="1.5" stroke-dasharray="4,3"/>
   <line x1="88" y1="104" x2="160" y2="104" stroke="var(--good)" stroke-width="1.5" stroke-dasharray="4,3"/>
   <circle cx="160" cy="104" r="6" fill="var(--good)" stroke="var(--surface)" stroke-width="2"/>
-  <text x="172" y="96" font-size="12" font-weight="800" fill="var(--good)">(2, 3)</text>
+  <text x="181" y="97" font-size="12" font-weight="800" fill="var(--good)">(2, 3)</text>
   <!-- Legend card on right -->
   <rect x="336" y="42" width="206" height="178" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="439" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="var(--brand)">Blue:  y = 2x − 1</text>
@@ -554,13 +554,13 @@ When one equation looks like {{y = 2x - 1}} or {{x = 5 - 3y}}, substitute that e
 ### 1. Number-Line Notation
 - **Open (hollow) circle ○** for strict inequalities {{<}} and {{>}} — the boundary value is **NOT included**.
 - **Closed (filled) circle ●** for inclusive inequalities {{<=}} and {{>=}} — the boundary value **IS included**.
-- An arrow extends right for {{> / >=}} and left for {{< / <=}}; a **double inequality** like {{-2 < x <= 3}} is drawn as a segment connecting an open circle at {{-2}} to a filled circle at {{3}}.
+- An arrow extends right for {{>}} or {{>=}} and left for {{<}} or {{<=}}; a **double inequality** like {{-2 < x <= 3}} is drawn as a segment connecting an open circle at {{-2}} to a filled circle at {{3}}.
 
 ### 2. Solving Linear Inequalities & The Negative Flip Rule
 Solve a linear inequality using the exact same inverse operations as an equation — WITH ONE CRUCIAL RULE:
 - **Adding or subtracting** any number (positive or negative) keeps the sign unchanged.
 - **Multiplying or dividing by a POSITIVE number** keeps the sign unchanged.
-- **Multiplying or dividing by a NEGATIVE number FLIPS the inequality sign!** ({{< <-> >}}, {{<= <-> >=}}).
+- **Multiplying or dividing by a NEGATIVE number FLIPS the inequality sign!** ({{<}} becomes {{>}}, {{<=}} becomes {{>=}}, and the other way round).
 
 **Pro Tip to Avoid Flipping Errors:** If the coefficient of {{x}} is negative (e.g. {{7 - 3x > 19}}), you can either divide by {{-3}} and flip ({{-3x > 12 => x < -4}}), OR add {{3x}} to move it to the positive side ({{7 > 19 + 3x => -12 > 3x => -4 > x}}, which reads the exact same way: {{x < -4}}!).
 
@@ -632,7 +632,7 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
       ],
       strategies: [
         "Test one simple number inside your final solution range (like {{x = 0}} or an integer just inside the boundary) in the ORIGINAL inequality to verify the direction of the sign!",
-        "To avoid ever forgetting a sign flip, move any negative {{x}}-term to the other side by adding it first.",
+        "To avoid ever forgetting a sign flip, get rid of a negative {{x}}-term first by adding its opposite to both sides (for {{-3x}}, add {{3x}}).",
         "Always re-read whether a question asks for the inequality, the **list of integers**, or the **largest/smallest integer**.",
       ],
       thinkDeeper:
@@ -819,7 +819,7 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
         title: "Engineering Safety Limits (Inequalities)",
         emoji: "🌉",
         detail:
-          "Bridge load ratings, lift weight limits ({{80n + 150 <= 1200}}), and aircraft altitude bands are all expressed as linear and double inequalities whose integer solutions set exact passenger limits.",
+          "Bridge load ratings, lift weight limits ({{80n + 150 <= 1200}}) and aircraft altitude bands are all written as inequalities. For this lift, the largest whole number that works ({{n = 13}}) is the passenger limit.",
       },
       {
         title: "Projectile & Braking Physics",
@@ -860,11 +860,11 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
       {
         name: "Clearing Fractions (LCM Rule)",
         formula: "{{a/p + b/q = c  =>  aq + bp = cpq}}",
-        note: "Multiply EVERY term on both sides by the LCM of denominators.",
+        note: "Multiply EVERY term on both sides by a common multiple of the denominators (here {{pq}}; the LCM keeps the numbers smallest).",
       },
       {
         name: "Direct Square Root Rule",
-        formula: "{{x^2 = k  (k > 0)  =>  x = +sqrt(k)  or  x = -sqrt(k)}}",
+        formula: "{{x^2 = k}} (with {{k > 0}}) ⇒ {{x = +sqrt(k)}} or {{x = -sqrt(k)}}",
         note: "Always include BOTH positive and negative roots.",
       },
       {
@@ -874,7 +874,7 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
       },
       {
         name: "Zero-Product Property",
-        formula: "{{(x - p)(x - q) = 0  =>  x = p  or  x = q}}",
+        formula: "{{(x - p)(x - q) = 0  =>  x = p}} or {{x = q}}",
         note: "Requires 0 on the right-hand side.",
       },
       {
@@ -884,7 +884,7 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
       },
       {
         name: "Line Intersection Condition",
-        formula: "{{y = m_1 x + c_1   and   y = m_2 x + c_2  =>  m_1 x + c_1 = m_2 x + c_2}}",
+        formula: "{{y = m_1 x + c_1}} and {{y = m_2 x + c_2  =>  m_1 x + c_1 = m_2 x + c_2}}",
         note: "Unique solution whenever m₁ ≠ m₂; parallel (no solution) if m₁ = m₂ and c₁ ≠ c₂.",
       },
       {
@@ -894,12 +894,12 @@ For a double inequality like {{-5 <= 2x + 1 < 9}}, apply every operation to **AL
       },
       {
         name: "Negative Multiplier Flip Rule",
-        formula: "{{-ax < b  (a > 0)  =>  x > -b/a}}",
+        formula: "{{-ax < b}} (with {{a > 0}}) ⇒ {{x > -b/a}}",
         note: "Multiplying or dividing by a negative reverses the inequality sign.",
       },
       {
         name: "Double Inequality Operations",
-        formula: "{{p < ax + b <= q  (a > 0)  =>  (p - b)/a < x <= (q - b)/a}}",
+        formula: "{{p < ax + b <= q}} (with {{a > 0}}) ⇒ {{(p - b)/a < x <= (q - b)/a}}",
         note: "Apply every inverse operation to ALL THREE parts at once.",
       },
     ],

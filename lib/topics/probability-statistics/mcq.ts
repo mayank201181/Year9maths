@@ -150,7 +150,7 @@ export const mcqPapers: Paper[] = [
           "Find the {{(9 + 1)/2 = 5}}-th value in order.",
         ],
         explanation:
-          "Counting in order: 1st = 12, 2nd = 16, 3rd = 18, 4th = 21, **5th = 24**. Forgetting to include the stem digit {{2}} or miscounting to the 6th value wrongly gives {{27}}.",
+          "Counting in order: 1st = 12, 2nd = 16, 3rd = 18, 4th = 21, **5th = 24**. Miscounting to the 6th value wrongly gives {{27}}, and leaving out the stem digit would give just {{4}}.",
       },
       {
         id: "probability-statistics-m1-q10",
@@ -440,7 +440,7 @@ export const mcqPapers: Paper[] = [
           "Favourable outcomes are {{(H, 2), (H, 4), (H, 6)}}.",
         ],
         explanation:
-          "There are {{3}} favourable pairs out of {{12}} equally likely pairs, giving {{3/12 = 1/4}} (also {{(1/2) * (1/2) = 1/4}}). Choosing {{1/2}} counts either Heads or even, not both together.",
+          "There are {{3}} favourable pairs out of {{12}} equally likely pairs, giving {{3/12 = 1/4}} (also {{(1/2) * (1/2) = 1/4}}). Choosing {{1/2}} uses only one of the two conditions (just Heads, or just even), not both together.",
       },
       {
         id: "probability-statistics-m2-q05",
@@ -493,7 +493,7 @@ export const mcqPapers: Paper[] = [
           "For {{30}} values, where does the {{15.5}}-th value fall?",
         ],
         explanation:
-          "The cumulative frequencies are {{3, 10, 22, 30}}. The {{15}}-th and {{16}}-th values lie between {{10}} and {{22}}, which is inside {{10 <= d < 15}}.",
+          "The cumulative frequencies are {{3, 10, 22, 30}}. The running total goes from {{10}} to {{22}} in the class {{10 <= d < 15}}, so the 15th and 16th values are both in that class.",
       },
       {
         id: "probability-statistics-m2-q08",
@@ -859,7 +859,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "grouped-data-stem-leaf",
         question:
-          "Find the **IQR** of the {{8}} ordered values: {{6, 9, 12, 15, 19, 22, 26, 30}}.",
+          "Find the **IQR** of the {{8}} ordered values: {{6, 9, 12, 15, 19, 22, 26, 30}}. (Take the quartiles as the medians of the lower and upper halves.)",
         options: ["{{12.5}}", "{{14.0}}", "{{13.5}}", "{{24.0}}"],
         answerIndex: 2,
         hints: [
@@ -1104,7 +1104,7 @@ export const mcqPapers: Paper[] = [
           "List every factor of {{12}} systematically in factor pairs — don't forget {{1}} and {{12}} themselves!",
         ],
         explanation:
-          "The factors of {{12}} are {{1, 2, 3, 4, 6, 12}} — that is {{6}} favourable outcomes out of {{12}}, so {{P = 6/12 = 1/2}}. Forgetting {{1}} or {{12}} wrongly drops the numerator to {{5/12}}, and forgetting both gives {{4/12 = 1/3}}.",
+          "The factors of {{12}} are {{1, 2, 3, 4, 6, 12}} — that is {{6}} favourable outcomes out of {{12}}, so {{P = 6/12 = 1/2}}. Forgetting {{1}} or {{12}} wrongly gives {{5/12}}, and forgetting both gives {{4/12 = 1/3}}.",
       },
       {
         id: "probability-statistics-m4-q02",
@@ -1212,7 +1212,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "sample-space-tables-venn",
         question:
-          "A Venn diagram shows {{32}} members of a coding club who use Python ({{P}}) or Scratch ({{S}}): {{11}} use Python only, {{8}} use both, {{9}} use Scratch only, and {{4}} use neither. What is {{P(P ∩ S)}}?",
+          "A Venn diagram shows which of the {{32}} members of a coding club use Python ({{P}}) and Scratch ({{S}}): {{11}} use Python only, {{8}} use both, {{9}} use Scratch only, and {{4}} use neither. What is {{P(P ∩ S)}}?",
         options: ["{{7/8}}", "{{19/32}}", "{{1/4}}", "{{5/8}}"],
         answerIndex: 2,
         hints: [
@@ -1321,7 +1321,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "scatter-diagrams",
         question:
-          "A science student records a cup of tea cooling from {{10}} to {{50}} minutes. The scatter graph's line of best fit is {{T = -1.5m + 90}}, where {{T}} is temperature (°C) after {{m}} minutes. What temperature does it estimate after {{24}} minutes?",
+          "A science student records a cup of tea cooling from {{10}} to {{40}} minutes. The scatter graph's line of best fit is {{T = -1.5m + 90}}, where {{T}} is temperature (°C) after {{m}} minutes. What temperature does it estimate after {{24}} minutes?",
         options: ["{{54°C}}", "{{126°C}}", "{{66°C}}", "{{36°C}}"],
         answerIndex: 0,
         hints: [
@@ -1337,7 +1337,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "scatter-diagrams",
         question:
-          "Over twelve summer months, ice-cream sales and sunglasses sales in a coastal town show strong **positive correlation**. What is the most sensible statistical explanation?",
+          "Over twelve months, ice-cream sales and sunglasses sales in a coastal town show strong **positive correlation**. What is the most sensible statistical explanation?",
         options: [
           "Eating ice cream causes people to buy sunglasses",
           "Wearing sunglasses makes people crave ice cream",
@@ -1523,7 +1523,7 @@ export const mcqPapers: Paper[] = [
           "Compare your expected count with the observed {{82}}.",
         ],
         explanation:
-          "A fair 6-sided die should land on {{4}} about {{300 * (1/6) = 50}} times. Getting {{82}} is far above {{50}} across {{300}} rolls, giving strong evidence the die is biased toward {{4}} — not toward {{75}} (which wrongly uses {{1/4}}).",
+          "A fair 6-sided die should land on {{4}} about {{300 * (1/6) = 50}} times. Getting {{82}} is far above {{50}} across {{300}} rolls, giving strong evidence the die is biased toward {{4}}. Comparing with {{75}} is wrong because that uses {{P(4) = 1/4}} instead of {{1/6}}.",
       },
       {
         id: "probability-statistics-m5-q05",
@@ -1608,7 +1608,7 @@ export const mcqPapers: Paper[] = [
           "For {{N = 40}}, the Upper Quartile sits at the {{0.75 * 40 = 30}}-th value.",
         ],
         explanation:
-          "The running totals are {{5, 18, 32, 40}}. The {{30}}-th value ({{75%}} of {{40}}) lies between {{18}} and {{32}}, which is inside {{40 <= h < 60}}. Assuming the Upper Quartile must be in the top row ({{60 <= h < 80}}) is a common mistake.",
+          "The running totals are {{5, 18, 32, 40}}. The running total goes from {{18}} to {{32}} in the class {{40 <= h < 60}}, so the 30th value ({{75%}} of {{40}}) is in that class. Assuming the Upper Quartile must be in the top row ({{60 <= h < 80}}) is a common mistake.",
       },
       {
         id: "probability-statistics-m5-q10",
@@ -1917,10 +1917,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "First find how many students are inside {{M ∪ N}}: {{50 - 10 = 40}}.",
-          "Use Inclusion–Exclusion: {{|M ∩ N| = |M| + |N| - |M ∪ N| = 24 + 22 - 40}}, then divide by {{50}}.",
+          "Use Inclusion–Exclusion: {{n(M ∩ N) = n(M) + n(N) - n(M ∪ N) = 24 + 22 - 40}}, then divide by {{50}}.",
         ],
         explanation:
-          "Inside both circles together sit {{50 - 10 = 40}} students, so the overlap is {{24 + 22 - 40 = 6}} and {{P(M ∩ N) = 6/50 = 3/25}}. Answering {{4/5}} gives {{P(M ∪ N)}} instead of the intersection.",
+          "Inside at least one circle are {{50 - 10 = 40}} students, so the overlap is {{24 + 22 - 40 = 6}} and {{P(M ∩ N) = 6/50 = 3/25}}. Answering {{4/5}} gives {{P(M ∪ N)}} instead of the intersection.",
       },
       {
         id: "probability-statistics-m6-q07",

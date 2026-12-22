@@ -212,7 +212,7 @@ export const paper: ExamPaper = {
         "Adjust {{0.4 * 10^7}} so the front number lies between 1 and 10.",
       ],
       solution: [
-        "Divide the mantissas: {{3.6 / 9 = 0.4}}.",
+        "Divide the front numbers: {{3.6 / 9 = 0.4}}.",
         "Divide the powers of 10: {{10^5 / 10^(-2) = 10^(5 - (-2)) = 10^7}}.",
         "Adjust into standard form: {{0.4 * 10^7 = (4 * 10^(-1)) * 10^7 = 4 * 10^6}}.",
       ],
@@ -225,9 +225,9 @@ export const paper: ExamPaper = {
       guideRef: "geometric-algebra",
       difficulty: "core",
       diagram:
-        '<svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Large rectangle of width x plus 6 cm and height x plus 2 cm with a square of side x cm cut out from the top right corner"><rect x="0" y="0" width="360" height="210" fill="var(--surface)" rx="8"/><path d="M 65 40 L 185 40 L 185 110 L 285 110 L 285 165 L 65 165 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><rect x="185" y="40" width="100" height="70" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="5,4"/><text x="155" y="188" fill="var(--ink)" font-size="14" font-weight="600">(x + 6) cm</text><text x="10" y="108" fill="var(--ink)" font-size="13" font-weight="600">(x + 2)</text><text x="24" y="124" fill="var(--ink)" font-size="13" font-weight="600">cm</text><text x="218" y="32" fill="var(--ink-2)" font-size="13" font-weight="600">x cm</text><text x="294" y="80" fill="var(--ink-2)" font-size="13" font-weight="600">x cm</text><text x="212" y="80" fill="var(--ink-2)" font-size="12">cut out</text></svg>',
+        '<svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Large rectangle of width x plus 6 cm and height x plus 2 cm with a square of side x cm cut out from the top right corner"><rect x="0" y="0" width="360" height="210" fill="var(--surface)" rx="8"/><path d="M 65 40 L 185 40 L 185 120 L 265 120 L 265 160 L 65 160 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><rect x="185" y="40" width="80" height="80" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="5,4"/><text x="131" y="182" fill="var(--ink)" font-size="14" font-weight="600">(x + 6) cm</text><text x="10" y="98" fill="var(--ink)" font-size="13" font-weight="600">(x + 2)</text><text x="24" y="114" fill="var(--ink)" font-size="13" font-weight="600">cm</text><text x="209" y="32" fill="var(--ink-2)" font-size="13" font-weight="600">x cm</text><text x="274" y="85" fill="var(--ink-2)" font-size="13" font-weight="600">x cm</text><text x="204" y="85" fill="var(--ink-2)" font-size="12">cut out</text></svg>',
       question:
-        "A rectangle measuring {{(x + 6)}} cm by {{(x + 2)}} cm has a square of side {{x}} cm cut out from one corner. Write a fully simplified algebraic expression for the **remaining shaded area**, in cm².",
+        "A rectangle measuring {{(x + 6)}} cm by {{(x + 2)}} cm has a square of side {{x}} cm cut out from one corner. Write an expression, without brackets and in its simplest form, for the **remaining shaded area**, in cm².",
       answer: {
         type: "expression",
         expr: "8x + 12",
@@ -374,7 +374,7 @@ export const paper: ExamPaper = {
       guideRef: "prisms-cylinders",
       difficulty: "core",
       diagram:
-        '<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solid right cylinder with radius 5 cm and height 12 cm"><rect x="0" y="0" width="320" height="210" fill="var(--surface)" rx="8"/><path d="M 95 55 L 95 160 A 65 20 0 0 0 225 160 L 225 55" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><ellipse cx="160" cy="55" rx="65" ry="20" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 95 160 A 65 20 0 0 1 225 160" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="160" y1="55" x2="225" y2="55" stroke="var(--brand)" stroke-width="2.2"/><circle cx="160" cy="55" r="2.8" fill="var(--brand)"/><text x="176" y="48" fill="var(--brand)" font-size="13" font-weight="700">5 cm</text><text x="236" y="114" fill="var(--ink)" font-size="14" font-weight="600">12 cm</text></svg>',
+        '<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solid right cylinder with radius 5 cm and height 12 cm"><rect x="0" y="0" width="320" height="210" fill="var(--surface)" rx="8"/><path d="M 95 55 L 95 160 A 65 20 0 0 0 225 160 L 225 55" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><ellipse cx="160" cy="55" rx="65" ry="20" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 95 160 A 65 20 0 0 1 225 160" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="160" y1="55" x2="225" y2="55" stroke="var(--brand)" stroke-width="2.2"/><circle cx="160" cy="55" r="2.8" fill="var(--brand)"/><text x="166" y="51" fill="var(--brand)" font-size="13" font-weight="700">5 cm</text><text x="236" y="114" fill="var(--ink)" font-size="14" font-weight="600">12 cm</text></svg>',
       question:
         "A solid right cylinder has base radius {{5}} cm and height {{12}} cm. Find its **exact total surface area** in terms of {{pi}}, in cm².",
       answer: {
@@ -398,7 +398,7 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "Unroll the net of a closed cylinder: it consists of TWO circles plus ONE curved rectangle of width {{2 pi r}} and height {{h}}.",
+        "Unroll the net of a closed cylinder: it consists of TWO circles plus ONE rectangle (the curved surface, unrolled flat) of width {{2 pi r}} and height {{h}}.",
         "Calculate the area of the two circular ends: {{2 * pi * 5^2}}.",
         "Calculate the curved surface area {{2 * pi * 5 * 12}} and add the two parts together.",
       ],
@@ -612,7 +612,7 @@ export const paper: ExamPaper = {
       guideRef: "similar-right-triangles-ratios",
       difficulty: "challenge",
       diagram:
-        '<svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two similar right-angled triangles ABC and DEF with right angles at B and E, equal acute angles theta at A and D, AC equals 10 cm and DF equals 25 cm"><rect x="0" y="0" width="420" height="190" fill="var(--surface)" rx="8"/><polygon points="30,145 126,145 126,73" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/><polyline points="114,145 114,133 126,133" fill="none" stroke="var(--ink)" stroke-width="1.6"/><text x="58" y="139" fill="var(--brand)" font-size="13" font-weight="700">θ</text><text x="16" y="152" fill="var(--ink)" font-size="13" font-weight="700">A</text><text x="131" y="152" fill="var(--ink)" font-size="13" font-weight="700">B</text><text x="131" y="72" fill="var(--ink)" font-size="13" font-weight="700">C</text><text x="48" y="98" fill="var(--ink)" font-size="12" font-weight="600">10 cm</text><polygon points="195,155 375,155 375,35" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><polyline points="360,155 360,140 375,140" fill="none" stroke="var(--ink)" stroke-width="1.8"/><text x="230" y="148" fill="var(--brand)" font-size="14" font-weight="700">θ</text><text x="180" y="162" fill="var(--ink)" font-size="13" font-weight="700">D</text><text x="382" y="162" fill="var(--ink)" font-size="13" font-weight="700">E</text><text x="382" y="34" fill="var(--ink)" font-size="13" font-weight="700">F</text><text x="242" y="80" fill="var(--ink)" font-size="13" font-weight="600">25 cm</text><text x="275" y="176" fill="var(--brand)" font-size="13" font-weight="700">DE = ?</text></svg>',
+        '<svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two similar right-angled triangles ABC and DEF with right angles at B and E, equal acute angles theta at A and D, AC equals 10 cm and DF equals 25 cm"><rect x="0" y="0" width="420" height="190" fill="var(--surface)" rx="8"/><polygon points="36,155 108,155 108,101" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/><polyline points="96,155 96,143 108,143" fill="none" stroke="var(--ink)" stroke-width="1.6"/><text x="60" y="151" fill="var(--brand)" font-size="13" font-weight="700">θ</text><text x="22" y="162" fill="var(--ink)" font-size="13" font-weight="700">A</text><text x="113" y="162" fill="var(--ink)" font-size="13" font-weight="700">B</text><text x="113" y="100" fill="var(--ink)" font-size="13" font-weight="700">C</text><text x="42" y="118" fill="var(--ink)" font-size="12" font-weight="600">10 cm</text><polygon points="180,155 360,155 360,20" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><polyline points="345,155 345,140 360,140" fill="none" stroke="var(--ink)" stroke-width="1.8"/><text x="216" y="148" fill="var(--brand)" font-size="14" font-weight="700">θ</text><text x="165" y="162" fill="var(--ink)" font-size="13" font-weight="700">D</text><text x="367" y="162" fill="var(--ink)" font-size="13" font-weight="700">E</text><text x="367" y="24" fill="var(--ink)" font-size="13" font-weight="700">F</text><text x="236" y="76" fill="var(--ink)" font-size="13" font-weight="600">25 cm</text><text x="252" y="177" fill="var(--brand)" font-size="13" font-weight="700">DE = ?</text></svg>',
       question:
         "Right-angled triangles {{ABC}} and {{DEF}} are similar, with right angles at {{B}} and {{E}} and {{∠A = ∠D = theta}}. Given that {{sin theta = 3/5}}, {{AC = 10}} cm and {{DF = 25}} cm, find the exact length of side {{DE}}, in cm.",
       answer: { type: "number", value: 20, display: "20 cm" },
@@ -670,7 +670,7 @@ export const paper: ExamPaper = {
       guideRef: "cones-and-reverse-volume",
       difficulty: "challenge",
       diagram:
-        '<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solid cone with base radius 5 cm, vertical height 12 cm, and slant height labelled l"><rect x="0" y="0" width="320" height="220" fill="var(--surface)" rx="8"/><path d="M 160 28 L 85 168 A 75 22 0 0 0 235 168 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 85 168 A 75 22 0 0 1 235 168" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="160" y1="28" x2="160" y2="168" stroke="var(--brand)" stroke-width="1.8" stroke-dasharray="4,3"/><line x1="160" y1="168" x2="235" y2="168" stroke="var(--brand)" stroke-width="2"/><polyline points="160,156 172,156 172,168" fill="none" stroke="var(--brand)" stroke-width="1.5"/><text x="115" y="114" fill="var(--brand)" font-size="13" font-weight="700">12 cm</text><text x="184" y="185" fill="var(--brand)" font-size="13" font-weight="700">5 cm</text><text x="208" y="96" fill="var(--ink)" font-size="14" font-weight="700">l</text></svg>',
+        '<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solid cone with base radius 5 cm, vertical height 12 cm, and slant height labelled l"><rect x="0" y="0" width="320" height="220" fill="var(--surface)" rx="8"/><path d="M 160 28 L 85 168 A 75 22 0 0 0 235 168 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 85 168 A 75 22 0 0 1 235 168" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="160" y1="28" x2="160" y2="168" stroke="var(--brand)" stroke-width="1.8" stroke-dasharray="4,3"/><line x1="160" y1="168" x2="235" y2="168" stroke="var(--brand)" stroke-width="2"/><polyline points="160,156 172,156 172,168" fill="none" stroke="var(--brand)" stroke-width="1.5"/><text x="113" y="141" fill="var(--brand)" font-size="13" font-weight="700">12 cm</text><text x="172" y="181" fill="var(--brand)" font-size="13" font-weight="700">5 cm</text><text x="208" y="96" fill="var(--ink)" font-size="14" font-weight="700">l</text></svg>',
       question:
         "A solid cone has base radius {{r = 5}} cm and vertical height {{h = 12}} cm.\n\n(a) Calculate the **exact volume** of the cone in terms of {{pi}}.\n(b) Find the slant height {{l}}, and hence calculate the **exact total surface area** of the cone in terms of {{pi}}.\n\n(Cone volume = {{(1/3) pi r^2 h}}; curved surface area = {{pi r l}}.)",
       marks: 4,
@@ -730,7 +730,7 @@ export const paper: ExamPaper = {
           keywords: ["n^2 + 8n + 16", "n² + 8n + 16", "2n + 2", "6(2n + 2)"],
         },
         {
-          point: "Subtracts accurately (handling the double negative) to obtain 12n + 12",
+          point: "Simplifies accurately to 12n + 12 (or, by difference of two squares, to 6 × 2(n + 1))",
           keywords: ["12n + 12", "12n+12"],
         },
         {

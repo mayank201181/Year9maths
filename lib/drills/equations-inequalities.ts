@@ -31,6 +31,11 @@ function fmtQuad(A: number, B: number, C: number): string {
   return parts.length ? parts.join(" ") : "0";
 }
 
+/** "3x = 12 => x = 4"; just "x = 4" when the coefficient is 1, and "-x = 5 => x = -5" (never "1x" or "-1x"). */
+function solveStep(coef: number, rhs: number, x: number): string {
+  return coef === 1 ? `x = ${x}` : `${fmtLin(coef, 0)} = ${rhs} => x = ${x}`;
+}
+
 type Op = "<" | ">" | "<=" | ">=";
 
 function flipOp(op: Op): Op {
@@ -328,7 +333,7 @@ export const drills: Drill[] = [
           solution: [
             oppSigns
               ? `Add equations: {{${a + d}x = ${c1 + c2} => x = ${x}}}`
-              : `Subtract equations: {{${a - d}x = ${c1 - c2} => x = ${x}}}`,
+              : `Subtract equations: {{${solveStep(a - d, c1 - c2, x)}}}`,
             `Substitute {{x = ${x}}} back to find {{y = ${y}}}.`,
           ],
         };
@@ -354,7 +359,7 @@ export const drills: Drill[] = [
             },
             hint: `Set the two expressions for {{y}} equal: {{${fmtLin(m1, k1)} = ${fmtLin(m2, k2)}}}.`,
             solution: [
-              `Equate {{y}}: {{${fmtLin(m1, k1)} = ${fmtLin(m2, k2)} => ${m1 - m2}x = ${k2 - k1} => x = ${x}}}`,
+              `Equate {{y}}: {{${fmtLin(m1, k1)} = ${fmtLin(m2, k2)} => ${solveStep(m1 - m2, k2 - k1, x)}}}`,
               `Substitute back: {{y = ${y}}}, giving {{(${x}, ${y})}}.`,
             ],
           };
@@ -381,7 +386,7 @@ export const drills: Drill[] = [
           solution: [
             `Multiply (2) by {{${mult}}}: {{${fmtLin2(d * mult, b2 * mult)} = ${c2 * mult}}}`,
             sgn === 1
-              ? `Same signs → subtract to get {{${a - d * mult}x = ${c1 - c2 * mult} => x = ${x}}}`
+              ? `Same signs → subtract to get {{${solveStep(a - d * mult, c1 - c2 * mult, x)}}}`
               : `Different signs → add to get {{${a + d * mult}x = ${c1 + c2 * mult} => x = ${x}}}`,
             `Substitute back to obtain {{y = ${y}}}.`,
           ],
@@ -422,7 +427,7 @@ export const drills: Drill[] = [
         hint: `Multiply (1) by {{${b2Mag}}} and (2) by {{${b1Mag}}} to match the {{y}}-coefficients at {{${b1Mag * b2Mag}y}}.`,
         solution: [
           `Scale: {{${fmtLin2(a * b2Mag, b1 * b2Mag)} = ${c1 * b2Mag}}} and {{${fmtLin2(d * b1Mag, b2 * b1Mag)} = ${c2 * b1Mag}}}`,
-          `${sameSign ? "Subtract" : "Add"} to eliminate {{y}}: {{${xCoeff}x = ${rhsComb} => x = ${x}}}`,
+          `${sameSign ? "Subtract" : "Add"} to eliminate {{y}}: {{${solveStep(xCoeff, rhsComb, x)}}}`,
           `Substitute {{x = ${x}}} back to find {{y = ${y}}}.`,
         ],
       };
@@ -475,7 +480,7 @@ export const drills: Drill[] = [
         return {
           prompt: `Solve the inequality {{${b} - ${a}x ${op} ${c}}}.`,
           answer: { type: "text", accept: [ans, rev], display: `{{${ans}}}` },
-          hint: `Subtract {{${b}}}, then divide by {{- ${a}}} AND FLIP the inequality sign!`,
+          hint: `${b > 0 ? `Subtract {{${b}}}` : `Add {{${-b}}}`}, then divide by {{-${a}}} AND FLIP the inequality sign!`,
           traps: [
             {
               spec: { type: "text", accept: [wrongNoFlip, `${x0} ${flipped} x`] },
@@ -483,7 +488,7 @@ export const drills: Drill[] = [
             },
           ],
           solution: [
-            `Subtract {{${b}}}: {{-${a}x ${op} ${c - b}}}`,
+            `${b > 0 ? `Subtract {{${b}}}` : `Add {{${-b}}}`}: {{-${a}x ${op} ${c - b}}}`,
             `Divide by {{-${a}}} and flip {{${op}}} to {{${flipped}}}: {{${ans}}}.`,
           ],
         };

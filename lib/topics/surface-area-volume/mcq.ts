@@ -200,7 +200,7 @@ export const mcqPapers: Paper[] = [
           "Convert from a smaller unit to a bigger unit by dividing by {{10^2 = 100}}.",
         ],
         explanation:
-          "{{1 cm^2 = 10^2 = 100 mm^2}}, so {{6,500 / 100 = 65 cm^2}}. Dividing by {{10}} wrongly gives {{650}}, while dividing by {{1,000}} (the volume factor!) wrongly gives {{6.5}}.",
+          "{{1 cm^2 = 10^2 = 100 mm^2}}, so {{6,500 ÷ 100 = 65 cm^2}}. Dividing by {{10}} wrongly gives {{650}}, while dividing by {{1,000}} (the volume factor!) wrongly gives {{6.5}}.",
       },
       {
         id: "surface-area-volume-m1-q13",
@@ -527,7 +527,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{350,000}} by {{1,000,000}}.",
         ],
         explanation:
-          "{{350,000 / 1,000,000 = 0.35 m^3}}. Dividing by {{10,000}} (the area factor) wrongly yields {{35 m^3}}, and dividing by {{1,000}} gives {{350}} litres instead of {{m^3}}.",
+          "{{350,000 ÷ 1,000,000 = 0.35 m^3}}. Dividing by {{10,000}} (the area factor) wrongly yields {{35 m^3}}, and dividing by {{1,000}} gives {{350}} litres instead of {{m^3}}.",
       },
       {
         id: "surface-area-volume-m2-q12",
@@ -665,7 +665,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{750,000}} by {{1,000,000}}.",
         ],
         explanation:
-          "{{1 m^2 = 1,000^2 = 1,000,000 mm^2}}, so {{750,000 / 1,000,000 = 0.75 m^2}}. Dividing by the linear factor {{1,000}} wrongly gives {{750 m^2}}.",
+          "{{1 m^2 = 1,000^2 = 1,000,000 mm^2}}, so {{750,000 ÷ 1,000,000 = 0.75 m^2}}. Dividing by the linear factor {{1,000}} wrongly gives {{750 m^2}}.",
       },
       {
         id: "surface-area-volume-m2-q20",
@@ -736,7 +736,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "circle-sectors",
         question:
-          "A windscreen wiper clears a {{90°}} sector between inner radius {{6 cm}} and outer radius {{10 cm}}. What is the exact **shaded area** cleared?",
+          "A windscreen wiper clears a {{90°}} sector between inner radius {{6 cm}} and outer radius {{10 cm}}. What is the exact **area** cleared?",
         options: ["{{4pi cm^2}}", "{{16pi cm^2}}", "{{25pi cm^2}}", "{{64pi cm^2}}"],
         answerIndex: 1,
         hints: [
@@ -744,7 +744,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate {{(90/360) * pi * (10^2 - 6^2)}}.",
         ],
         explanation:
-          "Shaded area = {{(1/4)pi(10^2 - 6^2) = (1/4)pi(100 - 36) = (1/4) * 64pi = 16pi cm^2}}. Computing {{(1/4)pi(10 - 6)^2}} wrongly gives {{4pi cm^2}} because {{10^2 - 6^2 != (10 - 6)^2}}.",
+          "Area cleared = {{(1/4)pi(10^2 - 6^2) = (1/4)pi(100 - 36) = (1/4) * 64pi = 16pi cm^2}}. Computing {{(1/4)pi(10 - 6)^2}} wrongly gives {{4pi cm^2}} because {{10^2 - 6^2 != (10 - 6)^2}}.",
       },
       {
         id: "surface-area-volume-m3-q04",
@@ -885,7 +885,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{18,000}} by {{10,000}}.",
         ],
         explanation:
-          "{{18,000 / 10,000 = 1.8 m^2}}. Dividing by {{100}} wrongly gives {{180 m^2}}, and dividing by {{1,000}} wrongly gives {{18 m^2}}.",
+          "{{18,000 ÷ 10,000 = 1.8 m^2}}. Dividing by {{100}} wrongly gives {{180 m^2}}, and dividing by {{1,000}} wrongly gives {{18 m^2}}.",
       },
       {
         id: "surface-area-volume-m3-q13",
@@ -1092,7 +1092,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{450,000}} by {{1,000,000}}.",
         ],
         explanation:
-          "{{1 km^2 = 1,000^2 = 1,000,000 m^2}}, so {{450,000 / 1,000,000 = 0.45 km^2}}. Dividing by the linear factor {{1,000}} wrongly produces {{450 km^2}}.",
+          "{{1 km^2 = 1,000^2 = 1,000,000 m^2}}, so {{450,000 ÷ 1,000,000 = 0.45 km^2}}. Dividing by the linear factor {{1,000}} wrongly produces {{450 km^2}}.",
       },
       {
         id: "surface-area-volume-m4-q05",
@@ -1121,7 +1121,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "circle-sectors",
         question:
-          "A pizza slice is a sector of **diameter** {{20 cm}} with central angle {{108°}}. What is its exact **area**?",
+          "A pizza has **diameter** {{20 cm}}. One slice is a sector with central angle {{108°}}. What is the exact **area** of the slice?",
         options: ["{{120pi cm^2}}", "{{6pi cm^2}}", "{{30pi cm^2}}", "{{60pi cm^2}}"],
         answerIndex: 2,
         hints: [
@@ -1262,7 +1262,7 @@ export const mcqPapers: Paper[] = [
           "Divide the floor area in {{cm^2}} by the area of **one** tile ({{20 * 20 = 400 cm^2}}).",
         ],
         explanation:
-          "Floor area = {{320 * 240 = 76,800 cm^2}} and one tile has area {{20 * 20 = 400 cm^2}}, so {{76,800 / 400 = 192}} tiles (equivalently {{16 * 12 = 192}}). Dividing the area by the tile's side length {{20}} instead of its area {{400}} wrongly gives {{3,840}}.",
+          "Floor area = {{320 * 240 = 76,800 cm^2}} and one tile has area {{20 * 20 = 400 cm^2}}, so {{76,800 ÷ 400 = 192}} tiles (equivalently {{16 * 12 = 192}}). Dividing the area by the tile's side length {{20}} instead of its area {{400}} wrongly gives {{3,840}}.",
       },
       {
         id: "surface-area-volume-m4-q15",
@@ -1347,7 +1347,7 @@ export const mcqPapers: Paper[] = [
           "Convert litres into millilitres ({{1 \"litre\" = 1,000 ml}}), then divide by {{250}}.",
         ],
         explanation:
-          "{{0.012 m^3 = 12 \"litres\" = 12,000 ml}}, so the number of cups is {{12,000 / 250 = 48}}. Slipping by a factor of {{10}} during conversion wrongly yields {{480}} or {{4}}.",
+          "{{0.012 m^3 = 12 \"litres\" = 12,000 ml}}, so the number of cups is {{12,000 ÷ 250 = 48}}. Slipping by a factor of {{10}} during conversion wrongly yields {{480}} or {{4}}.",
       },
       {
         id: "surface-area-volume-m4-q20",
@@ -1437,7 +1437,7 @@ export const mcqPapers: Paper[] = [
           "Convert from litres to the bigger unit {{m^3}} by dividing by {{1,000}}.",
         ],
         explanation:
-          "Since {{1 m^3 = 1,000 \"litres\"}}, dividing by {{1,000}} gives {{9,200 / 1,000 = 9.2 m^3}}. Dividing by {{1,000,000}} (confusing litres with {{cm^3}}) wrongly gives {{0.0092 m^3}}, and dividing by {{100}} gives {{92 m^3}}.",
+          "Since {{1 m^3 = 1,000 \"litres\"}}, dividing by {{1,000}} gives {{9,200 ÷ 1,000 = 9.2 m^3}}. Dividing by {{1,000,000}} (confusing litres with {{cm^3}}) wrongly gives {{0.0092 m^3}}, and dividing by {{100}} gives {{92 m^3}}.",
       },
       {
         id: "surface-area-volume-m5-q05",
@@ -1506,7 +1506,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{441}} by {{9}} to find {{x^2}}, then take the square root.",
         ],
         explanation:
-          "Base area = {{441 / 9 = 49 cm^2}}, so {{x = sqrt(49) = 7 cm}}. Forgetting to take the square root leaves the base area {{49 cm}}, while halving {{49}} instead of taking the square root wrongly gives {{24.5 cm}}.",
+          "Base area = {{441 / 9 = 49 cm^2}}, so {{x = sqrt(49) = 7 cm}}. Forgetting to take the square root leaves {{49}}, the base area in {{cm^2}}, while halving {{49}} instead of taking the square root wrongly gives {{24.5 cm}}.",
       },
       {
         id: "surface-area-volume-m5-q09",
@@ -1602,7 +1602,7 @@ export const mcqPapers: Paper[] = [
           "Divide {{24,000}} by {{1,000}}.",
         ],
         explanation:
-          "Because {{1 ml = 1 cm^3 = 1,000 mm^3}}, dividing by {{1,000}} gives {{24,000 / 1,000 = 24 ml}}. Dividing by {{100}} (area factor) wrongly gives {{240 ml}}, and dividing by {{10}} (length factor) gives {{2,400 ml}}.",
+          "Because {{1 ml = 1 cm^3 = 1,000 mm^3}}, dividing by {{1,000}} gives {{24,000 ÷ 1,000 = 24 ml}}. Dividing by {{100}} (area factor) wrongly gives {{240 ml}}, and dividing by {{10}} (length factor) gives {{2,400 ml}}.",
       },
       {
         id: "surface-area-volume-m5-q15",
@@ -1687,7 +1687,7 @@ export const mcqPapers: Paper[] = [
           "Divide the volume {{720,000}} by the base area {{12,000}}.",
         ],
         explanation:
-          "Base area = {{150 * 80 = 12,000 cm^2}} and capacity = {{720 * 1,000 = 720,000 cm^3}}, so depth = {{720,000 / 12,000 = 60 cm}}. Dropping a zero while converting litres to {{cm^3}} wrongly produces {{6 cm}}.",
+          "Base area = {{150 * 80 = 12,000 cm^2}} and capacity = {{720 * 1,000 = 720,000 cm^3}}, so depth = {{720,000 ÷ 12,000 = 60 cm}}. Dropping a zero while converting litres to {{cm^3}} wrongly produces {{6 cm}}.",
       },
       {
         id: "surface-area-volume-m5-q20",
@@ -1973,7 +1973,7 @@ export const mcqPapers: Paper[] = [
           "Divide the cuboid volume by one cube's volume ({{10^3 = 1,000 cm^3}}), or count cubes along each edge: {{12 * 5 * 3}}.",
         ],
         explanation:
-          "With dimensions {{120 cm * 50 cm * 30 cm}}, the number of {{10 cm}} cubes is {{12 * 5 * 3 = 180}} (or {{180,000 / 1,000 = 180}}). Dividing by {{100}} instead of {{10^3 = 1,000}} wrongly gives {{1,800}}.",
+          "With dimensions {{120 cm * 50 cm * 30 cm}}, the number of {{10 cm}} cubes is {{12 * 5 * 3 = 180}} (or {{180,000 ÷ 1,000 = 180}}). Dividing by {{100}} instead of {{10^3 = 1,000}} wrongly gives {{1,800}}.",
       },
       {
         id: "surface-area-volume-m6-q16",
@@ -2037,7 +2037,7 @@ export const mcqPapers: Paper[] = [
           "Find the volume in {{cm^3}}, then divide by {{1,000}} to convert to litres.",
         ],
         explanation:
-          "In centimetres, Volume = {{180,000 * 0.02 = 3,600 cm^3}}, which is {{3,600 / 1,000 = 3.6 \"litres\"}} (or in metres: {{18 * 0.0002 = 0.0036 m^3 = 3.6 \"litres\"}}). Misplacing a decimal point when converting {{mm}} to {{m}} or {{cm}} leads to {{36}} or {{0.36}} litres.",
+          "In centimetres, Volume = {{180,000 * 0.02 = 3,600 cm^3}}, which is {{3,600 ÷ 1,000 = 3.6 \"litres\"}} (or in metres: {{18 * 0.0002 = 0.0036 m^3 = 3.6 \"litres\"}}). Misplacing a decimal point when converting {{mm}} to {{m}} or {{cm}} leads to {{36}} or {{0.36}} litres.",
       },
       {
         id: "surface-area-volume-m6-q20",

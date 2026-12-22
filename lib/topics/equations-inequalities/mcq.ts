@@ -987,7 +987,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Expand first: {{6 - 3x > 14}}, then subtract {{6}}: {{-3x > 8}}.",
           "Divide by {{-3}} AND flip the sign: {{x < -8/3}} ({{-2.66...}}).",
-          "Which is the largest whole number strictly LESS than {{-2.66...}}?",
+          "Which is the largest integer strictly LESS than {{-2.66...}}?",
         ],
         explanation:
           "{{6 - 3x > 14 => -3x > 8 => x < -8/3 = -2 2/3}}. The largest integer strictly less than {{-2 2/3}} is {{-3}}. Check: at {{x = -3}}, {{3(5) = 15 > 14}} ✓, while at {{x = -2}}, {{3(4) = 12}} is NOT greater than {{14}}.",

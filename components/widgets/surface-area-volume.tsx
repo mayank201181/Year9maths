@@ -18,8 +18,8 @@ function fmtExactPi(num: number, den: number): string {
   const g = gcd(num, den);
   const n = num / g;
   const d = den / g;
-  if (d === 1) return `${n}π`;
-  return `${n}π / ${d}`;
+  const top = n === 1 ? "π" : `${n}π`;
+  return d === 1 ? top : `${top} / ${d}`;
 }
 
 function SectorExplorer() {
@@ -40,7 +40,7 @@ function SectorExplorer() {
   // SVG geometry
   const cx = 135;
   const cy = 120;
-  const svgR = 32 + (radius / 15) * 60;
+  const svgR = radius * 6.2; // drawn to scale, so doubling r doubles the picture
   const rad = (angle * Math.PI) / 180;
   const x1 = cx + svgR;
   const y1 = cy;
@@ -51,7 +51,7 @@ function SectorExplorer() {
   const sectorPath = `M ${cx} ${cy} L ${x1.toFixed(1)} ${y1.toFixed(1)} A ${svgR.toFixed(1)} ${svgR.toFixed(1)} 0 ${largeArc} 0 ${x2.toFixed(1)} ${y2.toFixed(1)} Z`;
   const arcPath = `M ${x1.toFixed(1)} ${y1.toFixed(1)} A ${svgR.toFixed(1)} ${svgR.toFixed(1)} 0 ${largeArc} 0 ${x2.toFixed(1)} ${y2.toFixed(1)}`;
 
-  const angleArcR = 22;
+  const angleArcR = Math.min(22, svgR * 0.5);
   const ax1 = cx + angleArcR;
   const ay1 = cy;
   const ax2 = cx + angleArcR * Math.cos(-rad);
@@ -147,7 +147,7 @@ function SectorExplorer() {
           <Slider
             label="Radius (r)"
             value={radius}
-            min={2}
+            min={3}
             max={15}
             step={1}
             onChange={setRadius}
@@ -200,6 +200,7 @@ function CylinderConeBuilder() {
   const slant = Math.hypot(radius, height);
   const isIntSlant = Math.abs(slant - Math.round(slant)) < 1e-9;
   const slantStr = isIntSlant ? `${Math.round(slant)}` : slant.toFixed(2);
+  const slantEq = isIntSlant ? "=" : "≈";
 
   const cylVol = Math.PI * radius * radius * height;
   const coneVol = cylVol / 3;
@@ -209,10 +210,11 @@ function CylinderConeBuilder() {
   const coneTotalSa = Math.PI * radius * radius + coneCsa;
 
   // Scaled visual coordinates
-  const rx = 22 + (radius / 10) * 52;
-  const ry = Math.max(10, rx * 0.28);
-  const hPx = 46 + (height / 15) * 96;
-  const baseY = 192;
+  const rx = radius * 7.4; // r and h share one scale: 7.4 px per cm
+  const ry = rx * 0.2;
+  const hPx = height * 7.4;
+  const baseY = 188;
+  const corner = Math.min(10, rx * 0.4, hPx * 0.4); // size of the right-angle mark
   const topY = baseY - hPx;
   const cx = 135;
 
@@ -228,10 +230,10 @@ function CylinderConeBuilder() {
           <span>
             Pythagoras inside the cone gives slant height{" "}
             <strong>
-              l = √({radius}² + {height}²) = {slantStr} cm
+              l = √({radius}² + {height}²) {slantEq} {slantStr} cm
             </strong>
             . Volume uses perpendicular height <strong>h = {height} cm</strong>, while curved surface area uses{" "}
-            <strong>l = {slantStr} cm</strong>.
+            <strong>l {slantEq} {slantStr} cm</strong>.
           </span>
         ) : (
           <span>
@@ -287,7 +289,7 @@ function CylinderConeBuilder() {
                 />
                 <text
                   x={cx + rx / 2}
-                  y={topY - 6}
+                  y={topY - ry - 5}
                   textAnchor="middle"
                   fontSize={12}
                   fontWeight={700}
@@ -365,13 +367,21 @@ function CylinderConeBuilder() {
                   strokeWidth={2.6}
                 />
                 <polyline
-                  points={`${cx},${baseY - 10} ${cx + 10},${baseY - 10} ${cx + 10},${baseY}`}
+                  points={`${cx},${baseY - corner} ${cx + corner},${baseY - corner} ${cx + corner},${baseY}`}
                   fill="none"
                   stroke="var(--ink)"
                   strokeWidth={1.5}
                 />
+                <line
+                  x1={cx - rx - 14}
+                  y1={topY}
+                  x2={cx - rx - 14}
+                  y2={baseY}
+                  stroke="var(--good)"
+                  strokeWidth={2.2}
+                />
                 <text
-                  x={cx - 6}
+                  x={cx - rx - 20}
                   y={(topY + baseY) / 2 + 4}
                   textAnchor="end"
                   fontSize={12}
@@ -381,9 +391,8 @@ function CylinderConeBuilder() {
                   h = {height}
                 </text>
                 <text
-                  x={cx + rx / 2}
-                  y={baseY - 5}
-                  textAnchor="middle"
+                  x={cx + rx + 8}
+                  y={baseY + 5}
                   fontSize={12}
                   fontWeight={700}
                   fill="var(--brand)"
@@ -397,7 +406,7 @@ function CylinderConeBuilder() {
                   fontWeight={700}
                   fill="var(--bad)"
                 >
-                  l = {slantStr}
+                  l {slantEq} {slantStr}
                 </text>
               </g>
             )}

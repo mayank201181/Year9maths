@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "Doubling 0.1 mm ({{10^(-4)}} m) 42 times gives {{10^(-4) * 2^42 ≈ 4.4 * 10^8}} m = 440,000 km — comfortably past the Moon's average distance of {{3.84 * 10^5}} km!",
     "A **googol** is {{10^100}} (named by nine-year-old Milton Sirotta in 1920), which is vastly bigger than the estimated {{10^80}} atoms in the entire observable universe.",
-    "SI metric prefixes jump in powers of {{10^3}}: **nano** ({{10^(-9)}}), **micro** ({{10^(-6)}}), **milli** ({{10^(-3)}}), **kilo** ({{10^3}}), **mega** ({{10^6}}), **giga** ({{10^9}}), and **tera** ({{10^12}}).",
+    "Most SI metric prefixes go up in steps of {{10^3}} (**centi**, {{10^(-2)}}, is an everyday exception): **nano** ({{10^(-9)}}), **micro** ({{10^(-6)}}), **milli** ({{10^(-3)}}), **kilo** ({{10^3}}), **mega** ({{10^6}}), **giga** ({{10^9}}), and **tera** ({{10^12}}).",
     "In computer science, {{2^10 = 1024}} sits remarkably close to {{10^3 = 1000}}, which is why a kilobyte (1,000 bytes) and a kibibyte (1,024 bytes) are almost — but not quite — identical!",
     "Every time you multiply a number in standard form by 10, you only increase its exponent by +1 — meaning a jump from {{10^6}} (one million) to {{10^9}} (one billion) is **a thousand times larger**, not 1.5 times larger!",
   ],
@@ -14,7 +14,7 @@ export const extras: TopicExtras = {
     {
       title: "The 42-Fold Moon Challenge",
       emoji: "🌙",
-      materials: ["A sheet of A4 paper", "Ruler or tape measure", "Calculator"],
+      materials: ["A sheet of A4 paper to fold, and a stack of 100 sheets to measure", "Ruler or tape measure", "Calculator"],
       steps: [
         "Fold a sheet of A4 paper in half as many times as you physically can (most people hit a wall at 7 folds!).",
         "Measure the thickness of a stack of 100 sheets (about 10 mm) to verify 1 sheet is roughly {{1 * 10^(-4)}} m thick.",
@@ -39,18 +39,18 @@ export const extras: TopicExtras = {
   ],
   bonusDiagrams: [
     {
-      title: "Powers of 10: From Atoms to the Solar System",
+      title: "Powers of 10: From DNA to the Solar System",
       svg:
         '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logarithmic powers of ten ruler from nanometre DNA to Earth Sun distance">' +
         '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>' +
         '<text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Cosmic-to-Quantum Ruler (Powers of 10)</text>' +
         '<line x1="36" y1="126" x2="524" y2="126" stroke="var(--brand)" stroke-width="3.5" stroke-linecap="round"/>' +
         '<circle cx="52" cy="126" r="6" fill="var(--bad)"/><text x="52" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">10⁻⁹ m</text><text x="52" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">DNA</text><text x="52" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(nano)</text>' +
-        '<circle cx="132" cy="126" r="6" fill="var(--bad)"/><text x="132" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">10⁻⁶ m</text><text x="132" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Blood Cell</text><text x="132" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(micro)</text>' +
-        '<circle cx="212" cy="126" r="6" fill="var(--ink-2)"/><text x="212" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink-2)">10⁻³ m</text><text x="212" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Pinhead</text><text x="212" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(milli)</text>' +
-        '<circle cx="292" cy="126" r="7" fill="var(--brand)"/><text x="292" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--brand)">10⁰ m</text><text x="292" y="96" text-anchor="middle" font-size="10" font-weight="800" fill="var(--brand)">1 Metre</text><text x="292" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(human)</text>' +
-        '<circle cx="372" cy="126" r="6" fill="var(--good)"/><text x="372" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">10³ m</text><text x="372" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Kilometre</text><text x="372" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(kilo)</text>' +
-        '<circle cx="446" cy="126" r="6" fill="var(--good)"/><text x="446" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">10⁷ m</text><text x="446" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Earth Ø</text><text x="446" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(12,700 km)</text>' +
+        '<circle cx="121" cy="126" r="6" fill="var(--bad)"/><text x="121" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">10⁻⁶ m</text><text x="121" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Blood Cell</text><text x="121" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(micro)</text>' +
+        '<circle cx="191" cy="126" r="6" fill="var(--ink-2)"/><text x="191" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink-2)">10⁻³ m</text><text x="191" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Pinhead</text><text x="191" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(milli)</text>' +
+        '<circle cx="260" cy="126" r="7" fill="var(--brand)"/><text x="260" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--brand)">10⁰ m</text><text x="260" y="96" text-anchor="middle" font-size="10" font-weight="800" fill="var(--brand)">1 Metre</text><text x="260" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(human)</text>' +
+        '<circle cx="329" cy="126" r="6" fill="var(--good)"/><text x="329" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">10³ m</text><text x="329" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Kilometre</text><text x="329" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(kilo)</text>' +
+        '<circle cx="422" cy="126" r="6" fill="var(--good)"/><text x="422" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">10⁷ m</text><text x="422" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Earth Ø</text><text x="422" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(12,700 km)</text>' +
         '<circle cx="514" cy="126" r="6" fill="var(--good)"/><text x="514" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">10¹¹ m</text><text x="514" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Earth–Sun</text><text x="514" y="110" text-anchor="middle" font-size="9" fill="var(--ink-2)">(1.5×10¹¹)</text>' +
         '<rect x="34" y="176" width="492" height="54" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>' +
         '<text x="280" y="198" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">Standard form squeezes 20 orders of magnitude onto one ruler!</text>' +
@@ -91,6 +91,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Archimedes & The Sand Reckoner (c. 240 BCE)",
     story:
-      "In ancient Greece, the largest named number was a *myriad* (10,000). Critics claimed the number of grains of sand on Sicily's beaches was 'infinite'. Around 240 BCE, Archimedes wrote *The Sand Reckoner* to prove them wrong: he invented a brand-new exponent-like system built from powers of {{10^8}} (a 'myriad of myriads') and proved the entire known universe packed solid with sand would hold fewer than {{10^63}} grains! Along the way, he explicitly stated the multiplication index law ({{10^a * 10^b = 10^(a+b)}}) nearly 1,800 years before modern standard form notation arrived.",
+      "In ancient Greece, the largest named number was a *myriad* (10,000). Critics claimed the number of grains of sand on Sicily's beaches was 'infinite'. Around 240 BCE, Archimedes wrote *The Sand Reckoner* to prove them wrong: he invented a brand-new exponent-like system built from powers of {{10^8}} (a 'myriad of myriads') and proved the entire known universe packed solid with sand would hold fewer than {{10^63}} grains! Along the way, he explicitly stated the multiplication index law ({{10^a * 10^b = 10^(a+b)}}) nearly 1,900 years before René Descartes introduced the raised-index notation we still use (in 1637).",
   },
 };

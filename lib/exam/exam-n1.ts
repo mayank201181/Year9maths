@@ -238,7 +238,7 @@ export const paper: ExamPaper = {
         "Lines AB and CD are parallel. Point P lies on AB, while points Q and R lie on CD so that {{PQ = PR}} and {{∠APQ = 64°}}. Calculate angle {{x = ∠QPR}}, giving a full geometric reason for each step.",
       marks: 3,
       hints: [
-        "Look for a Z-angle between the parallel lines AB and CD to find {{∠PQR}}.",
+        "Look for alternate angles (a Z shape) between the parallel lines AB and CD to find {{∠PQR}}.",
         "The tick marks show {{PQ = PR}}, which tells you what type of triangle PQR is.",
         "Once you know both base angles of triangle PQR, use the angle sum of a triangle ({{180°}}).",
       ],
@@ -353,7 +353,7 @@ export const paper: ExamPaper = {
         "Subtract {{x}} from {{100x}} so the recurring tails cancel: {{99x = 45}}.",
         "Divide by 99 and cancel the highest common factor of 45 and 99.",
       ],
-      strategy: "Multiply by 10^k to align the recurring tail",
+      strategy: "Multiply by a power of 10 to line up the recurring tails",
       solution: [
         "Let {{x = 0.454545...}}, so {{100x = 45.454545...}}.",
         "Subtract the first equation from the second: {{99x = 45}}.",
@@ -516,7 +516,7 @@ export const paper: ExamPaper = {
       guideRef: "similar-right-triangles-ratios",
       difficulty: "core",
       diagram:
-        '<svg viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right-angled triangle ABC with right angle at B, AB equals 5 cm, BC equals 12 cm, and AC equals 13 cm"><rect x="0" y="0" width="340" height="190" fill="var(--surface)" rx="8"/><polygon points="80,150 250,150 250,40" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><polyline points="234,150 234,134 250,134" fill="none" stroke="var(--ink)" stroke-width="1.8"/><path d="M 110 150 A 30 30 0 0 0 105 134" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="64" y="158" fill="var(--ink)" font-size="14" font-weight="700">A</text><text x="258" y="158" fill="var(--ink)" font-size="14" font-weight="700">B</text><text x="256" y="38" fill="var(--ink)" font-size="14" font-weight="700">C</text><text x="150" y="172" fill="var(--ink)" font-size="13" font-weight="600">5 cm</text><text x="260" y="100" fill="var(--ink)" font-size="13" font-weight="600">12 cm</text><text x="130" y="82" fill="var(--ink)" font-size="13" font-weight="600">13 cm</text></svg>',
+        '<svg viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right-angled triangle ABC with right angle at B, AB equals 5 cm, BC equals 12 cm, and AC equals 13 cm"><rect x="0" y="0" width="340" height="190" fill="var(--surface)" rx="8"/><polygon points="135,162 190,162 190,30" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><polyline points="174,162 174,146 190,146" fill="none" stroke="var(--ink)" stroke-width="1.8"/><path d="M 161 162 A 26 26 0 0 0 145 138" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="119" y="170" fill="var(--ink)" font-size="14" font-weight="700">A</text><text x="198" y="170" fill="var(--ink)" font-size="14" font-weight="700">B</text><text x="196" y="28" fill="var(--ink)" font-size="14" font-weight="700">C</text><text x="147" y="181" fill="var(--ink)" font-size="13" font-weight="600">5 cm</text><text x="200" y="100" fill="var(--ink)" font-size="13" font-weight="600">12 cm</text><text x="116" y="92" fill="var(--ink)" font-size="13" font-weight="600">13 cm</text></svg>',
       question:
         "In right-angled triangle {{ABC}}, {{∠B = 90°}}, {{AB = 5}} cm, {{BC = 12}} cm and {{AC = 13}} cm. What is the exact value of {{tan A}}?",
       options: ["{{5/12}}", "{{12/5}}", "{{12/13}}", "{{5/13}}"],
@@ -539,13 +539,13 @@ export const paper: ExamPaper = {
       guideRef: "circle-sectors",
       difficulty: "challenge",
       diagram:
-        '<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sector of a circle with radius 9 cm and central angle 120 degrees"><rect x="0" y="0" width="340" height="200" fill="var(--surface)" rx="8"/><path d="M 170 155 L 270 155 A 100 100 0 0 0 120 68.4 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 198 155 A 28 28 0 0 0 156 130.8" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="172" y="128" fill="var(--brand)" font-size="13" font-weight="700">120°</text><text x="205" y="176" fill="var(--ink)" font-size="14" font-weight="600">9 cm</text><text x="106" y="124" fill="var(--ink)" font-size="14" font-weight="600">9 cm</text></svg>',
+        '<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sector of a circle with radius 9 cm and central angle 120 degrees"><rect x="0" y="0" width="340" height="200" fill="var(--surface)" rx="8"/><path d="M 170 155 L 270 155 A 100 100 0 0 0 120 68.4 Z" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><path d="M 198 155 A 28 28 0 0 0 156 130.8" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="180" y="121" fill="var(--brand)" font-size="13" font-weight="700">120°</text><text x="205" y="176" fill="var(--ink)" font-size="14" font-weight="600">9 cm</text><text x="106" y="124" fill="var(--ink)" font-size="14" font-weight="600">9 cm</text></svg>',
       question:
         "A sector of a circle has radius {{9}} cm and central angle {{120°}}. Find the **exact perimeter** of the sector in terms of {{pi}}.",
       answer: {
         type: "expression",
         expr: "6*pi + 18",
-        form: "simplified",
+        form: "any",
         display: "{{6pi + 18}} cm",
       },
       traps: [
@@ -578,11 +578,7 @@ export const paper: ExamPaper = {
       guideRef: "algebraic-fractions",
       difficulty: "challenge",
       question: "Simplify the algebraic fraction {{(x^2 - 9) / (x^2 + 5x + 6)}} fully.",
-      answer: {
-        type: "expression",
-        expr: "(x - 3)/(x + 2)",
-        display: "{{(x - 3)/(x + 2)}}",
-      },
+      answer: {"type":"expression","expr":"(x - 3)/(x + 2)","form":"simplified","display":"{{(x - 3)/(x + 2)}}"},
       hints: [
         "Never cancel {{x^2}} across addition or subtraction! Factorise both numerator and denominator first.",
         "Recognise {{x^2 - 9}} as a difference of two squares: {{(x - 3)(x + 3)}}.",
@@ -652,7 +648,7 @@ export const paper: ExamPaper = {
       guideRef: "congruence-similarity",
       difficulty: "challenge",
       diagram:
-        '<svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with segment DE parallel to BC where AD is 6 cm, DB is 9 cm, DE is 8 cm and AE is 10 cm"><rect x="0" y="0" width="400" height="220" fill="var(--surface)" rx="8"/><polygon points="195,28 70,190 330,190" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><line x1="145" y1="93" x2="249" y2="93" stroke="var(--brand)" stroke-width="2.4"/><polyline points="190,88 198,93 190,98" fill="none" stroke="var(--brand)" stroke-width="2"/><polyline points="190,185 198,190 190,195" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="191" y="21" fill="var(--ink)" font-size="14" font-weight="700">A</text><text x="53" y="198" fill="var(--ink)" font-size="14" font-weight="700">B</text><text x="336" y="198" fill="var(--ink)" font-size="14" font-weight="700">C</text><text x="128" y="96" fill="var(--ink)" font-size="14" font-weight="700">D</text><text x="256" y="96" fill="var(--ink)" font-size="14" font-weight="700">E</text><text x="132" y="60" fill="var(--ink)" font-size="13" font-weight="600">6 cm</text><text x="72" y="145" fill="var(--ink)" font-size="13" font-weight="600">9 cm</text><text x="186" y="110" fill="var(--brand)" font-size="13" font-weight="700">8 cm</text><text x="234" y="60" fill="var(--ink)" font-size="13" font-weight="600">10 cm</text></svg>',
+        '<svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with segment DE parallel to BC where AD is 6 cm, DB is 9 cm, DE is 8 cm and AE is 10 cm"><rect x="0" y="0" width="400" height="220" fill="var(--surface)" rx="8"/><polygon points="80,28 80,190 296,190" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2.2"/><line x1="80" y1="92.8" x2="166.4" y2="92.8" stroke="var(--brand)" stroke-width="2.4"/><polyline points="119,88 127,92.8 119,97.6" fill="none" stroke="var(--brand)" stroke-width="2"/><polyline points="184,185 192,190 184,195" fill="none" stroke="var(--brand)" stroke-width="2"/><text x="76" y="21" fill="var(--ink)" font-size="14" font-weight="700">A</text><text x="60" y="198" fill="var(--ink)" font-size="14" font-weight="700">B</text><text x="302" y="198" fill="var(--ink)" font-size="14" font-weight="700">C</text><text x="62" y="97" fill="var(--ink)" font-size="14" font-weight="700">D</text><text x="172" y="90" fill="var(--ink)" font-size="14" font-weight="700">E</text><text x="38" y="64" fill="var(--ink)" font-size="13" font-weight="600">6 cm</text><text x="38" y="145" fill="var(--ink)" font-size="13" font-weight="600">9 cm</text><text x="106" y="110" fill="var(--brand)" font-size="13" font-weight="700">8 cm</text><text x="130" y="58" fill="var(--ink)" font-size="13" font-weight="600">10 cm</text></svg>',
       question:
         "In triangle {{ABC}}, point {{D}} lies on {{AB}} and point {{E}} lies on {{AC}} so that {{DE}} is parallel to {{BC}}. Given {{AD = 6}} cm, {{DB = 9}} cm, {{DE = 8}} cm and {{AE = 10}} cm:\n\n(a) Explain why triangles {{ADE}} and {{ABC}} are similar.\n(b) Calculate the exact lengths {{BC}} and {{EC}}.",
       marks: 4,

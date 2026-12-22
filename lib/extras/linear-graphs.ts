@@ -3,9 +3,9 @@ import type { TopicExtras } from "../types.ts";
 export const extras: TopicExtras = {
   hook: "Legend says René Descartes invented coordinate graphs while watching a fly crawl across his tiled ceiling — turning geometry into algebra in a single afternoon!",
   didYouKnow: [
-    "Why is gradient called **m** in {{y = mx + c}}? Nobody knows for 100% certain, though many historians trace it to the French verb *monter* ('to climb') or the word *modulus* — and in the United States the exact same formula is written {{y = mx + b}}!",
+    "Why is gradient called **m** in {{y = mx + c}}? Nobody knows! You may hear that it comes from the French verb *monter* ('to climb') or from the word *modulus*, but historians have found no good evidence for either — and in the United States the exact same formula is written {{y = mx + b}}!",
     "Airline seat pricing, cargo loading, and factory scheduling all solve **linear programming** problems — giant 1,000-variable versions of Year 9 simultaneous inequality regions!",
-    "A railway engineer's timetable chart (called a *marey graph* or *stringline chart*) is literally a distance–time graph where dozens of straight lines cross whenever trains pass each other.",
+    "A railway engineer's timetable chart (called a *Marey graph* or *stringline chart*) is literally a distance–time graph where dozens of straight lines cross whenever trains pass each other.",
     "On the Fahrenheit–Celsius conversion line {{F = 1.8C + 32}}, there is one eerie temperature where both scales read the exact same number: **{{-40}}°C = {{-40}}°F**, the intersection of {{y = 1.8x + 32}} and {{y = x}}!",
   ],
   activities: [
@@ -15,7 +15,7 @@ export const extras: TopicExtras = {
       materials: ["Masking tape or chalk for axes", "Index cards with linear equations", "String or a long skipping rope"],
       steps: [
         "Tape an {{x}}-axis and {{y}}-axis on the floor with integer marks from {{-4}} to {{+4}}.",
-        "Draw an equation card (like {{y = 2x - 1}} or {{x + y = 3}}). Each person picks an integer {{x}} and stands at their calculated {{(x, y)}} spot.",
+        "Draw an equation card (like {{y = 2x - 1}} or {{x + y = 3}}). Each person picks an integer {{x}} that also gives a {{y}} between {{-4}} and {{+4}}, then stands at their calculated {{(x, y)}} spot.",
         "Stretch a single taut string past everyone — if the string bends around someone, they caught an arithmetic slip!",
         "Next, change the sign to an inequality (e.g. {{y > x}}): everyone in the wanted half-plane raises both hands while boundary standers either freeze (solid) or step off (dashed).",
       ],
@@ -92,9 +92,9 @@ export const extras: TopicExtras = {
         '<text x="150" y="204" font-size="10" text-anchor="middle" fill="var(--ink-2)">30</text>' +
         '<text x="230" y="204" font-size="10" text-anchor="middle" fill="var(--ink-2)">60</text>' +
         '<text x="310" y="204" font-size="10" text-anchor="middle" fill="var(--ink-2)">90</text>' +
-        '<text x="62" y="160" font-size="10" text-anchor="end" fill="var(--ink-2)">6</text>' +
-        '<text x="62" y="115" font-size="10" text-anchor="end" fill="var(--ink-2)">15</text>' +
-        '<text x="62" y="85" font-size="10" text-anchor="end" fill="var(--ink-2)">21</text>' +
+        '<text x="62" y="164" font-size="10" text-anchor="end" fill="var(--ink-2)">6</text>' +
+        '<text x="62" y="119" font-size="10" text-anchor="end" fill="var(--ink-2)">15</text>' +
+        '<text x="62" y="89" font-size="10" text-anchor="end" fill="var(--ink-2)">21</text>' +
         '<line x1="230" y1="85" x2="230" y2="190" stroke="var(--ink-2)" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<line x1="70" y1="115" x2="310" y2="70" stroke="var(--brand)" stroke-width="3"/>' +
         '<line x1="70" y1="160" x2="310" y2="47.5" stroke="var(--bad)" stroke-width="3"/>' +
@@ -117,6 +117,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How Descartes United Algebra & Geometry — and How Inequalities Built Modern Logistics",
     story:
-      "For nearly 2,000 years after Euclid, algebra (symbols and equations) and geometry (lines and shapes) lived in completely separate worlds. In 1637, the French philosopher-mathematician René Descartes published *La Géométrie*, showing that assigning every point in a plane a pair of numbers (x, y) turns every geometric line into an algebraic equation. Three centuries later, in 1947, American mathematician George Dantzig was challenged to schedule supplies for the US Air Force across thousands of constraints — and by intersecting linear inequality regions, he invented linear programming and the Simplex Method, which still optimises global flights, delivery routes, and power grids every single day.",
+      "For nearly 2,000 years after Euclid, algebra (symbols and equations) and geometry (lines and shapes) were mostly studied as two separate subjects. In 1637, the French philosopher-mathematician René Descartes published *La Géométrie*, showing that assigning every point in a plane a pair of numbers (x, y) turns every geometric line into an algebraic equation. Three centuries later, in 1947, American mathematician George Dantzig was challenged to schedule supplies for the US Air Force across thousands of constraints — and by intersecting linear inequality regions, he invented the Simplex Method for solving linear programming problems (Leonid Kantorovich had already studied such problems in the USSR in 1939). It still optimises global flights, delivery routes, and power grids every single day.",
   },
 };

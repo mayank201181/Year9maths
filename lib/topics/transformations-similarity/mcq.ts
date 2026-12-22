@@ -15,7 +15,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "The {{y}}-axis is a vertical mirror line at {{x = 0}}.",
-          "Reflecting across a vertical line flips the sign of {{x}} and keeps {{y}} unchanged.",
+          "Reflecting in the {{y}}-axis flips the sign of {{x}} and keeps {{y}} unchanged.",
         ],
         explanation:
           "Across the {{y}}-axis ({{x = 0}}), {{y}} stays {{4}} while {{x = 3}} reflects to {{-3}}, giving {{(-3, 4)}}. Changing the sign of {{y}} instead would reflect in the {{x}}-axis.",
@@ -30,7 +30,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "The {{x}}-axis is the horizontal mirror line {{y = 0}}.",
-          "Reflecting across a horizontal line leaves {{x}} fixed and flips the sign of {{y}}.",
+          "Reflecting in the {{x}}-axis leaves {{x}} fixed and flips the sign of {{y}}.",
         ],
         explanation:
           "Point {{(2, -5)}} sits {{5}} units below the {{x}}-axis, so its reflection sits {{5}} units above at {{(2, 5)}}. Negating {{x}} reflects across the {{y}}-axis instead.",
@@ -536,7 +536,7 @@ export const mcqPapers: Paper[] = [
           "From {{k = 3}}, {{AA' = (2, 4) = 2 * CA}}, so {{CA = (1, 2)}} and {{C = A - (1, 2)}}.",
         ],
         explanation:
-          "Since {{A'B' / AB = 6 / 2 = 3}}, the scale factor is {{3}}. Thus {{2 * CA = AA' = (2, 4)}}, giving {{CA = (1, 2)}} and centre {{C = (2 - 1, 1 - 2) = (1, -1)}}. Check on {{B}}: {{CB = (1, 4)}}, {{3 * CB = (3, 12)}}, landing on {{(4, 11)}}.",
+          "Since {{(A'B')/(AB) = 6 / 2 = 3}}, the scale factor is {{3}}. Thus {{2 * CA = AA' = (2, 4)}}, giving {{CA = (1, 2)}} and centre {{C = (2 - 1, 1 - 2) = (1, -1)}}. Check on {{B}}: {{CB = (1, 4)}}, {{3 * CB = (3, 12)}}, landing on {{(4, 11)}}.",
       },
       {
         id: "transformations-similarity-m2-q15",
@@ -597,11 +597,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Every image vector equals {{k}} times the original edge vector: {{vec(P'Q') = 4 * vec(PQ)}}.",
+          "Every image vector equals {{k}} times the original edge vector: {{P'Q' = 4 * PQ}}.",
           "Multiplying a vector by {{4}} keeps its direction (gradient) identical while multiplying its length by {{4}}.",
         ],
         explanation:
-          "Under an enlargement of scale factor {{4}}, {{vec(P'Q') = 4 * (3, 1) = (12, 4)}}, so {{P'Q'}} has the exact same gradient {{1/3}} (parallel to {{PQ}}) and is {{4}} times as long. Multiplying the gradient by {{4}} is a classic trap, and {{16}} times applies to area, not side length.",
+          "Under an enlargement of scale factor {{4}}, the vector {{P'Q' = 4 * (3, 1) = (12, 4)}}, so {{P'Q'}} has the exact same gradient {{1/3}} (parallel to {{PQ}}) and is {{4}} times as long. Multiplying the gradient by {{4}} is a classic trap, and {{16}} times applies to area, not side length.",
       },
       {
         id: "transformations-similarity-m2-q19",
@@ -1437,11 +1437,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{(0, -1)}}", "{{(0.5, -0.5)}}", "{{(-4, -5)}}", "{{(5, 4)}}"],
         answerIndex: 0,
         hints: [
-          "Since {{vec(CD') = 4 * vec(CD)}}, the step from {{D}} to {{D'}} equals {{4 - 1 = 3}} copies of {{vec(CD)}}!",
-          "{{vec(DD') = (6, 6)}}, so {{vec(CD) = (6/3, 6/3) = (2, 2)}}. Subtract {{(2, 2)}} from {{D(2, 1)}}.",
+          "Since {{CD' = 4 * CD}}, the step from {{D}} to {{D'}} equals {{4 - 1 = 3}} copies of {{CD}}!",
+          "{{DD' = (6, 6)}}, so {{CD = (6/3, 6/3) = (2, 2)}}. Subtract {{(2, 2)}} from {{D(2, 1)}}.",
         ],
         explanation:
-          "Because {{vec(DD') = 3 * vec(CD) = (6, 6)}}, we get {{vec(CD) = (2, 2)}} and centre {{C = (2 - 2, 1 - 2) = (0, -1)}} (check: {{4 * (2, 2) = (8, 8)}} from {{(0, -1)}} lands on {{(8, 7)}}). Dividing {{(6, 6)}} by {{4}} instead of {{3}} wrongly gives {{(0.5, -0.5)}}.",
+          "Because {{DD' = 3 * CD = (6, 6)}}, we get {{CD = (2, 2)}} and centre {{C = (2 - 2, 1 - 2) = (0, -1)}} (check: {{4 * (2, 2) = (8, 8)}} from {{(0, -1)}} lands on {{(8, 7)}}). Dividing {{(6, 6)}} by {{4}} instead of {{3}} wrongly gives {{(0.5, -0.5)}}.",
       },
       {
         id: "transformations-similarity-m5-q10",
@@ -1542,7 +1542,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Remember that every image vertex lies on the straight ray line starting at the centre {{C}} and passing through its original vertex.",
+          "Remember that every image vertex lies on the straight ray line starting at the centre of enlargement and passing through its original vertex.",
           "Where must all straight lines joining corresponding vertices meet?",
         ],
         explanation:
@@ -1574,10 +1574,10 @@ export const mcqPapers: Paper[] = [
         hints: [
           "First find the scale factor from horizontal segment {{PQ = 4 - 1 = 3}} and {{P'Q' = 11 - 5 = 6}}, giving {{k = 2}}.",
           "With {{k = 2}}, {{P}} is the midpoint of centre {{C}} and image {{P'}}.",
-          "Since {{vec(PP') = (4, 2)}}, step backwards by {{(-4, -2)}} from {{P(1, 3)}} to reach {{C}}.",
+          "Since {{PP' = (4, 2)}}, step backwards by {{(-4, -2)}} from {{P(1, 3)}} to reach {{C}}.",
         ],
         explanation:
-          "Since {{P'Q' / PQ = 6 / 3 = 2}}, the scale factor is {{2}}, so {{vec(CP) = vec(PP') = (4, 2)}} and {{C = (1 - 4, 3 - 2) = (-3, 1)}} (check on {{Q}}: {{2 * (7, 2) = (14, 4)}} from {{(-3, 1)}} hits {{(11, 5)}}). Choosing {{(3, 4)}} mistakenly takes the midpoint of {{P}} and {{P'}}.",
+          "Since {{(P'Q')/(PQ) = 6 / 3 = 2}}, the scale factor is {{2}}, so {{CP = PP' = (4, 2)}} and {{C = (1 - 4, 3 - 2) = (-3, 1)}} (check on {{Q}}: {{2 * (7, 2) = (14, 4)}} from {{(-3, 1)}} hits {{(11, 5)}}). Choosing {{(3, 4)}} mistakenly takes the midpoint of {{P}} and {{P'}}.",
       },
       {
         id: "transformations-similarity-m5-q18",
@@ -1625,10 +1625,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "Measure BOTH vectors starting from the centre {{C(2, -3)}}, not from the origin!",
-          "Find {{vec(CT) = (4, 8)}} and {{vec(CT') = (3, 6)}}, then divide the image vector by the object vector.",
+          "Find {{CT = (4, 8)}} and {{CT' = (3, 6)}}, then divide the image vector by the object vector.",
         ],
         explanation:
-          "From centre {{C(2, -3)}}, {{vec(CT) = (4, 8)}} and {{vec(CT') = (3, 6)}}, so {{k = 3 / 4 = 6 / 8 = 3/4}}. Dividing the raw coordinates {{5/6}} or {{3/5}} ignores the centre of enlargement, while {{4/3}} divides object by image.",
+          "From centre {{C(2, -3)}}, {{CT = (4, 8)}} and {{CT' = (3, 6)}}, so {{k = 3 / 4 = 6 / 8 = 3/4}}. Dividing the raw coordinates {{5/6}} or {{3/5}} ignores the centre of enlargement, while {{4/3}} divides object by image.",
       },
     ],
   },

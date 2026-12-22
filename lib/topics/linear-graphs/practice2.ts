@@ -113,15 +113,15 @@ export const morePapers: Paper[] = [
           "Rearranging the first line gives 6y = −4x + 18, so y = −2/3 x + 3 (gradient −2/3, y-intercept 3). Dividing the second equation by 3 gives y = −2/3 x + 5 (gradient −2/3, y-intercept 5). Both lines share the exact same gradient of −2/3, proving they are parallel; because their y-intercepts 3 and 5 differ, they are distinct lines that stay 2 units apart vertically and never intersect.",
         markScheme: [
           {
-            point: "Rearrange 4x + 6y = 18 correctly to y = −2/3 x + 3",
+            point: "Rearrange 4x + 6y = 18 correctly to y = −2/3 x + 3 (or divide by 2 to get 2x + 3y = 9)",
             keywords: ["-2/3 x + 3", "-2/3x + 3", "6y = -4x + 18"],
           },
           {
-            point: "Rearrange 3y = −2x + 15 correctly to y = −2/3 x + 5",
+            point: "Rearrange 3y = −2x + 15 correctly to y = −2/3 x + 5 (or to 2x + 3y = 15)",
             keywords: ["-2/3 x + 5", "-2/3x + 5", "y-intercept 5"],
           },
           {
-            point: "Conclude they are parallel (same gradient −2/3) and never intersect (different intercepts)",
+            point: "Conclude they are parallel (same gradient −2/3, or the same 2x + 3y) and never intersect (different intercepts, or different totals 9 and 15)",
             keywords: ["same gradient", "equal gradient", "never intersect", "never meet"],
           },
         ],
@@ -242,14 +242,14 @@ export const morePapers: Paper[] = [
           "Check whether {{(0, 0)}} lies above or below the boundary line {{y = 3x - 6}}.",
         ],
         modelAnswer:
-          "Because y has a negative coefficient, rearranging 3x − y <= 6 by adding y and subtracting 6 flips the inequality to y >= 3x − 6, which means the wanted region lies ABOVE the solid line. Checking the test point (0, 0) gives 3(0) − 0 = 0 <= 6, which is true; since (0, 0) sits above the line y = 3x − 6 (whose y-intercept is at −6), this confirms the required region is above the line rather than below.",
+          "The sign only tells you above or below once y is on its own and positive. Adding y to both sides of 3x − y ≤ 6 and subtracting 6 gives 3x − 6 ≤ y, which is the same as y ≥ 3x − 6, so the wanted region lies ABOVE the solid line. (Dividing −y ≤ 6 − 3x by −1 gives the same result, because dividing by a negative number flips the sign.) Checking the test point (0, 0) gives 3(0) − 0 = 0 ≤ 6, which is true; since (0, 0) sits above the line y = 3x − 6 (whose y-intercept is at −6), this confirms the required region is above the line rather than below.",
         markScheme: [
           {
-            point: "Rearrange correctly to y >= 3x − 6, noting the inequality sign flips because of −y",
+            point: "Rearrange correctly to y ≥ 3x − 6 (by adding y and subtracting 6, or by dividing by −1 and flipping the sign)",
             keywords: ["y >= 3x - 6", "y ≥ 3x - 6", "flips", "reverse"],
           },
           {
-            point: "Test (0, 0) in 3x − y <= 6 to obtain 0 <= 6 (true)",
+            point: "Test (0, 0) in 3x − y ≤ 6 to obtain 0 ≤ 6 (true)",
             keywords: ["0 <= 6", "0 ≤ 6", "is true"],
           },
           {
@@ -274,14 +274,14 @@ export const morePapers: Paper[] = [
           "Substitute {{(1, 2)}} into {{y > x + 1}} and notice whether the boundary line is solid or dashed.",
         ],
         modelAnswer:
-          "For x = 0, we need 1 < y <= 3, giving integers y = 2 and y = 3, i.e., (0, 2) and (0, 3). For x = 1, we need 2 < y <= 3, giving only y = 3, i.e., (1, 3). For x >= 2, x + 1 >= 3 leaves no integer y with y > 3 and y <= 3. Thus there are exactly 3 valid integer pairs: (0, 2), (0, 3), and (1, 3). The point (1, 2) gives 2 > 1 + 1 (2 > 2), which is false because it lies on the dashed strict boundary and is therefore excluded.",
+          "For x = 0, we need 1 < y ≤ 3, giving integers y = 2 and y = 3, i.e., (0, 2) and (0, 3). For x = 1, we need 2 < y ≤ 3, giving only y = 3, i.e., (1, 3). For x ≥ 2, x + 1 ≥ 3 leaves no integer y with y > 3 and y ≤ 3. Thus there are exactly 3 valid integer pairs: (0, 2), (0, 3), and (1, 3). The point (1, 2) gives 2 > 1 + 1 (2 > 2), which is false because it lies on the dashed strict boundary and is therefore excluded.",
         markScheme: [
           {
             point: "Find valid points for x = 0: (0, 2) and (0, 3)",
             keywords: ["(0, 2)", "(0, 3)", "(0,2)", "(0,3)"],
           },
           {
-            point: "Find valid point for x = 1: (1, 3), and note no solutions for x >= 2",
+            point: "Find valid point for x = 1: (1, 3), and note no solutions for x ≥ 2",
             keywords: ["(1, 3)", "(1,3)", "no integer"],
           },
           {
@@ -303,11 +303,11 @@ export const morePapers: Paper[] = [
         guideRef: "gradients-intercepts-context",
         marks: 4,
         question:
-          "A courier leaves a hub at {{10:00}}, drives steadily {{60}} km to a depot arriving at {{11:15}}, unloads for {{45}} minutes, and drives back to the hub at a constant speed of {{40}} km/h. Calculate the outbound speed, the arrival time back at the hub, and the gradient of each of the three sections of the distance–time graph.",
+          "A courier leaves a hub at 10:00, drives steadily {{60}} km to a depot arriving at 11:15, unloads for {{45}} minutes, and drives back to the hub at a constant speed of {{40}} km/h. Calculate the outbound speed, the arrival time back at the hub, and the gradient of each of the three sections of the distance–time graph.",
         hints: [
-          "Convert {{10:00}} to {{11:15}} carefully into decimal hours: {{1}} hour {{15}} minutes {{= 1.25}} hours (NOT {{1.15}}!).",
-          "During the {{45}}-minute unloading stop ({{11:15}} to {{12:00}}), the distance does not change.",
-          "Calculate return time {{= 60 / 40 = 1.5}} hours, add it to {{12:00}}, and check the SIGN of the return gradient!",
+          "Convert 10:00 to 11:15 carefully into decimal hours: {{1}} hour {{15}} minutes {{= 1.25}} hours (NOT {{1.15}}!).",
+          "During the {{45}}-minute unloading stop (11:15 to 12:00), the distance does not change.",
+          "Calculate return time {{= 60 / 40 = 1.5}} hours, add it to 12:00, and check the SIGN of the return gradient!",
         ],
         modelAnswer:
           "Stage 1 (10:00 to 11:15) lasts 1 hour 15 minutes = 1.25 hours, so the outbound speed is 60 / 1.25 = 48 km/h and the section gradient is +48 km/h. Stage 2 (11:15 to 12:00) is a horizontal stationary line with gradient 0 km/h while unloading. For Stage 3, returning 60 km at 40 km/h takes 60 / 40 = 1.5 hours (1 hour 30 minutes), so the courier arrives back at 13:30. Because distance drops from 60 km back to 0 km, the return gradient is negative: −40 km/h.",
@@ -348,18 +348,18 @@ export const morePapers: Paper[] = [
           "Explain step by step how to plot {{y = 2x - 5}} for {{x}} from {{-1}} to {{3}} using a table of values, giving at least three plotted coordinates and stating why using three points protects against mistakes.",
         hints: [
           "Substitute at least three easy {{x}}-values (such as {{-1, 0, 3}}) into {{y = 2x - 5}}.",
-          "Describe plotting the coordinates and joining them with a ruled straight line across the grid.",
+          "Describe plotting the coordinates and joining them with a ruled straight line from {{x = -1}} to {{x = 3}}.",
           "Explain how the third point checks whether your arithmetic is right.",
         ],
         modelAnswer:
-          "Choose at least three x-values in the range and substitute each into 2x − 5: x = −1 gives (−1, −7), x = 0 gives (0, −5), and x = 3 gives (3, 1) (other valid points are (1, −3) and (2, −1)). Plot these points on coordinate axes and use a ruler to draw one continuous straight line passing through all of them across the full grid. Two points always join with a straight edge even if one is wrong, so the third point acts as an error detector: if all three dots do not line up, you immediately spot an arithmetic slip.",
+          "Choose at least three x-values in the range and substitute each into 2x − 5: x = −1 gives (−1, −7), x = 0 gives (0, −5), and x = 3 gives (3, 1) (other valid points are (1, −3) and (2, −1)). Plot these points on coordinate axes and use a ruler to draw one straight line through all of them, from x = −1 to x = 3. Two points always join with a straight edge even if one is wrong, so the third point acts as an error detector: if all three dots do not line up, you immediately spot an arithmetic slip.",
         markScheme: [
           {
             point: "Compute at least three accurate coordinate pairs (e.g. (−1, −7), (0, −5), (3, 1))",
             keywords: ["(-1, -7)", "(0, -5)", "(3, 1)", "(1, -3)", "(2, -1)"],
           },
           {
-            point: "Plot points and join with a single ruled straight line extending across the grid",
+            point: "Plot the points and join them with one ruled straight line (at least from x = −1 to x = 3)",
             keywords: ["ruler", "straight line", "continuous", "grid"],
           },
           {
@@ -391,11 +391,11 @@ export const morePapers: Paper[] = [
             keywords: ["1.5x - 6", "3/2 x - 6", "3/2x - 6", "2y = 3x - 12"],
           },
           {
-            point: "Find L2's gradient 1.5 (3/2) and equation y = 1.5x + 8, confirming equal gradients hence parallel",
-            keywords: ["1.5x + 8", "3/2 x + 8", "3/2x + 8", "9 / 6"],
+            point: "Find L2's gradient, 9/6 = 1.5 (3/2), and say it equals L1's gradient, so the lines are parallel",
+            keywords: ["9 / 6","9/6","1.5x + 8","3/2 x + 8","3/2x + 8","same gradient","equal gradient","identical gradient"],
           },
           {
-            point: "Calculate the vertical distance between the lines as 8 − (−6) = 14 units",
+            point: "Find L2's y-intercept c = 8 and the vertical distance between the lines, 8 − (−6) = 14 units",
             keywords: ["14 units", "= 14", "8 - (-6)"],
           },
           {
@@ -492,10 +492,10 @@ export const morePapers: Paper[] = [
           "Test an interior point like {{(1, 1)}} to pick the strict inequality sign, then compute {{1/2 * \"base\" * \"height\"}}.",
         ],
         modelAnswer:
-          "The solid vertical and horizontal axis edges give x >= 0 and y >= 0. The slanted boundary passes through (0, 4) and (6, 0), so its gradient is (0 − 4) / (6 − 0) = −2/3 and its equation is y = −2/3 x + 4 (or 2x + 3y = 12). Testing interior point (1, 1) gives 2(1) + 3(1) = 5 < 12; since the slanted edge is dashed, the third inequality is 2x + 3y < 12 (or y < −2/3 x + 4). The right-angled triangle has base 6 and height 4, so its area is 1/2 × 6 × 4 = 12 square units.",
+          "The solid vertical and horizontal axis edges give x ≥ 0 and y ≥ 0. The slanted boundary passes through (0, 4) and (6, 0), so its gradient is (0 − 4) / (6 − 0) = −2/3 and its equation is y = −2/3 x + 4 (or 2x + 3y = 12). Testing interior point (1, 1) gives 2(1) + 3(1) = 5 < 12; since the slanted edge is dashed, the third inequality is 2x + 3y < 12 (or y < −2/3 x + 4). The right-angled triangle has base 6 and height 4, so its area is 1/2 × 6 × 4 = 12 square units.",
         markScheme: [
           {
-            point: "Write x >= 0 and y >= 0 for the two solid axis boundaries",
+            point: "Write x ≥ 0 and y ≥ 0 for the two solid axis boundaries",
             keywords: ["x >= 0", "x ≥ 0", "y >= 0", "y ≥ 0"],
           },
           {
@@ -669,7 +669,7 @@ export const morePapers: Paper[] = [
         guideRef: "gradients-intercepts-context",
         marks: 5,
         question:
-          "At {{09:00}}, Boat A is at a harbour ({{0}} km) and sails straight out at {{18}} km/h. At the exact same moment, Boat B is {{42}} km out along the same straight channel and sails back toward the harbour at {{12}} km/h. Write distance–time equations for both boats (with {{t}} in hours after {{09:00}}), find the exact time and distance from the harbour where they pass each other, and verify both equations at that point.",
+          "At 09:00, Boat A is at a harbour ({{0}} km) and sails straight out at {{18}} km/h. At the exact same moment, Boat B is {{42}} km out along the same straight channel and sails back toward the harbour at {{12}} km/h. Write distance–time equations for both boats (with {{t}} in hours after 09:00), find the exact time and distance from the harbour where they pass each other, and verify both equations at that point.",
         hints: [
           "Boat A sails away from the harbour (positive gradient), whereas Boat B returns toward the harbour (negative gradient!).",
           "Set the two expressions for distance {{d}} equal to solve for {{t}} in hours.",
@@ -700,7 +700,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing {{d = 42 + 12t}} instead of {{42 - 12t}} for the returning boat, or converting {{1.4}} hours into {{1}} hour {{40}} minutes ({{10:40}}) instead of {{1}} hour {{24}} minutes ({{10:24}}).",
+          "Writing {{d = 42 + 12t}} instead of {{42 - 12t}} for the returning boat, or converting {{1.4}} hours into {{1}} hour {{40}} minutes (10:40) instead of {{1}} hour {{24}} minutes (10:24).",
       },
     ],
   },

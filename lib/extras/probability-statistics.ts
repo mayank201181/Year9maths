@@ -5,16 +5,16 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "In **Settlers of Catan**, rolling two 6-sided dice makes **7** the most frequent sum ({{6/36 = 1/6}}), while **6** and **8** come second ({{5/36}} each)—that is why their number tokens are printed in bright red!",
     "Statistician **John Tukey** invented BOTH the **stem-and-leaf diagram** AND the **box plot** in the 1970s so scientists could inspect datasets rapidly using only pencil and paper!",
-    "In **Anscombe's Quartet**, four wildly different scatter diagrams have the **exact same** mean, spread, and line of best fit—proving why you should ALWAYS plot a scatter graph before trusting summary numbers alone.",
-    "The **Gambler's Fallacy** got its name in Monte Carlo in 1913, when a roulette wheel landed on Black **26 times in a row** and gamblers lost millions betting on Red because they thought Red was 'overdue'.",
-    "Weather apps rarely predict rain with 100% certainty: instead they run dozens of 'ensemble' simulations with tiny starting tweaks and report the **relative frequency** of rain across those runs.",
+    "In **Anscombe's Quartet**, four wildly different scatter diagrams have **almost exactly the same** mean, spread, and line of best fit—proving why you should ALWAYS plot a scatter graph before trusting summary numbers alone.",
+    "The **Gambler's Fallacy** is also called the **Monte Carlo fallacy**, after a night at the Monte Carlo casino in 1913 when a roulette wheel landed on Black **26 times in a row** and gamblers lost millions betting on Red because they thought Red was 'overdue'.",
+    "Weather apps rarely predict rain with 100% certainty: the forecasting centres behind them run dozens of 'ensemble' simulations with tiny starting tweaks, and the chance of rain is based on its **relative frequency** across those runs.",
   ],
   activities: [
     {
       title: "The Drawing-Pin / Bottle-Cap Relative Frequency Experiment",
       emoji: "📌",
       materials: [
-        "One plastic bottle cap (or coin/thumbtack)",
+        "One plastic bottle cap (or a drawing pin shaken in a cup and tipped out: it is sharp, so never throw it)",
         "Tally sheet & pen",
         "Calculator",
       ],
@@ -187,6 +187,6 @@ export const extras: TopicExtras = {
   history: {
     title: "1654: How an Interrupted Dice Game Invented Probability Theory",
     story:
-      "In the summer of 1654, French nobleman Chevalier de Méré wrote to mathematician **Blaise Pascal** with a puzzling question: if two players stop a fair game of dice early while one is ahead, how should they divide the prize pot fairly? Pascal wrote immediately to **Pierre de Fermat** in Toulouse. Over a legendary exchange of letters, Pascal and Fermat solved the 'Problem of Points' by listing every equally likely future outcome in a **sample space** and weighting each player's fair share by their exact chance of winning. From that single summer correspondence grew modern probability theory—and three centuries later, American statistician **John Tukey** completed the toolkit by creating the **stem-and-leaf plot** and **box plot** so anyone can see the shape and spread of real data at a single glance.",
+      "In the summer of 1654, the French writer and gambler Antoine Gombaud, known as the Chevalier de Méré, put a puzzling question to the mathematician **Blaise Pascal**: if two players stop a fair game of dice early while one is ahead, how should they divide the prize pot fairly? Pascal took it up in letters with **Pierre de Fermat** in Toulouse. Over a legendary exchange of letters, Pascal and Fermat solved the 'Problem of Points' by listing every equally likely future outcome in a **sample space** and weighting each player's fair share by their exact chance of winning. From that single summer correspondence grew modern probability theory—and three centuries later, American statistician **John Tukey** completed the toolkit by creating the **stem-and-leaf plot** and **box plot** so anyone can see the shape and spread of real data at a single glance.",
   },
 };

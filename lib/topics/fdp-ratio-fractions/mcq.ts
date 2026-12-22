@@ -65,7 +65,7 @@ export const mcqPapers: Paper[] = [
           "Subtract {{100x - x = 99x = 15}}, then divide top and bottom by their HCF.",
         ],
         explanation:
-          "{{100x - x = 99x = 15}}, so {{x = 15/99 = 5/33}}. A common slip is dividing by 90 instead of 99 — {{15/90 = 1/6 = 0.16̇}} only has one repeating digit.",
+          "{{100x - x = 99x = 15}}, so {{x = 15/99 = 5/33}}. A common slip is dividing by 90 instead of 99 — {{15/90 = 1/6}} = 0.16̇ only has one repeating digit.",
       },
       {
         id: "fdp-ratio-fractions-m1-q05",
@@ -334,10 +334,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Scale {{5/11}} so the denominator is 99, or divide 5 by 11 using short division.",
-          "Remember that {{ab/99 = 0.ab ab ab...}} with dots over both repeating digits.",
+          "Remember that two digits over 99 simply repeat, e.g. {{23/99 = 0.232323...}}, with dots over both repeating digits.",
         ],
         explanation:
-          "Multiply top and bottom by 9: {{5/11 = 45/99 = 0.454545... = 0.4̇5̇}}. Be careful: 0.45̇ means 0.4555… (which is {{41/90}}), not 0.4545….",
+          "Multiply top and bottom by 9: {{5/11 = 45/99 = 0.454545...}} = 0.4̇5̇. Be careful: 0.45̇ means 0.4555… (which is {{41/90}}), not 0.4545….",
       },
       {
         id: "fdp-ratio-fractions-m2-q03",
@@ -597,7 +597,7 @@ export const mcqPapers: Paper[] = [
           "Remember you can never cancel a single term across a `+` sign.",
         ],
         explanation:
-          "In {{(x + 6)/x}}, the numerator {{x + 6}} cannot be factorised to share a common factor of {{x}}, so it is already simplified. The others simplify to {{x + 3}}, {{3/x}}, and {{x - 3}} respectively.",
+          "In {{(x + 6)/x}}, the numerator {{x + 6}} cannot be factorised to share a common factor of {{x}}, so it is already simplified. The others all simplify: {{(2x + 6)/2 = x + 3}}, {{(3x)/(x^2) = 3/x}} and {{(x^2 - 9)/(x + 3) = x - 3}}.",
       },
       {
         id: "fdp-ratio-fractions-m2-q20",
@@ -649,7 +649,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{71/90}}", "{{7/10}}", "{{31/45}}", "{{71/99}}"],
         answerIndex: 3,
         hints: [
-          "Convert each recurring decimal to a fraction first: {{0.4̇ = 4/9}} and {{0.2̇7̇ = 27/99}}.",
+          "Convert each recurring decimal to a fraction first: 0.4̇ = {{4/9}} and 0.2̇7̇ = {{27/99}}.",
           "Give both fractions a common denominator of 99 before adding.",
         ],
         explanation:
@@ -859,7 +859,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "recurring-decimals",
-        question: "For which integer value of {{k}} does the fraction {{k/28}} convert to a **terminating** decimal?",
+        question: "For which of these values of {{k}} does the fraction {{k/28}} convert to a **terminating** decimal?",
         options: ["{{k = 4}}", "{{k = 21}}", "{{k = 10}}", "{{k = 18}}"],
         answerIndex: 1,
         hints: [
@@ -1275,7 +1275,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "recurring-decimals",
         question: "To convert {{x}} = `0.31̇4̇` (`0.3141414…`) into an exact fraction, which subtraction cancels the repeating decimal tail completely?",
-        options: ["{{100x - x}}", "{{1000x - x}}", "{{100x - 10x}}", "{{1000x - 10x}}"],
+        options: ["{{10x - x}}", "{{1000x - x}}", "{{100x - 10x}}", "{{1000x - 10x}}"],
         answerIndex: 3,
         hints: [
           "First multiply {{x}} by 10 to push the non-repeating 3 past the decimal point: {{10x = 3.141414...}}.",
@@ -1323,11 +1323,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{67/99}}", "{{67/90}}", "{{3/4}}", "{{2/3}}"],
         answerIndex: 3,
         hints: [
-          "Convert each recurring decimal to an exact fraction first: {{0.83̇ = (83 - 8)/90}} and {{0.16̇ = (16 - 1)/90}}.",
+          "Convert each recurring decimal to an exact fraction first: 0.83̇ = {{(83 - 8)/90}} and 0.16̇ = {{(16 - 1)/90}}.",
           "Subtract the two fractions and simplify the result fully.",
         ],
         explanation:
-          "{{0.83̇ = 75/90 = 5/6}} and {{0.16̇ = 15/90 = 1/6}}, so {{5/6 - 1/6 = 4/6 = 2/3}}. Subtracting `83 - 16 = 67` to write {{67/90}} or {{67/99}} forgets to subtract the non-repeating digits 8 and 1 when converting.",
+          "0.83̇ = {{75/90 = 5/6}} and 0.16̇ = {{15/90 = 1/6}}, so {{5/6 - 1/6 = 4/6 = 2/3}}. Subtracting `83 - 16 = 67` to write {{67/90}} or {{67/99}} forgets to subtract the non-repeating digits 8 and 1 when converting.",
       },
       {
         id: "fdp-ratio-fractions-m5-q06",
@@ -1540,7 +1540,7 @@ export const mcqPapers: Paper[] = [
           "Factorise {{x^2 - 16 = (x - 4)(x + 4)}} and cancel the shared bracket.",
         ],
         explanation:
-          "{{((x - 4)(x + 3))/((x - 4)(x + 4)) = (x + 3)/(x + 4)}}. Crossing out {{x^2}} across subtraction to get {{(x + 12)/16}} is invalid, and swapping the signs in {{(x - 4)(x + 3)}} wrongly gives {{(x - 3)/(x + 4)}}.",
+          "{{((x - 4)(x + 3))/((x - 4)(x + 4)) = (x + 3)/(x + 4)}}. Crossing out {{x^2}} across subtraction to get {{(x + 12)/16}} is invalid, and a sign slip that factorises the top as {{(x - 4)(x - 3)}} wrongly gives {{(x - 3)/(x + 4)}}.",
       },
       {
         id: "fdp-ratio-fractions-m5-q20",
@@ -1591,11 +1591,11 @@ export const mcqPapers: Paper[] = [
         options: ["{{27/100}}", "{{10/33}}", "{{3/10}}", "{{1/3}}"],
         answerIndex: 1,
         hints: [
-          "Convert each recurring decimal to an exact fraction before multiplying: {{0.6̇ = 2/3}} and {{0.4̇5̇ = 45/99}}.",
+          "Convert each recurring decimal to an exact fraction before multiplying: 0.6̇ = {{2/3}} and 0.4̇5̇ = {{45/99}}.",
           "Simplify {{45/99}} to {{5/11}}, then multiply {{2/3 * 5/11}}.",
         ],
         explanation:
-          "{{0.6̇ = 2/3}} and {{0.4̇5̇ = 45/99 = 5/11}}, so the exact product is {{(2/3) * (5/11) = 10/33}}. Truncating to `0.6 × 0.45` wrongly gives the terminating fraction {{27/100}}.",
+          "0.6̇ = {{2/3}} and 0.4̇5̇ = {{45/99 = 5/11}}, so the exact product is {{(2/3) * (5/11) = 10/33}}. Truncating to `0.6 × 0.45` wrongly gives the terminating fraction {{27/100}}.",
       },
       {
         id: "fdp-ratio-fractions-m6-q03",
@@ -1621,18 +1621,18 @@ export const mcqPapers: Paper[] = [
         options: ["{{1/990}}", "{{1/99}}", "0", "{{1/900}}"],
         answerIndex: 0,
         hints: [
-          "Convert both carefully: {{0.45̇ = (45 - 4)/90 = 41/90}} while {{0.4̇5̇ = 45/99 = 5/11}}.",
+          "Convert both carefully: 0.45̇ = {{(45 - 4)/90 = 41/90}} while 0.4̇5̇ = {{45/99 = 5/11}}.",
           "Subtract using the common denominator 990: {{451/990 - 450/990}}.",
         ],
         explanation:
-          "{{0.45̇ = 41/90 = 451/990}} and {{0.4̇5̇ = 5/11 = 450/990}}, so the exact difference is **{{1/990}}** (`0.0010101…`). Answering 0 falls into the classic dot-notation trap of treating 0.45̇ and 0.4̇5̇ as identical.",
+          "0.45̇ = {{41/90 = 451/990}} and 0.4̇5̇ = {{5/11 = 450/990}}, so the exact difference is **{{1/990}}** (`0.0010101…`). Answering 0 falls into the classic dot-notation trap of treating 0.45̇ and 0.4̇5̇ as identical.",
       },
       {
         id: "fdp-ratio-fractions-m6-q05",
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "recurring-decimals",
-        question: "What is the **12th digit** after the decimal point of `0.27̇3̇5̇` (`0.2735735735…`)?",
+        question: "What is the **12th digit** after the decimal point of `0.27̇35̇` (`0.2735735735…`)?",
         options: ["2", "7", "3", "5"],
         answerIndex: 2,
         hints: [

@@ -180,7 +180,7 @@ export const drills: Drill[] = [
         const [nx, ny] = turn === "90cw" ? [y, -x] : turn === "90acw" ? [-y, x] : [-x, -y];
         const rule = turn === "90cw" ? "(x, y) -> (y, -x)" : turn === "90acw" ? "(x, y) -> (-y, x)" : "(x, y) -> (-x, -y)";
         return {
-          prompt: `Rotate the point {{(${x}, ${y})}} by {{${label}}} about the origin {{(0, 0)}}. Write the image coordinates.`,
+          prompt: `Rotate the point {{(${x}, ${y})}} by ${label} about the origin {{(0, 0)}}. Write the image coordinates.`,
           answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
           hint: `Use the origin rotation rule {{${rule}}}.`,
           traps:
@@ -222,13 +222,13 @@ export const drills: Drill[] = [
       const nx = cx + rdx;
       const ny = cy + rdy;
       return {
-        prompt: `Rotate the point {{(${px}, ${py})}} by {{${label}}} about the centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
+        prompt: `Rotate the point {{(${px}, ${py})}} by ${label} about the centre {{C(${cx}, ${cy})}}. Write the image coordinates.`,
         answer: { type: "list", values: [nx, ny], ordered: true, display: fmtPt(nx, ny) },
         hint: `Find vector CP = (${dx}, ${dy}), rotate that vector by ${label}, then add back onto C(${cx}, ${cy}).`,
         traps: [{ spec: { type: "list", values: [rdx, rdy], ordered: true }, feedback: `Don't stop at the rotated vector — add it back onto centre C(${cx}, ${cy})!` }],
         solution: [
           `Vector from {{C(${cx}, ${cy})}} to {{(${px}, ${py})}} is {{(${dx}, ${dy})}}.`,
-          `Rotate {{(${dx}, ${dy})}} by {{${label}}} to get {{(${rdx}, ${rdy})}}.`,
+          `Rotate {{(${dx}, ${dy})}} by ${label} to get {{(${rdx}, ${rdy})}}.`,
           `Add to {{C(${cx}, ${cy})}}: {{(${nx}, ${ny})}}.`,
         ],
       };

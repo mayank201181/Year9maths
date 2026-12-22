@@ -53,7 +53,7 @@ const SVG_PENT_HEX =
   '<polygon points="195,75 264.3,35 333.6,75 333.6,155 264.3,195 195,155" fill="var(--good-soft)" opacity="0.65" stroke="var(--good)" stroke-width="2.6"/>' +
   '<line x1="195" y1="75" x2="195" y2="155" stroke="var(--ink)" stroke-width="2.8"/>' +
   '<path d="M 195,75 L 164.6,65.1 A 32,32 0 0 1 222.7,59 Z" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="2"/>' +
-  '<text x="193" y="45" font-size="13" font-weight="800" text-anchor="middle" fill="var(--bad)">x</text>' +
+  '<text x="194" y="64" font-size="13" font-weight="800" text-anchor="middle" fill="var(--bad)">x</text>' +
   '<text x="132" y="119" font-size="11.5" font-weight="800" text-anchor="middle" fill="var(--brand)">Regular</text>' +
   '<text x="132" y="134" font-size="11.5" font-weight="800" text-anchor="middle" fill="var(--brand)">Pentagon</text>' +
   '<text x="264" y="119" font-size="11.5" font-weight="800" text-anchor="middle" fill="var(--good)">Regular</text>' +

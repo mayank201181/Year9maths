@@ -118,7 +118,7 @@ export const drills: Drill[] = [
       const a = rng.int(1, 8);
       const b = rng.int(0, 9);
       let c = rng.int(1, 9);
-      if (b === c) c = (c % 9) + 1;
+      while (c === b || c === a) c = (c % 9) + 1; // c = a makes the first digit recur too: 0.17171… is 0.17 recurring
       const rawN = 100 * a + 10 * b + c - a;
       const g = gcd(rawN, 990);
       const n = rawN / g;

@@ -404,7 +404,7 @@ export const morePapers: Paper[] = [
         question:
           "Horizontal parallel lines {{AB}} (top) and {{CD}} (bottom) are joined by a bent rod {{P → E → Q}}, with {{P}} on {{AB}}, {{Q}} on {{CD}}, and {{E}} to the right of {{P}} and {{Q}}. Given acute angle {{∠BPE = 37°}} and reflex angle {{∠PEQ = 264°}}, explain how a helper parallel line through {{E}} finds the acute angle {{∠DQE}}.",
         hints: [
-          "First use angles around point {{E}} ({{360°}}) to find the acute interior bend angle {{∠PEQ}}.",
+          "First use angles around point {{E}} ({{360°}}) to find the obtuse interior bend angle {{∠PEQ}}.",
           "Draw a helper line through {{E}} parallel to both {{AB}} and {{CD}} to split that interior bend into two alternate angles.",
           "Subtract {{37°}} from the interior bend angle to get {{∠DQE}}.",
         ],
@@ -671,7 +671,7 @@ export const morePapers: Paper[] = [
             keywords: ["72", "108"],
           },
           {
-            point: "Explain that each clockwise corner adds one exterior angle (72°) to the bearing",
+            point: "Add one exterior angle (72°) to the bearing at each clockwise corner (seen in the working, or implied by correct bearings)",
             keywords: ["exterior angle", "+ 72", "turns clockwise"],
           },
           {

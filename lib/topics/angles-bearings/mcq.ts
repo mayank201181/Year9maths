@@ -534,7 +534,7 @@ export const mcqPapers: Paper[] = [
           "Use {{4e + e = 180°}} to find {{e}}, then compute {{n = 360° / e}}.",
         ],
         explanation:
-          "{{5e = 180°}} gives {{e = 36°}}, so {{n = 360° / 36° = 10}} sides (check: interior {{= 144° = 4 * 36°}} ✓).",
+          "With exterior angle {{e}} and interior angle {{4e}}, {{4e + e = 180°}} gives {{e = 36°}}, so {{n = 360° / 36° = 10}} sides (check: interior {{= 144° = 4 * 36°}} ✓).",
       },
       {
         id: "angles-bearings-m2-q15",
@@ -1159,7 +1159,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Compare {{284°}} with the four cardinal bearings: {{N = 000° / 360°}}, {{E = 090°}}, {{S = 180°}}, {{W = 270°}}.",
+          "Compare {{284°}} with the four cardinal bearings: {{N = 000°}} (or {{360°}}), {{E = 090°}}, {{S = 180°}}, {{W = 270°}}.",
           "{{284°}} is {{14°}} clockwise past due West ({{270°}}).",
         ],
         explanation:
@@ -1501,7 +1501,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "three-figure-bearings",
-        question: "A ship's compass needle points exactly halfway between **South** ({{180°}}) and **South-West** ({{225°}}). What is this direction as a bearing?",
+        question: "A ship is heading exactly halfway between **South** ({{180°}}) and **South-West** ({{225°}}). What is this direction as a bearing?",
         options: ["202.5°", "195°", "207.5°", "212.5°"],
         answerIndex: 0,
         hints: [

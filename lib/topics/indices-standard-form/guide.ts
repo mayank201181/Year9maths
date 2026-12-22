@@ -23,7 +23,7 @@ export const guide: TopicGuide = {
           "{{2^3 * 2^4 = (2*2*2) * (2*2*2*2)}} has {{3 + 4 = 7}} factors of 2, giving {{2^7}}. By contrast, {{(2^3)^4 = 2^3 * 2^3 * 2^3 * 2^3}} is 4 groups of 3 factors — {{3 * 4 = 12}} factors of 2, giving {{2^12}}. And {{(3x^2)^4 = 3x^2 * 3x^2 * 3x^2 * 3x^2 = 3^4 * x^8 = 81x^8}} — the outside power hits the **coefficient too**!",
       },
       body:
-        "An index (or exponent) counts how many times a **base** is multiplied by itself. Every index law is simply a shortcut for counting factors — provided the **bases match**.\n\n" +
+        "An index (or exponent) counts how many times a **base** is multiplied by itself. Every index law is simply a shortcut for counting factors. To add or subtract indices, the **bases must match**.\n\n" +
         "### The Four Essential Laws\n" +
         "| Rule | Formula | Example | Watch Out! |\n" +
         "|---|---|---|---|\n" +
@@ -97,7 +97,7 @@ export const guide: TopicGuide = {
       whyItWorks:
         "For positive integers {{m}} and {{n}}, {{a^m}} means a product of {{m}} copies of {{a}}. Multiplying two such products lays {{m}} copies next to {{n}} copies ({{m + n}} total). Dividing cancels {{n}} copies from {{m}} copies ({{m - n}} left). Taking {{n}} copies of a group of {{m}} gives an {{m * n}} grid of factors.",
       keyPoints: [
-        "Index laws ONLY combine powers that have the **exact same base** — never combine {{2^3 * 3^4}} into {{6^7}}!",
+        "You can ONLY add or subtract indices when the powers have the **exact same base** — never combine {{2^3 * 3^4}} into {{6^7}}!",
         "When multiplying or dividing terms with numbers, **multiply/divide the coefficients normally**, while adding/subtracting the indices.",
         "A variable with no visible index has index **1** ({{x = x^1}}).",
         "In {{(kx^m)^n}}, raise the coefficient {{k}} to the power {{n}} as well: {{k^n x^(mn)}}.",
@@ -164,10 +164,10 @@ export const guide: TopicGuide = {
         '<rect x="308" y="38" width="236" height="198" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>' +
         '<text x="426" y="57" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Change of Base Toolkit</text>' +
         '<rect x="322" y="70" width="208" height="44" rx="8" fill="var(--surface)" stroke="var(--brand)" stroke-width="1.2"/>' +
-        '<text x="426" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">4 = 2²   ·   8 = 2³   ·   16 = 2⁴</text>' +
+        '<text x="426" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">4 = 2²,  8 = 2³,  16 = 2⁴</text>' +
         '<text x="426" y="105" text-anchor="middle" font-size="11" fill="var(--brand)">e.g.  8⁴ = (2³)⁴ = 2¹²</text>' +
         '<rect x="322" y="124" width="208" height="44" rx="8" fill="var(--surface)" stroke="var(--good)" stroke-width="1.2"/>' +
-        '<text x="426" y="142" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">9 = 3²   ·   27 = 3³   ·   81 = 3⁴</text>' +
+        '<text x="426" y="142" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">9 = 3²,  27 = 3³,  81 = 3⁴</text>' +
         '<text x="426" y="159" text-anchor="middle" font-size="11" fill="var(--good)">e.g.  1/27 = 3⁻³</text>' +
         '<rect x="322" y="178" width="208" height="44" rx="8" fill="var(--brand-soft)" stroke="var(--bad)" stroke-width="1.2"/>' +
         '<text x="426" y="196" text-anchor="middle" font-size="11" font-weight="800" fill="var(--bad)">Reciprocal Fraction Rule</text>' +
@@ -265,8 +265,8 @@ export const guide: TopicGuide = {
         '<rect x="16" y="106" width="254" height="130" rx="10" fill="var(--surface-2)" stroke="var(--good)" stroke-width="1.5"/>' +
         '<text x="143" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="var(--good)">LARGE NUMBER (n &gt; 0)</text>' +
         '<text x="143" y="156" text-anchor="middle" font-size="16" font-weight="800" fill="var(--ink)">4 7 0 0 0 0 .</text>' +
-        '<path d="M 192 162 Q 140 184 94 162" fill="none" stroke="var(--good)" stroke-width="2"/>' +
-        '<polygon points="92,161 102,160 99,169" fill="var(--good)"/>' +
+        '<path d="M 185 162 Q 149 184 113 162" fill="none" stroke="var(--good)" stroke-width="2"/>' +
+        '<polygon points="111,161 121,160 118,169" fill="var(--good)"/>' +
         '<text x="143" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">5 places left</text>' +
         '<text x="143" y="218" text-anchor="middle" font-size="15" font-weight="800" fill="var(--brand)">= 4.7 × 10⁵</text>' +
         '<rect x="290" y="106" width="254" height="130" rx="10" fill="var(--surface-2)" stroke="var(--bad)" stroke-width="1.5"/>' +
@@ -277,7 +277,7 @@ export const guide: TopicGuide = {
         '<text x="417" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">4 places right (4 leading 0s)</text>' +
         '<text x="417" y="218" text-anchor="middle" font-size="15" font-weight="800" fill="var(--brand)">= 4.7 × 10⁻⁴</text>' +
         '</svg>',
-      diagramCaption: "Count decimal-point jumps, never just trailing zeros — 470,000 has 4 zeros, NOT 5, yet its exponent is 10⁵!",
+      diagramCaption: "Count decimal-point jumps, never just trailing zeros — 470,000 has 4 zeros, NOT 5, yet its exponent is 5 ({{10^5}})!",
       workedExamples: [
         {
           title: "Converting Large & Small Numbers to Standard Form",
@@ -373,7 +373,7 @@ export const guide: TopicGuide = {
         '<text x="280" y="201" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">3.2 × 10⁵  +  4 × 10⁴   =   3.2 × 10⁵  +  0.4 × 10⁵   =   3.6 × 10⁵</text>' +
         '<text x="280" y="224" text-anchor="middle" font-size="11" fill="var(--ink-2)">Think of 10⁵ as a unit ("like terms"): 3.2 units + 0.4 units = 3.6 units!</text>' +
         '</svg>',
-      diagramCaption: "Whenever A moves out of [1, 10), rewrite A itself in standard form and combine the powers of 10 — you will never shift the wrong way.",
+      diagramCaption: "Whenever A breaks the rule {{1 <= A < 10}}, rewrite A itself in standard form and combine the powers of 10 — you will never shift the wrong way.",
       workedExamples: [
         {
           title: "Multiplying & Adjusting into Standard Form",
@@ -433,7 +433,7 @@ export const guide: TopicGuide = {
       { front: "Simplify {{(3x^2)^3}}.", back: "{{27x^6}} — remember to cube the coefficient 3 as well ({{3^3 = 27}})!" },
       { front: "What does {{a^0}} equal (for {{a != 0}})?", back: "**1** (NOT 0!) — because {{a^n / a^n = a^0 = 1}}." },
       { front: "What is the difference between {{5x^0}} and {{(5x)^0}}?", back: "{{5x^0 = 5 * 1 = 5}}, whereas {{(5x)^0 = 1}}." },
-      { front: "What does a negative index {{a^(-n)}} mean?", back: "The **reciprocal** {{1/(a^n)}} — never a negative number!" },
+      { front: "What does a negative index {{a^(-n)}} mean?", back: "The **reciprocal** {{1/(a^n)}} — the minus sign in the index does not make the answer negative!" },
       { front: "Evaluate {{(2/3)^(-2)}}.", back: "Flip the fraction and square: {{(3/2)^2 = 9/4}}." },
       { front: "How do you write {{8^4}} as a power of 2?", back: "Replace 8 with {{2^3}}: {{(2^3)^4 = 2^12}}." },
       { front: "What are the two conditions for {{A * 10^n}} to be in valid standard form?", back: "{{1 <= A < 10}} AND {{n}} is an integer." },
@@ -525,7 +525,7 @@ export const guide: TopicGuide = {
       { name: "Negative Index", formula: "{{a^(-n) = 1/(a^n)}}", note: "Reciprocal with positive exponent." },
       { name: "Negative Power of a Fraction", formula: "{{(a/b)^(-n) = (b/a)^n}}", note: "Flip the fraction, then apply the positive power." },
       { name: "Standard Form Definition", formula: "{{A * 10^n}}", note: "Requires 1 ≤ A < 10 and integer n." },
-      { name: "Standard Form Multiplication", formula: "{{(A * 10^m)(B * 10^n) = (AB) * 10^(m+n)}}", note: "Adjust A back into [1, 10) at the end." },
+      { name: "Standard Form Multiplication", formula: "{{(A * 10^m)(B * 10^n) = (AB) * 10^(m+n)}}", note: "Adjust at the end so that 1 ≤ A < 10." },
       { name: "Standard Form Division", formula: "{{(A * 10^m) / (B * 10^n) = (A/B) * 10^(m-n)}}", note: "Watch double negatives in m − n and adjust A." },
     ],
   },

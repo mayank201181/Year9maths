@@ -433,12 +433,12 @@ export const morePapers: Paper[] = [
             keywords: ["300", "same"],
           },
           {
-            point: "Find the combined multiplier 0.85 × 1.20 = 1.02 (net 2% increase)",
-            keywords: ["1.02", "2%"],
+            point: "Write both orders for any price P: P × 0.85 × 1.20 and P × 1.20 × 0.85 (each is 1.02P)",
+            keywords: ["1.02","p × 0.85","p x 0.85","p × 1.2","p x 1.2","0.85p","1.2p"],
           },
           {
-            point: "Prove algebraically that P × 0.85 × 1.20 = P × 1.20 × 0.85 because multiplication is commutative, so order makes no difference",
-            keywords: ["commutat", "order makes no difference", "order does not matter", "either order"],
+            point: "Explain that these are equal because numbers can be multiplied in any order (multiplication is commutative), so Leo is wrong",
+            keywords: ["commutat","any order","either order","order makes no difference","order does not matter"],
           },
         ],
         commonError:
@@ -548,7 +548,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "recurring-decimals",
         question:
-          "**Prove algebraically** that `0.1̇8̇ + 0.23̇ = {{137/330}}`, showing every conversion and simplification step.",
+          "**Prove algebraically** that `0.1̇8̇ + 0.23̇` = {{137/330}}, showing every conversion and simplification step.",
         marks: 4,
         hints: [
           "Convert `0.1̇8̇` (`0.181818…`) first using {{100x - x = 99x}} and simplify to denominator 11.",

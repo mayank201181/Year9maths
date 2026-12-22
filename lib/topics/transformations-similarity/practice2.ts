@@ -136,7 +136,7 @@ export const morePapers: Paper[] = [
         question:
           "Triangle {{ABC}} has vertices {{A(2, 1)}}, {{B(6, 1)}}, and {{C(6, 7)}}. It is enlarged by fractional scale factor {{1/2}} from centre {{E(-2, -3)}}. Show the vector-ray method clearly and calculate all three image vertices {{A'}}, {{B'}}, and {{C'}}.",
         hints: [
-          "Find each vector starting from centre {{E(-2, -3)}}: e.g. {{vec(EA) = (2 - (-2), 1 - (-3)) = (4, 4)}}.",
+          "Find each vector starting from centre {{E(-2, -3)}}: e.g. {{EA = (2 - (-2), 1 - (-3)) = (4, 4)}}.",
           "Multiply every vector by {{1/2}} (halve both components) to get {{(2, 2)}}, {{(4, 2)}}, and {{(4, 5)}}.",
           "Add each halved vector back onto centre {{E(-2, -3)}} (not onto {{A}}, {{B}}, or {{C}}!).",
         ],
@@ -173,7 +173,7 @@ export const morePapers: Paper[] = [
           "Triangle {{R}} has vertices {{(2, 1)}}, {{(4, 1)}}, and {{(2, 2)}}. Triangle {{S}} has vertices {{(5, 4)}}, {{(13, 4)}}, and {{(5, 8)}}. Describe fully the single transformation that maps {{R}} onto {{S}}, showing how you determine both the scale factor and the centre.",
         hints: [
           "Compare the horizontal base of {{R}} ({{4 - 2 = 2}}) with the base of {{S}} ({{13 - 5 = 8}}) to find the scale factor.",
-          "Use ray lines through {{(2, 1) -> (5, 4)}} (line {{y = x - 1}}) and {{(2, 2) -> (5, 8)}} (line {{y = 2x - 2}}) — or use {{(k - 1) * vec(CR) = vec(RR')}} with {{k = 4}}!",
+          "Use ray lines through {{(2, 1) -> (5, 4)}} (line {{y = x - 1}}) and {{(2, 2) -> (5, 8)}} (line {{y = 2x - 2}}) — or use {{(k - 1) * CR = RR'}} with {{k = 4}}!",
         ],
         modelAnswer:
           "The base increases from 2 to 8 (and height from 1 to 4), so this is an enlargement with scale factor 8 ÷ 2 = 4. Using k = 4 on (2, 1) → (5, 4), 3 × CR = (3, 3), so CR = (1, 1) and the centre is (2 − 1, 1 − 1) = (1, 0), where rays y = x − 1 and y = 2x − 2 intersect. Full description: enlargement, scale factor 4, centre (1, 0).",
@@ -214,7 +214,7 @@ export const morePapers: Paper[] = [
             keywords: ["angle b = 75", "b = 75", "180 - 45 - 60", "angle sum"],
           },
           {
-            point: "Shows two pairs of equal angles and the equal corresponding included side AB = PQ = 10 cm",
+            point: "Shows two pairs of equal angles and that the 10 cm sides correspond (AB = PQ, e.g. both lie between the 45° and 75° angles)",
             keywords: ["included side", "corresponding", "ab = pq", "between"],
           },
           {
@@ -242,11 +242,11 @@ export const morePapers: Paper[] = [
           "The real flowerbed is an enlargement of the scale model, keeping all angles equal and scaling every side by the same ratio: 450 cm ÷ 6 cm = 75 (or 0.75 m per cm). The remaining real sides are 8 × 0.75 = 6 m and 9 × 0.75 = 6.75 m. The real perimeter is 4.5 + 6 + 6.75 = 17.25 m.",
         markScheme: [
           {
-            point: "Justifies similarity (scale model is an enlargement) and finds scale factor 75 (or 0.75 m/cm)",
-            keywords: ["75", "0.75"],
+            point: "Explains why the triangles are similar: a scale model is an enlargement, so matching angles are equal and all sides are in the same ratio",
+            keywords: ["enlargement","same ratio","equal angles","angles equal","angles are equal"],
           },
           {
-            point: "Calculates the real side corresponding to 8 cm as 6 m",
+            point: "Uses the scale factor 75 (or 0.75 m per cm) to find that the side matching 8 cm is 6 m",
             keywords: ["6 m", "600 cm", "6 metres"],
           },
           {
@@ -278,7 +278,7 @@ export const morePapers: Paper[] = [
           "Angle A is common to both triangles, and since DE is parallel to BC, angle ADE = angle ABC and angle AED = angle ACB as corresponding angles, proving triangles ADE and ABC are similar by AAA. The full side AB = 9 + 6 = 15 cm, so the scale factor is 15/9 = 5/3. Thus BC = 12 × (5/3) = 20 cm, and full side AC = 10.5 × (5/3) = 17.5 cm, giving lower segment EC = 17.5 − 10.5 = 7 cm.",
         markScheme: [
           {
-            point: "Proves △ADE and △ABC are similar using shared angle A and corresponding angles on parallel lines (AAA)",
+            point: "Shows △ADE and △ABC are similar with at least two pairs of equal angles and reasons (corresponding angles on the parallel lines; shared angle A)",
             keywords: ["corresponding angles", "aaa"],
           },
           {
@@ -311,14 +311,14 @@ export const morePapers: Paper[] = [
           "Solve {{k^2 = 9}} for {{k}}, then multiply {{8 m}} and {{5 m}} by {{k}}.",
         ],
         modelAnswer:
-          "The area increases by a factor of 360 ÷ 40 = 9. Because enlarging a rectangle by linear scale factor k multiplies BOTH the length and the width by k, the area multiplies by k × k = k^2 rather than k. Solving k^2 = 9 gives linear scale factor k = 3. Therefore the enlarged lawn measures 8 × 3 = 24 m by 5 × 3 = 15 m (check: 24 × 15 = 360 m^2).",
+          "The area increases by a factor of 360 ÷ 40 = 9. Because enlarging a rectangle by linear scale factor k multiplies BOTH the length and the width by k, the area multiplies by k × k = k² rather than k. Solving k² = 9 gives linear scale factor k = 3. Therefore the enlarged lawn measures 8 × 3 = 24 m by 5 × 3 = 15 m (check: 24 × 15 = 360 m²).",
         markScheme: [
           {
             point: "Calculates the area scale factor as 360 ÷ 40 = 9",
             keywords: ["360 / 40", "360 ÷ 40", "factor of 9", "= 9"],
           },
           {
-            point: "Explains both length and width scale by k, so area scales by k^2",
+            point: "Explains both length and width scale by k, so area scales by k²",
             keywords: ["k^2", "squared", "both the length and the width", "both dimensions"],
           },
           {
@@ -483,8 +483,8 @@ export const morePapers: Paper[] = [
           "An enlargement maps {{A(3, 5)}} onto {{A'(7, 9)}} and {{B(3, 2)}} onto {{B'(7, 0)}}. Show full working to find the scale factor and the coordinates of the centre of enlargement, and verify your centre on vertex {{B}}.",
         hints: [
           "Compare vertical segment {{AB}} (from {{y = 2}} to {{y = 5}}, length {{3}}) with image {{A'B'}} (from {{y = 0}} to {{y = 9}}, length {{9}}) to find {{k}}.",
-          "With {{k = 3}}, {{vec(AA') = 2 * vec(CA)}} (or intersect ray {{AA'}}: {{y = x + 2}} with ray {{BB'}}: {{y = -0.5x + 3.5}}).",
-          "Check your centre {{C}} by computing {{3 * vec(CB)}} and adding it to {{C}} to see if it lands on {{B'(7, 0)}}.",
+          "With {{k = 3}}, {{AA' = 2 * CA}} (or intersect ray {{AA'}}: {{y = x + 2}} with ray {{BB'}}: {{y = -0.5x + 3.5}}).",
+          "Check your centre {{C}} by computing {{3 * CB}} and adding it to {{C}} to see if it lands on {{B'(7, 0)}}.",
         ],
         modelAnswer:
           "Vertical length AB = 5 − 2 = 3 and image length A'B' = 9 − 0 = 9 (same vertical orientation), so scale factor k = 9 / 3 = 3. Since AA' = (4, 4) equals (3 − 1) × CA = 2 × CA, vector CA = (2, 2), giving centre C = (3 − 2, 5 − 2) = (1, 3). Verification on B(3, 2): vector CB = (3 − 1, 2 − 3) = (2, −1); multiplying by 3 gives (6, −3); adding to (1, 3) lands at (1 + 6, 3 − 3) = (7, 0) = B'.",
@@ -526,7 +526,7 @@ export const morePapers: Paper[] = [
           "Angle AEB = angle CED (vertically opposite), and angle BAE = angle DCE and angle ABE = angle CDE (alternate angles on parallel lines AB and DC), proving triangle ABE is similar to triangle CDE by AAA. Scale factor from ABE to CDE is 15/9 = 5/3. Matching sides along each diagonal gives EC = 6 × (5/3) = 10 cm, and BE = 12.5 ÷ (5/3) = 12.5 × (3/5) = 7.5 cm.",
         markScheme: [
           {
-            point: "Justifies similarity via vertically opposite angles at E and alternate angles on parallel lines (AAA)",
+            point: "Justifies similarity with at least two pairs of equal angles and reasons (alternate angles on the parallel lines; vertically opposite angles at E)",
             keywords: ["vertically opposite", "alternate", "aaa"],
           },
           {
@@ -554,12 +554,12 @@ export const morePapers: Paper[] = [
         question:
           "Point {{P(5, 4)}} is rotated {{90°}} clockwise about the centre {{C(1, 2)}} to give {{P'}}. Then {{P'}} is reflected in the line {{y = x}} to give {{P''}}. Show full working to find {{P'}} and {{P''}}, and explain why {{P''}} sits at the exact same distance from the origin {{(0, 0)}} as {{P'}}.",
         hints: [
-          "Find vector {{vec(CP) = (5 - 1, 4 - 2) = (4, 2)}}, rotate {{90°}} clockwise using {{(dx, dy) -> (dy, -dx)}}, then add back onto {{C(1, 2)}}.",
+          "Find vector {{CP = (5 - 1, 4 - 2) = (4, 2)}}, rotate {{90°}} clockwise using {{(dx, dy) -> (dy, -dx)}}, then add back onto {{C(1, 2)}}.",
           "Reflect {{P'}} across {{y = x}} by swapping its coordinates without changing signs.",
           "Compare distances from {{(0, 0)}} using Pythagoras ({{sqrt(x^2 + y^2)}}) — or note that {{(0, 0)}} lies on mirror line {{y = x}}!",
         ],
         modelAnswer:
-          "Vector CP = (5 − 1, 4 − 2) = (4, 2). Rotating 90° clockwise gives (2, −4). Adding back onto C(1, 2) lands at P'(3, −2). Reflecting P'(3, −2) in y = x swaps the coordinates to give P''(−2, 3). Both points sit at the same distance from the origin because sqrt(3^2 + (−2)^2) = sqrt((−2)^2 + 3^2) = sqrt(13) — equivalently, y = x passes through (0, 0) and reflections preserve distance.",
+          "Vector CP = (5 − 1, 4 − 2) = (4, 2). Rotating 90° clockwise gives (2, −4). Adding back onto C(1, 2) lands at P'(3, −2). Reflecting P'(3, −2) in y = x swaps the coordinates to give P''(−2, 3). Both points sit at the same distance from the origin because {{sqrt(3^2 + (-2)^2) = sqrt((-2)^2 + 3^2) = sqrt(13)}} — equivalently, y = x passes through (0, 0) and reflections preserve distance.",
         markScheme: [
           {
             point: "Finds vector CP = (4, 2) and rotates 90° clockwise to (2, −4)",
@@ -574,7 +574,7 @@ export const morePapers: Paper[] = [
             keywords: ["(-2, 3)", "(-2,3)"],
           },
           {
-            point: "Proves equal distance from (0, 0): both equal sqrt(13) (or mirror y = x passes through origin and preserves distance)",
+            point: "Proves equal distance from (0, 0): both equal {{sqrt(13)}} (or mirror y = x passes through origin and preserves distance)",
             keywords: ["sqrt(13)", "preserves distance", "preserve distance", "passes through (0, 0)", "9 + 4 = 13"],
           },
         ],
@@ -626,9 +626,9 @@ export const morePapers: Paper[] = [
         question:
           "A {{90°}} anticlockwise rotation maps {{A(6, 2)}} onto {{A'(1, 5)}} and {{B(4, 2)}} onto {{B'(1, 3)}}. Set up simultaneous equations for the centre of rotation {{C(a, b)}}, solve them to find {{C}}, and verify your centre on vertex {{B}}.",
         hints: [
-          "From centre {{C(a, b)}}, vector {{vec(CA) = (6 - a, 2 - b)}} rotates {{90°}} anticlockwise to {{(b - 2, 6 - a)}}.",
+          "From centre {{C(a, b)}}, vector {{CA = (6 - a, 2 - b)}} rotates {{90°}} anticlockwise to {{(b - 2, 6 - a)}}.",
           "Add {{(b - 2, 6 - a)}} back onto {{(a, b)}} and equate to {{A'(1, 5)}}: {{a + b - 2 = 1}} and {{b + 6 - a = 5}}.",
-          "Solve {{a + b = 3}} and {{a - b = 1}}, then rotate {{vec(CB)}} by {{90°}} anticlockwise to verify {{B'(1, 3)}}.",
+          "Solve {{a + b = 3}} and {{a - b = 1}}, then rotate {{CB}} by {{90°}} anticlockwise to verify {{B'(1, 3)}}.",
         ],
         modelAnswer:
           "Let centre C = (a, b). Vector CA = (6 − a, 2 − b) rotates 90° anticlockwise to (b − 2, 6 − a). Adding back onto (a, b) must equal A'(1, 5), giving a + b − 2 = 1 and b + 6 − a = 5, which simplify to a + b = 3 and a − b = 1. Adding the equations gives 2a = 4, so a = 2 and b = 1, giving centre C(2, 1). Verification on B(4, 2): vector CB = (2, 1) rotates 90° anticlockwise to (−1, 2), and (2 − 1, 1 + 2) = (1, 3) = B'.",

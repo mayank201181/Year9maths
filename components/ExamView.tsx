@@ -72,7 +72,7 @@ const TIPS = [
   {
     "icon": "📏",
     "title": "Check units, bounds & calculator mode",
-    "text": "Check your calculator is in DEG mode for trigonometry, convert cm²↔m² by 100² (not 100), and leave 3-figure bearings with a leading zero."
+    "text": "Check your calculator is in DEG mode for trigonometry, convert cm²↔m² by 100² (not 100), and write every bearing with 3 figures, with a leading zero if it needs one (062°, but 225°)."
   },
   {
     "icon": "⏭️",

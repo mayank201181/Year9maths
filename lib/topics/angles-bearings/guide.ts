@@ -37,7 +37,7 @@ export const guide: TopicGuide = {
         '<text x="176" y="102" font-size="11.5" font-weight="800" fill="var(--brand)">60°</text>' +
         '<text x="232" y="198" font-size="11.5" font-weight="800" fill="var(--brand)">60°</text>' +
         '<text x="150" y="166" font-size="11.5" font-weight="800" fill="var(--good)">60°</text>' +
-        '<text x="216" y="156" font-size="11.5" font-weight="800" fill="var(--bad)">120°</text>' +
+        '<text x="227" y="153" font-size="11.5" font-weight="800" fill="var(--bad)">120°</text>' +
         '<text x="275" y="72" font-size="10.5" font-weight="700" fill="var(--ink-2)">Line 1</text>' +
         '<text x="275" y="167" font-size="10.5" font-weight="700" fill="var(--ink-2)">Line 2</text>' +
         '<rect x="330" y="20" width="214" height="210" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
@@ -50,7 +50,7 @@ export const guide: TopicGuide = {
         '<text x="352" y="140" font-size="10.5" fill="var(--ink)">Opposite inner sides: 60° = 60° (Z)</text>' +
         '<rect x="342" y="157" width="190" height="44" rx="7" fill="var(--bad-soft)"/>' +
         '<text x="352" y="174" font-size="11.5" font-weight="800" fill="var(--bad)">Co-interior sum to 180°</text>' +
-        '<text x="352" y="191" font-size="10.5" fill="var(--ink)">Same inner side: 60° + 120° = 180° (C)</text>' +
+        '<text x="352" y="191" font-size="10" fill="var(--ink)">Same inner side: 60° + 120° = 180° (C)</text>' +
         '<text x="344" y="220" font-size="10" font-weight="700" fill="var(--ink-2)">Never write "F / Z / C angles" in exams!</text>' +
         '</svg>',
       diagramCaption: "With parallel lines, corresponding (blue) and alternate (green) angles are equal, while co-interior angles (blue + orange) sum to 180°.",
@@ -116,7 +116,7 @@ export const guide: TopicGuide = {
           "Exactly **one full turn = {{360°}}**! Each turn at a corner is one **exterior angle** — which proves immediately that the exterior angles of ANY convex polygon ALWAYS sum to {{360°}}, no matter how many sides {{n}} it has!",
       },
       body:
-        "Polygons have two paired angle systems — **interior** (inside the corner) and **exterior** (the turning angle between one side and the straight extension of the next side).\n\n**1. Sum of interior angles of an {{n}}-sided polygon:**\nPick one vertex and draw all diagonals to non-adjacent vertices. An {{n}}-gon always splits cleanly into **{{(n - 2)}} non-overlapping triangles**, each worth {{180°}}:\n\n**{{\"Interior angle sum\" = (n - 2) * 180°}}**\n\n| Polygon | Sides ({{n}}) | Triangles ({{n - 2}}) | Interior Sum | Regular Interior | Regular Exterior |\n|---|---|---|---|---|---|\n| Triangle | 3 | 1 | 180° | 60° | 120° |\n| Quadrilateral | 4 | 2 | 360° | 90° | 90° |\n| Pentagon | 5 | 3 | 540° | 108° | 72° |\n| Hexagon | 6 | 4 | 720° | 120° | 60° |\n| Octagon | 8 | 6 | 1080° | 135° | 45° |\n| Decagon | 10 | 8 | 1440° | 144° | 36° |\n\n**2. Sum of exterior angles of ANY convex polygon:**\n**{{\"Exterior angle sum\" = 360°}}** (always {{360°}}, even for irregular polygons!).\n\n**3. At EVERY vertex of ANY polygon:**\nBecause the interior angle and exterior angle lie on a straight extended side:\n**{{\"Interior\" + \"Exterior\" = 180°}}**\n\n**4. Regular polygons (all sides AND all angles equal) — the Exterior Shortcut!**\n- Each exterior angle {{= 360° / n}}.\n- Number of sides {{n = 360° / \"exterior angle\"}}.\n- Each interior angle {{= 180° - (360° / n)}} (MUCH faster than computing {{(n - 2) * 180 / n}}!).",
+        "Polygons have two paired angle systems — **interior** (inside the corner) and **exterior** (the turning angle between one side and the straight extension of the next side).\n\n**1. Sum of interior angles of an {{n}}-sided polygon:**\nPick one vertex and draw all diagonals to non-adjacent vertices. A convex {{n}}-gon always splits cleanly into **{{(n - 2)}} non-overlapping triangles**, each worth {{180°}}:\n\n**{{\"Interior angle sum\" = (n - 2) * 180°}}**\n\n| Polygon | Sides ({{n}}) | Triangles ({{n - 2}}) | Interior Sum | Regular Interior | Regular Exterior |\n|---|---|---|---|---|---|\n| Triangle | 3 | 1 | 180° | 60° | 120° |\n| Quadrilateral | 4 | 2 | 360° | 90° | 90° |\n| Pentagon | 5 | 3 | 540° | 108° | 72° |\n| Hexagon | 6 | 4 | 720° | 120° | 60° |\n| Octagon | 8 | 6 | 1080° | 135° | 45° |\n| Decagon | 10 | 8 | 1440° | 144° | 36° |\n\n**2. Sum of exterior angles of ANY convex polygon:**\n**{{\"Exterior angle sum\" = 360°}}** (always {{360°}}, even for irregular polygons!).\n\n**3. At EVERY vertex of ANY convex polygon:**\nBecause the interior angle and exterior angle lie on a straight extended side:\n**{{\"Interior\" + \"Exterior\" = 180°}}**\n\n**4. Regular polygons (all sides AND all angles equal) — the Exterior Shortcut!**\n- Each exterior angle {{= 360° / n}}.\n- Number of sides {{n = 360° / \"exterior angle\"}}.\n- Each interior angle {{= 180° - (360° / n)}} (MUCH faster than computing {{(n - 2) * 180 / n}}!).",
       diagram:
         '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Regular pentagon triangulated into three triangles with interior angle 108 degrees and extended side showing exterior angle 72 degrees">' +
         '<rect x="0" y="0" width="560" height="250" rx="10" fill="var(--surface)"/>' +
@@ -219,8 +219,8 @@ export const guide: TopicGuide = {
         '<text x="256" y="134" font-size="10.5" font-weight="700" fill="var(--ink-2)">E (090°)</text>' +
         '<text x="160" y="236" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)">S (180°)</text>' +
         '<text x="64" y="134" font-size="10.5" font-weight="700" text-anchor="end" fill="var(--ink-2)">W (270°)</text>' +
-        '<path d="M 160,92 A 38,38 0 0 1 191.1,108.2" fill="none" stroke="var(--brand)" stroke-width="3"/>' +
-        '<path d="M 160,72 A 58,58 0 1 1 115.6,167.3" fill="none" stroke="var(--bad)" stroke-width="2.6" stroke-dasharray="5 3"/>' +
+        '<path d="M 160,70 A 60,60 0 0 1 209.1,95.6" fill="none" stroke="var(--brand)" stroke-width="3"/>' +
+        '<path d="M 160,96 A 34,34 0 1 1 134,151.9" fill="none" stroke="var(--bad)" stroke-width="2.6" stroke-dasharray="5 3"/>' +
         '<line x1="160" y1="130" x2="230" y2="81" stroke="var(--brand)" stroke-width="2.8"/>' +
         '<line x1="160" y1="130" x2="95" y2="185" stroke="var(--bad)" stroke-width="2.8"/>' +
         '<circle cx="160" cy="130" r="4.5" fill="var(--ink)"/>' +
@@ -228,8 +228,8 @@ export const guide: TopicGuide = {
         '<circle cx="95" cy="185" r="5" fill="var(--bad)"/>' +
         '<text x="236" y="79" font-size="12" font-weight="800" fill="var(--brand)">B</text>' +
         '<text x="80" y="196" font-size="12" font-weight="800" fill="var(--bad)">C</text>' +
-        '<text x="180" y="88" font-size="11.5" font-weight="800" fill="var(--brand)">055°</text>' +
-        '<text x="195" y="182" font-size="11.5" font-weight="800" fill="var(--bad)">230°</text>' +
+        '<text x="166" y="90" font-size="11.5" font-weight="800" fill="var(--brand)">055°</text>' +
+        '<text x="190" y="164" font-size="11.5" font-weight="800" fill="var(--bad)">230°</text>' +
         '<text x="148" y="124" font-size="11" font-weight="800" fill="var(--ink)">A</text>' +
         '<rect x="328" y="20" width="218" height="210" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
         '<text x="342" y="44" font-size="13" font-weight="800" fill="var(--ink)">3 Rules of Bearings</text>' +
@@ -261,7 +261,7 @@ export const guide: TopicGuide = {
         "A drone flies from Base {{O}} on a bearing of {{090°}} for {{6}} km, then turns to fly on a bearing of {{180°}} for {{6}} km to point {{P}}. What is the exact bearing of {{P}} from {{O}} (and why is it one of the 8 standard compass bearings)?",
       workedExamples: [
         {
-          title: "Finding bearings from angles given relative to East, South, or West",
+          title: "Finding bearings from angles given relative to North, East, South or West",
           problem: "Lighthouse {{L}} is positioned {{32°}} anticlockwise from North as viewed from Harbour {{H}}. Write the three-figure bearing of {{L}} from {{H}}.",
           steps: [
             "Stand at the FROM point ({{H}}) and draw North pointing straight up.",
@@ -322,7 +322,7 @@ export const guide: TopicGuide = {
         '<text x="90" y="182" font-size="13" font-weight="800" fill="var(--ink)">A</text>' +
         '<text x="236" y="102" font-size="13" font-weight="800" fill="var(--ink)">B</text>' +
         '<text x="128" y="138" font-size="11.5" font-weight="800" fill="var(--brand)">060°</text>' +
-        '<text x="190" y="88" font-size="11.5" font-weight="800" fill="var(--good)">120°</text>' +
+        '<text x="164" y="88" font-size="11.5" font-weight="800" fill="var(--good)">120°</text>' +
         '<text x="262" y="152" font-size="11.5" font-weight="800" fill="var(--bad)">240°</text>' +
         '<rect x="330" y="20" width="214" height="210" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
         '<text x="344" y="44" font-size="13" font-weight="800" fill="var(--ink)">Back Bearing Proof</text>' +
@@ -452,7 +452,7 @@ export const guide: TopicGuide = {
       },
     ],
     realWorld: [
-      { emoji: "✈️", title: "Airport Runway Numbers", detail: "Runway numbers around the world (like Changi's 02C / 20C) are literally three-figure magnetic bearings divided by 10: Runway 02 faces 020°, and landing the opposite way uses its exact back bearing 200° (Runway 20)!" },
+      { emoji: "✈️", title: "Airport Runway Numbers", detail: "Runway numbers around the world (like Changi's 02C / 20C) are magnetic bearings rounded to the nearest 10°, then divided by 10: Runway 02 points roughly along 020°, and landing the opposite way uses the back bearing, roughly 200° (Runway 20)!" },
       { emoji: "⛵", title: "Maritime Navigation & Gippsland Fieldwork", detail: "Skippers, search-and-rescue teams, and hikers fix their position by taking bearings to two landmarks and plotting the back bearings on a nautical chart until the two rays intersect." },
       { emoji: "🐝", title: "Hexagonal Honeycombs & James Webb Mirrors", detail: "Regular hexagons have interior angle 120° (3 × 120° = 360° around every vertex), packing maximum area with minimum perimeter — used by both honeybees and NASA's 18-segment JWST primary mirror." },
       { emoji: "🏗️", title: "Bridge Trusses & Railway Crossings", detail: "Structural engineers rely on parallel-beam angle laws and triangular triangulation to balance tension and compression forces evenly across bridges and roof trusses." },

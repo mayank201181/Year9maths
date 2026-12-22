@@ -165,7 +165,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Apply division law to identical powers, e.g. 5^3 / 5^3 = 5^0 (= 125/125)", keywords: ["125", "25/25", "itself", "5^(n-n)", "5^3 / 5^3", "5^2 / 5^2"] },
         { point: "State that dividing any non-zero number by itself equals 1", keywords: ["non-zero", "dividing", "same number"] },
-        { point: "Derive 5^(0-2) = 1/5^2 and explain negative index means reciprocal", keywords: ["reciprocal", "1/5^2", "0 - 2", "0-2"] },
+        { point: "Use the division law to show 5^(-2) = 1/25, e.g. 5^0 / 5^2 = 1/25 or 5 / 5^3 = 5/125 (a reciprocal, not a negative number)", keywords: ["reciprocal", "1/5^2", "0 - 2", "0-2"] },
       ],
     },
   ],

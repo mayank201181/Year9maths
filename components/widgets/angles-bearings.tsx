@@ -103,7 +103,8 @@ function PolygonAngleLab() {
       ]}
       caption={
         <span>
-          A <strong>{POLY_NAMES[n]}</strong> splits into <strong>{n - 2}</strong> triangles (interior sum{" "}
+          {n === 3 ? "An" : "A"} <strong>{POLY_NAMES[n]}</strong> splits into <strong>{n - 2}</strong> triangle
+          {n === 3 ? "" : "s"} (interior sum{" "}
           <strong>{sumDeg}°</strong>). Each exterior angle is <strong>{fmtDeg(extDeg)}</strong> and each interior angle
           is <strong>{fmtDeg(intDeg)}</strong> ({fmtDeg(intDeg)} + {fmtDeg(extDeg)} = 180°).{" "}
           {tessellates ? (
@@ -183,7 +184,7 @@ function PolygonAngleLab() {
               {fmtDeg(extDeg)}
             </text>
             <text x={148} y={24} fontSize={12} fontWeight={800} textAnchor="middle" fill="var(--ink)">
-              {POLY_NAMES[n]} ({n - 2} triangles)
+              {POLY_NAMES[n]} ({n - 2} triangle{n === 3 ? "" : "s"})
             </text>
           </svg>
         </div>
@@ -231,6 +232,7 @@ function BearingBackBearingLab() {
   const ruleText = bearing < 180 ? `${pad3(bearing)} + 180°` : `${pad3(bearing)} − 180°`;
   const innerAngle = bearing <= 180 ? bearing : 360 - bearing;
   const coInt = 180 - innerAngle;
+  const sameLine = bearing % 180 === 0; // A and B on one North line: no co-interior angle
 
   return (
     <WidgetFrame
@@ -242,8 +244,16 @@ function BearingBackBearingLab() {
       caption={
         <span>
           From <strong>A</strong>, point <strong>B</strong> lies on bearing <strong>{pad3(bearing)}</strong> (
-          {compassLabel(bearing)}). Because both North lines are parallel, the co-interior angle inside the pair is{" "}
-          <strong>{coInt}°</strong>, giving the reverse bearing of <strong>A from B</strong> as{" "}
+          {compassLabel(bearing)}).{" "}
+          {sameLine ? (
+            "Here A and B are on the same North line, so there is no co-interior angle: turning round gives"
+          ) : (
+            <>
+              Because both North lines are parallel, the co-interior angle inside the pair is{" "}
+              <strong>{coInt}°</strong>, giving
+            </>
+          )}{" "}
+          the reverse bearing of <strong>A from B</strong> as{" "}
           <strong>{pad3(back)}</strong> ({ruleText}).
         </span>
       }
@@ -285,8 +295,8 @@ function BearingBackBearingLab() {
             <circle cx={bx} cy={by} r={5} fill="var(--bad)" stroke="var(--surface)" strokeWidth={1.5} />
 
             <text
-              x={ax + (ax <= bx ? -14 : 14)}
-              y={ay + 16}
+              x={ax + (ax <= bx ? -14 : 34)}
+              y={ay + (ax <= bx ? 16 : 5)}
               fontSize={12.5}
               fontWeight={800}
               textAnchor="middle"
@@ -295,8 +305,8 @@ function BearingBackBearingLab() {
               A
             </text>
             <text
-              x={bx + (bx >= ax ? 14 : -14)}
-              y={by + 16}
+              x={bx + (bx >= ax ? 34 : -14)}
+              y={by + (bx >= ax ? 5 : 16)}
               fontSize={12.5}
               fontWeight={800}
               textAnchor="middle"
@@ -342,7 +352,7 @@ function BearingBackBearingLab() {
             <Readout label="B from A" value={pad3(bearing)} tone="brand" />
             <Readout label="A from B (Back)" value={pad3(back)} tone="bad" />
             <Readout label="Shortcut rule" value={bearing < 180 ? "+180°" : "−180°"} tone="good" />
-            <Readout label="Co-interior ∠" value={`${coInt}°`} tone="ink" />
+            <Readout label="Co-interior ∠" value={sameLine ? "none" : `${coInt}°`} tone="ink" />
           </div>
         </div>
       </div>

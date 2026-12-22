@@ -34,7 +34,7 @@ function TransformStudio() {
   const [cy, setCy] = useState(0);
   const [sf, setSf] = useState(2);
 
-  const plane = makePlane({ width: 320, height: 320, xMin: -6, xMax: 6, yMin: -6, yMax: 6, pad: 24 });
+  const plane = makePlane({ width: 320, height: 320, xMin: -8, xMax: 8, yMin: -8, yMax: 8, pad: 24 });
 
   const transform = ([x, y]: Pt): Pt => {
     if (mode === "reflect") {
@@ -68,7 +68,7 @@ function TransformStudio() {
             ? "Reflection in diagonal line y = x"
             : "Reflection in diagonal line y = −x";
   } else if (mode === "translate") {
-    description = `Translation by vector (${fmtN(dx)}, ${fmtN(dy)})`;
+    description = `Translation by column vector (${fmtN(dx)}, ${fmtN(dy)}) — write it vertically, ${fmtN(dx)} above ${fmtN(dy)}`;
   } else if (mode === "rotate") {
     const turn = rotDir === "90acw" ? "90° anticlockwise" : rotDir === "90cw" ? "90° clockwise" : "180°";
     description = `Rotation ${turn} about centre (${fmtN(cx)}, ${fmtN(cy)})`;
@@ -91,7 +91,9 @@ function TransformStudio() {
             ? "angles stay identical while lengths multiply by " + sf + " (similar, not congruent)."
             : mode === "reflect"
               ? "shape and size stay identical (congruent), but orientation flips!"
-              : "shape, size, and orientation all stay identical (congruent)!"}
+              : mode === "rotate"
+                ? "shape and size stay identical (congruent). The shape has turned, but its vertices still run the same way round (clockwise or anticlockwise), so it has not been flipped."
+                : "shape, size, and orientation all stay identical (congruent)!"}
         </span>
       }
     >
@@ -110,21 +112,21 @@ function TransformStudio() {
 
         <div className="grid gap-4 md:grid-cols-2 md:items-start">
           <div className="min-w-0 rounded-xl border border-line bg-surface-2 p-2">
-            <svg viewBox="0 0 320 320" className="h-auto w-full" role="img" aria-label="Interactive coordinate grid showing triangle ABC and its transformed image A'B'C'">
+            <svg viewBox="0 0 320 320" className="h-auto w-full" role="img" aria-label="Interactive coordinate grid showing triangle PQR and its transformed image P'Q'R'">
               <PlaneGrid plane={plane} step={2} />
 
               {/* Mirror line */}
               {mode === "reflect" && mirror === "x=a" ? (
-                <line x1={plane.px(lineK)} y1={plane.py(-6)} x2={plane.px(lineK)} y2={plane.py(6)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
+                <line x1={plane.px(lineK)} y1={plane.py(-8)} x2={plane.px(lineK)} y2={plane.py(8)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
               ) : null}
               {mode === "reflect" && mirror === "y=b" ? (
-                <line x1={plane.px(-6)} y1={plane.py(lineK)} x2={plane.px(6)} y2={plane.py(lineK)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
+                <line x1={plane.px(-8)} y1={plane.py(lineK)} x2={plane.px(8)} y2={plane.py(lineK)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
               ) : null}
               {mode === "reflect" && mirror === "y=x" ? (
-                <line x1={plane.px(-6)} y1={plane.py(-6)} x2={plane.px(6)} y2={plane.py(6)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
+                <line x1={plane.px(-8)} y1={plane.py(-8)} x2={plane.px(8)} y2={plane.py(8)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
               ) : null}
               {mode === "reflect" && mirror === "y=-x" ? (
-                <line x1={plane.px(-6)} y1={plane.py(6)} x2={plane.px(6)} y2={plane.py(-6)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
+                <line x1={plane.px(-8)} y1={plane.py(8)} x2={plane.px(8)} y2={plane.py(-8)} stroke="var(--bad)" strokeWidth={2} strokeDasharray="5,4" />
               ) : null}
 
               {/* Translation vector arrows */}
@@ -163,7 +165,7 @@ function TransformStudio() {
                   })
                 : null}
 
-              {/* Rotation arms to A and A' */}
+              {/* Rotation arms to P and P' */}
               {mode === "rotate" ? (
                 <>
                   <line x1={plane.px(cx)} y1={plane.py(cy)} x2={plane.px(BASE_TRI[0][0])} y2={plane.py(BASE_TRI[0][1])} stroke="var(--bad)" strokeWidth={1.5} strokeDasharray="4,3" />
@@ -259,7 +261,7 @@ function TransformStudio() {
 
             <div className="grid grid-cols-1 gap-2 pt-1">
               {BASE_TRI.map((p, i) => {
-                const name = ["A", "B", "C"][i];
+                const name = ["P", "Q", "R"][i];
                 return (
                   <Readout
                     key={name}
@@ -310,7 +312,7 @@ function SimilarityLab() {
           Every pair of corresponding sides has ratio <strong>{k}</strong>, both triangles have the exact same acute angle{" "}
           <strong>{angleDeg.toFixed(1)}°</strong>, and the area multiplies by{" "}
           <strong>
-            k² = {Number((k * k).toFixed(2))}
+            k² = {Number((k * k).toFixed(4))}
           </strong>
           .
         </span>
@@ -342,7 +344,7 @@ function SimilarityLab() {
             <text x={40 + s1w / 2 + 12} y={yFloor - s1h / 2 - 4} fontSize={10.5} fontWeight={700} fill="var(--ink-2)">
               {hyp.toFixed(2)}
             </text>
-            <text x={40 + s1w - 28} y={yFloor - 6} fontSize={10} fontWeight={700} fill="var(--bad)">
+            <text x={40 + s1w + 6} y={yFloor - 2} fontSize={10} fontWeight={700} fill="var(--bad)">
               {angleDeg.toFixed(0)}°
             </text>
 
@@ -370,7 +372,7 @@ function SimilarityLab() {
             <text x={260 + s2w / 2 + 14} y={yFloor - s2h / 2 - 4} fontSize={10.5} fontWeight={700} fill="var(--ink-2)">
               {hyp2}
             </text>
-            <text x={260 + s2w - 28} y={yFloor - 6} fontSize={10} fontWeight={700} fill="var(--bad)">
+            <text x={260 + s2w + 6} y={yFloor - 2} fontSize={10} fontWeight={700} fill="var(--bad)">
               {angleDeg.toFixed(0)}°
             </text>
           </svg>
@@ -378,7 +380,7 @@ function SimilarityLab() {
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Readout label="Length ratio" value={`× ${k}`} tone="brand" />
-          <Readout label="Angle θ" value={`${angleDeg.toFixed(1)}° (equal)`} tone="good" />
+          <Readout label={<span className="normal-case">Angle θ</span>} value={`${angleDeg.toFixed(1)}° (equal)`} tone="good" />
           <Readout label="Original area" value={`${area1} cm²`} tone="ink" />
           <Readout label="Image area" value={`${area2} cm²`} tone="good" />
         </div>

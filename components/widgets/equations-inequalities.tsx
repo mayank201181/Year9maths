@@ -27,6 +27,13 @@ function fmtNum(v: number): string {
   return s.replace(/^-/, "−");
 }
 
+/** The exact value: a decimal that ends, or a fraction such as −7/3 instead of a rounded −2.33. */
+function fmtExact(v: number): string {
+  if (Math.abs(v * 100 - Math.round(v * 100)) < 1e-6) return fmtNum(v);
+  const d = [3, 6].find((k) => Math.abs(v * k - Math.round(v * k)) < 1e-6);
+  return d ? `${fmtNum(Math.round(v * d))}/${d}` : fmtNum(v);
+}
+
 function clipLineSegment(
   m: number,
   c: number,
@@ -77,7 +84,7 @@ function SimultaneousLinesExplorer() {
     <WidgetFrame
       title="Simultaneous Equations & Line Intersection Explorer"
       tryThis={[
-        "Move the gradients until BOTH lines are equal ({{m_1 = m_2}}) with different intercepts — what happens to the solution?",
+        "Change the gradients until they are EQUAL ({{m_1 = m_2}}) but keep the y-intercepts different — what happens to the solution?",
         "Make both lines identical and read why there are infinitely many solutions.",
         "Find two different lines that intersect cleanly at {{(2, 3)}}!",
       ]}
@@ -94,7 +101,7 @@ function SimultaneousLinesExplorer() {
           <span>
             Equating <M>{fmtLineEq(m1, c1)}</M> and <M>{fmtLineEq(m2, c2)}</M> gives the unique intersection{" "}
             <strong>
-              ({fmtNum(ix!)}, {fmtNum(iy!)})
+              ({fmtExact(ix!)}, {fmtExact(iy!)})
             </strong>
             {inBounds ? " — plotted in green on the grid!" : " — currently outside the visible [−5, 6] grid window."}
           </span>
@@ -225,7 +232,7 @@ function SimultaneousLinesExplorer() {
                   fontWeight="800"
                   fill="var(--good)"
                 >
-                  ({fmtNum(ix)}, {fmtNum(iy)})
+                  ({fmtExact(ix)}, {fmtExact(iy)})
                 </text>
               </g>
             ) : null}
@@ -240,12 +247,12 @@ function SimultaneousLinesExplorer() {
           />
           <Readout
             label="Solution x"
-            value={identical ? "Any x" : parallel ? "None" : fmtNum(ix!)}
+            value={identical ? "Any x" : parallel ? "None" : fmtExact(ix!)}
             tone={parallel ? "bad" : "brand"}
           />
           <Readout
             label="Solution y"
-            value={identical ? "On line" : parallel ? "None" : fmtNum(iy!)}
+            value={identical ? "On line" : parallel ? "None" : fmtExact(iy!)}
             tone={parallel ? "bad" : "good"}
           />
         </div>
@@ -304,7 +311,8 @@ function InequalityFlipLab() {
     else setA(next);
   };
 
-  const lhsText = `${a === 1 ? "x" : a === -1 ? "-x" : `${a}x`}${b === 0 ? "" : b > 0 ? ` + ${b}` : ` - ${Math.abs(b)}`}`;
+  const axText = a === 1 ? "x" : a === -1 ? "-x" : `${a}x`;
+  const lhsText = `${axText}${b === 0 ? "" : b > 0 ? ` + ${b}` : ` - ${Math.abs(b)}`}`;
 
   return (
     <WidgetFrame
@@ -316,13 +324,19 @@ function InequalityFlipLab() {
       ]}
       caption={
         <span>
-          Starting from <M>{`${lhsText} ${op} ${c}`}</M>: subtract {b} to get{" "}
-          <M>{`${a}x ${op} ${c - b}`}</M>, then divide by <strong>{a < 0 ? `−${Math.abs(a)}` : a}</strong>
+          Starting from <M>{`${lhsText} ${op} ${c}`}</M>:{" "}
+          {b === 0 ? null : (
+            <>
+              {b > 0 ? `subtract ${b}` : `add ${-b}`} to get <M>{`${axText} ${op} ${c - b}`}</M>, then{" "}
+            </>
+          )}
+          divide by <strong>{a < 0 ? `−${Math.abs(a)}` : a}</strong>
           {flipped ? " (NEGATIVE → FLIP sign!)" : " (positive → sign stays the same)"} →{" "}
           <strong>
-            x {opGlyph(finalOp)} {fmtNum(boundary)}
+            x {opGlyph(finalOp)} {fmtExact(boundary)}
           </strong>
-          .
+          {fmtExact(boundary).includes("/") ? ` (about ${fmtNum(boundary)})` : ""}.
+          {bInRange ? "" : " The boundary is off the end of this number line, so its circle is not shown."}
         </span>
       }
     >
@@ -418,7 +432,7 @@ function InequalityFlipLab() {
                   strokeWidth="2.8"
                 />
                 <text x={toX(boundary)} y="26" textAnchor="middle" fontSize="11" fontWeight="800" fill="var(--brand)">
-                  {fmtNum(boundary)}
+                  {fmtExact(boundary)}
                 </text>
               </g>
             ) : null}
@@ -440,7 +454,7 @@ function InequalityFlipLab() {
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
             <Readout
               label="Solved Inequality"
-              value={`x ${opGlyph(finalOp)} ${fmtNum(boundary)}`}
+              value={`x ${opGlyph(finalOp)} ${fmtExact(boundary)}`}
               tone={flipped ? "bad" : "brand"}
             />
             <Readout

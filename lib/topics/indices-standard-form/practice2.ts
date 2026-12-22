@@ -116,7 +116,7 @@ export const morePapers: Paper[] = [
             keywords: ["25/9", "5/3", "reciprocal", "flip"],
           },
           {
-            point: "Evaluate {{4^0 = 1}} and write over a common denominator ({{9/9}})",
+            point: "Evaluate {{4^0 = 1}} (which is {{9/9}})",
             keywords: ["9/9", "4^0 = 1", "equals 1"],
           },
           {
@@ -143,7 +143,7 @@ export const morePapers: Paper[] = [
           "Standard form requires {{A * 10^n}} with {{1 <= A < 10}}. Because {{A}} is at least 1 and {{10^n}} is always positive (never zero), their product can never equal 0. For `0.00083`, the decimal point moves 4 places right to sit after the 8 (matching all 4 leading zeros), giving {{8.3 * 10^(-4)}}; writing {{10^(-3)}} mistakenly counts only the 3 zeros after the decimal point.",
         markScheme: [
           {
-            point: "State that {{1 <= A < 10}} and {{10^n}} is never zero, so {{A * 10^n}} cannot equal 0",
+            point: "State that {{A}} must be at least 1 ({{1 <= A < 10}}), so {{A * 10^n}} can never equal 0",
             keywords: ["1 <= a < 10", "at least 1", "never zero", "always positive", "between 1 and 10"],
           },
           {
@@ -151,7 +151,7 @@ export const morePapers: Paper[] = [
             keywords: ["4 places", "four places", "4 leading zeros", "four leading"],
           },
           {
-            point: "Identify the error of counting only the 3 zeros after the decimal point",
+            point: "Say why {{8.3 * 10^(-3)}} is wrong: it counts only the 3 zeros after the decimal point, or it equals `0.0083`, which is 10 times too big",
             keywords: ["3 zeros", "three zeros", "after the decimal"],
           },
         ],
@@ -279,7 +279,7 @@ export const morePapers: Paper[] = [
             keywords: ["2^1", "1+7", "1 + 7"],
           },
           {
-            point: "Explain why {{2^14}} and {{4^7}} are wrong (addition is not multiplication, and {{4^7 = 2^14}})",
+            point: "Explain why {{2^14}} and {{4^7}} are wrong (e.g. indices are added only when multiplying, and the bases are never added)",
             keywords: ["multiplication", "(2^2)^7", "256", "adding the bases"],
           },
         ],
@@ -648,7 +648,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "standard-form-calculations",
         question:
-          "A cuboid water tank has length {{4 * 10^2}} cm, width {{2.5 * 10^2}} cm and height {{1.6 * 10^2}} cm. Find its volume in cm³ in standard form, and determine how many full bottles of capacity {{8 * 10^2}} cm³ can be filled from the tank (giving your final answer in standard form).",
+          "A cuboid water tank has length {{4 * 10^2}} cm, width {{2.5 * 10^2}} cm and height {{1.6 * 10^2}} cm. Find its volume in cm³ in standard form, and determine how many full bottles of capacity {{8 * 10^2}} cm³ can be filled from the tank when it is full (giving your final answer in standard form).",
         marks: 5,
         hints: [
           "Volume = length × width × height: multiply all three front numbers and add all three powers of 10.",

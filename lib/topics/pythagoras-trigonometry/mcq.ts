@@ -685,7 +685,7 @@ export const mcqPapers: Paper[] = [
           "Multiply: {{x = 16 * sin(36°)}} in DEG mode.",
         ],
         explanation:
-          "{{x = 16 * sin(36°) = 9.4046... = 9.4 cm}} (to {{1}} d.p.). Using {{cos(36°)}} gives the adjacent side ({{12.9 cm}}), and dividing gives {{27.2 cm}}.",
+          "{{x = 16 * sin(36°) = 9.4045... = 9.4 cm}} (to {{1}} d.p.). Using {{cos(36°)}} gives the adjacent side ({{12.9 cm}}), and dividing gives {{27.2 cm}}.",
       },
       {
         id: "pythagoras-trigonometry-m3-q03",
@@ -787,7 +787,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "trig-finding-lengths",
-        question: "In a right-angled triangle, the side opposite acute angle {{theta}} is {{6 cm}} and the hypotenuse is {{10 cm}}. Find {{theta}} to {{1}} decimal place.",
+        question: "*(Extension)* In a right-angled triangle, the side opposite acute angle {{theta}} is {{6 cm}} and the hypotenuse is {{10 cm}}. Find {{theta}} to {{1}} decimal place.",
         options: ["{{53.1°}}", "{{31.0°}}", "{{60.0°}}", "{{36.9°}}"],
         answerIndex: 3,
         hints: [
@@ -802,7 +802,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "trig-finding-lengths",
-        question: "A right-angled triangle has adjacent side {{7 cm}} and hypotenuse {{12 cm}} relative to acute angle {{theta}}. Find {{theta}} to {{1}} decimal place.",
+        question: "*(Extension)* A right-angled triangle has adjacent side {{7 cm}} and hypotenuse {{12 cm}} relative to acute angle {{theta}}. Find {{theta}} to {{1}} decimal place.",
         options: ["{{35.7°}}", "{{54.3°}}", "{{30.3°}}", "{{59.7°}}"],
         answerIndex: 1,
         hints: [
@@ -817,7 +817,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "trig-finding-lengths",
-        question: "In a right-angled triangle, the opposite side to {{theta}} is {{12 cm}} and the adjacent side is {{7 cm}}. Find {{theta}} to {{1}} decimal place.",
+        question: "*(Extension)* In a right-angled triangle, the opposite side to {{theta}} is {{12 cm}} and the adjacent side is {{7 cm}}. Find {{theta}} to {{1}} decimal place.",
         options: ["{{30.3°}}", "{{54.3°}}", "{{59.7°}}", "{{35.7°}}"],
         answerIndex: 2,
         hints: [
@@ -832,7 +832,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "trig-finding-lengths",
-        question: "Standing on level ground {{24 m}} from the base of a vertical tree, the angle of elevation to the top of the tree is {{38°}}. Calculate the height of the tree to {{1}} decimal place.",
+        question: "From a point on level ground {{24 m}} from the base of a vertical tree, the angle of elevation of the top of the tree is {{38°}}. Calculate the height of the tree to {{1}} decimal place.",
         options: ["{{18.8 m}}", "{{30.7 m}}", "{{14.8 m}}", "{{18.9 m}}"],
         answerIndex: 0,
         hints: [
@@ -840,7 +840,7 @@ export const mcqPapers: Paper[] = [
           "Use **TOA**: {{tan(38°) = h / 24 => h = 24 * tan(38°)}}.",
         ],
         explanation:
-          "{{h = 24 * tan(38°) = 18.7509... = 18.8 m}} (to {{1}} d.p.). Dividing by {{tan(38°)}} gives {{30.7 m}}.",
+          "{{h = 24 * tan(38°) = 18.7508... = 18.8 m}} (to {{1}} d.p.). Dividing by {{tan(38°)}} gives {{30.7 m}}.",
       },
       {
         id: "pythagoras-trigonometry-m3-q13",
@@ -878,7 +878,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "trig-finding-lengths",
-        question: "A straight wheelchair ramp has a sloped surface of length {{12 m}} and rises vertically by {{2 m}}. Calculate the angle the ramp makes with the horizontal ground to {{1}} decimal place.",
+        question: "*(Extension)* A straight wheelchair ramp has a sloped surface of length {{12 m}} and rises vertically by {{2 m}}. Calculate the angle the ramp makes with the horizontal ground to {{1}} decimal place.",
         options: ["{{9.5°}}", "{{80.4°}}", "{{9.6°}}", "{{10.2°}}"],
         answerIndex: 2,
         hints: [
@@ -893,7 +893,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "trig-finding-lengths",
-        question: "Which statement accurately explains what {{sin^(-1)(0.5)}} means in DEG mode?",
+        question: "*(Extension)* Which statement accurately explains what {{sin^(-1)(0.5)}} means in DEG mode?",
         options: [
           "The acute angle whose sine is {{0.5}}, which equals {{30°}}",
           "The reciprocal {{1 / sin(0.5°)}}, which equals {{114.6}}",
@@ -1365,7 +1365,7 @@ export const mcqPapers: Paper[] = [
           "Since the other acute angle is {{90° - 62° = 28°}}, the side opposite {{62°}} ({{O}}) is LONGER than the side opposite {{28°}} ({{A}})!",
         ],
         explanation:
-          "Because {{62° > 45°}}, the opposite side {{O}} is strictly longer than the adjacent side {{A}}, so {{tan(62°) = O / A > 1}}. Claiming {{tan(62°)}} is less than {{1}} confuses tangent with sine and cosine, which are always bounded below {{1}}.",
+          "Because {{62° > 45°}}, the opposite side {{O}} is strictly longer than the adjacent side {{A}}, so {{tan(62°) = O / A > 1}}. Claiming {{tan(62°)}} is less than {{1}} confuses tangent with sine and cosine, which are always less than {{1}} for acute angles.",
       },
       {
         id: "pythagoras-trigonometry-m5-q05",
@@ -1849,7 +1849,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate {{∠BCD = tan^(-1)(BD / 11)}} using unrounded {{BD}}.",
         ],
         explanation:
-          "In {{△ABD}}, {{BD = 14 * tan(32°) = 8.74817... cm}}. In {{△CBD}}, {{tan(∠BCD) = BD / 11}}, so {{∠BCD = tan^(-1)(8.74817... / 11) = 38.494... = 38.5°}} (to {{1}} d.p.). Choosing {{51.5°}} flips the fraction to {{tan^(-1)(11 / BD)}}, and {{52.7°}} wrongly uses {{sin^(-1)(BD / 11)}} (and rounding {{BD}} early to {{8.7}} would wrongly give {{38.3°}}!).",
+          "In {{△ABD}}, {{BD = 14 * tan(32°) = 8.74817... cm}}. In {{△CBD}}, {{tan(∠BCD) = BD / 11}}, so {{∠BCD = tan^(-1)((8.74817...)/11) = 38.494... = 38.5°}} (to {{1}} d.p.). Choosing {{51.5°}} flips the fraction to {{tan^(-1)(11 / BD)}}, and {{52.7°}} wrongly uses {{sin^(-1)(BD / 11)}} (and rounding {{BD}} early to {{8.7}} would wrongly give {{38.3°}}!).",
       },
       {
         id: "pythagoras-trigonometry-m6-q15",

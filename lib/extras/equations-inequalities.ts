@@ -5,10 +5,10 @@ export const extras: TopicExtras = {
     "Whether a ride-share app compares two route times, an engineer sets a bridge's weight limit, or a physics engine finds when a ball returns to ground level, the engine under the hood is equations and inequalities.",
   didYouKnow: [
     "The inequality symbols {{<}} and {{>}} first appeared in print in 1631 in English mathematician Thomas Harriot's posthumous book *Artis Analyticae Praxis* — over 70 years after the `=` sign!",
-    "The inclusive symbols {{<=}} and {{>=}} were invented a full century later, in 1734, by French mathematician Pierre Bouguer.",
-    "Chinese mathematicians solved systems of THREE and FOUR simultaneous linear equations using bamboo counting rods arranged in tables around 200 BCE — nearly 2,000 years before European textbooks called the method 'Gaussian elimination'!",
+    "The inclusive symbols came later. In 1734, about a century after Harriot, French mathematician Pierre Bouguer used {{<}} and {{>}} with a double line underneath (≦ and ≧), an early form of today's {{<=}} and {{>=}}.",
+    "Chinese mathematicians solved systems of THREE and FOUR simultaneous linear equations using bamboo counting rods arranged in tables around 200 BCE — about 2,000 years before Carl Friedrich Gauss (1777–1855), whose name the method now carries: 'Gaussian elimination'!",
     "A linear system of two equations can ONLY have **0**, **1**, or **infinitely many** solutions — it can NEVER have exactly 2 solutions because two distinct straight lines can cross at most once.",
-    "The 'plus-or-minus' symbol {{+-}} was first used in print in 1626 by Albert Girard, and is now used to keep track of BOTH roots when solving quadratic equations.",
+    "In 1626 Albert Girard printed an early 'plus or minus' sign with the French word *ou* ('or') between the + and the −. The modern {{+-}} is in William Oughtred's *Clavis Mathematicae* of 1631, and we now use it to keep track of BOTH roots when solving quadratic equations.",
   ],
   activities: [
     {
@@ -120,6 +120,6 @@ export const extras: TopicExtras = {
   history: {
     title: "The Nine Chapters on the Mathematical Art (Han Dynasty China, ~200 BCE)",
     story:
-      "Chapter 8 of the ancient Chinese classic *Jiuzhang Suanshu* (titled *Fangcheng*, meaning 'rectangular arrays') solved systems of simultaneous linear equations arising from grain harvests and taxation. Scholars arranged the coefficients on a counting board using red bamboo rods for positive numbers and black rods for negative numbers, scaling rows and subtracting them to eliminate one unknown after another — the exact elimination strategy you master in Year 9!",
+      "Chapter 8 of the ancient Chinese classic *Jiuzhang Suanshu* (titled *Fangcheng*, meaning 'rectangular arrays') solved systems of simultaneous linear equations about grain harvests and the prices of farm animals. Scholars arranged the coefficients on a counting board using red bamboo rods for positive numbers and black rods for negative numbers, scaling columns and subtracting them to eliminate one unknown after another — the exact elimination strategy you master in Year 9!",
   },
 };

@@ -6,8 +6,8 @@ export const extras: TopicExtras = {
     "Two reflections across PARALLEL mirror lines spaced d units apart always combine into a single translation of distance 2d perpendicular to the mirrors.",
     "Two reflections across INTERSECTING mirror lines meeting at angle θ always combine into a rotation of angle 2θ about their intersection point!",
     "When NASA designs scale wind-tunnel aircraft models, engineers match exact geometric similarity so airflow patterns predict full-sized flight performance.",
-    "M. C. Escher spent decades studying crystallographic wallpaper groups — mathematical proof shows there are ONLY 17 distinct symmetry patterns possible on an infinite flat wall!",
-    "In computer graphics, translations, rotations, reflections, and enlargements are all stored inside a single 3×3 transformation matrix so GPUs can apply all of them in one multiplication.",
+    "M. C. Escher spent decades studying crystallographic wallpaper groups — mathematical proof shows there are ONLY 17 different types of symmetry for a pattern that repeats in two directions across a flat wall!",
+    "In 2D computer graphics, a translation, rotation, reflection and enlargement can all be combined into a single 3×3 transformation matrix (3D games use 4×4), so the computer can apply all of them in one multiplication.",
   ],
   activities: [
     {
@@ -32,7 +32,7 @@ export const extras: TopicExtras = {
         "Calculate the scale factor k = s₂ ÷ s₁ and multiply 1 m by k to estimate the tree's true height without climbing!",
       ],
       maths:
-        "Because the Sun is so far away, its rays arrive practically parallel, forming two right-angled triangles with identical angles (AAA similarity) — the same method Thales used to measure the Great Pyramid of Giza over 2,600 years ago!",
+        "Because the Sun is so far away, its rays arrive practically parallel, forming two right-angled triangles with identical angles (AAA similarity) — the same method Thales is said to have used on the Great Pyramid of Giza about 2,600 years ago!",
     },
   ],
   bonusDiagrams: [
@@ -60,11 +60,11 @@ export const extras: TopicExtras = {
   <!-- Reflected F2 across x=330: pole at 390, flag pointing right to 432 -->
   <line x1="390" y1="78" x2="390" y2="148" stroke="var(--good)" stroke-width="3"/>
   <polygon points="390,78 432,93 390,108" fill="var(--brand-soft)" stroke="var(--good)" stroke-width="2"/>
-  <text x="412" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">After m₂ (upright!)</text>
+  <text x="412" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">After m₂ (flipped back)</text>
   <!-- Net translation arrow 110 -> 390 = 280 = 2d -->
   <line x1="110" y1="208" x2="384" y2="208" stroke="var(--good)" stroke-width="2.2"/>
   <polygon points="390,208 380,203 380,213" fill="var(--good)"/>
-  <text x="250" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">Total slide = 2d</text>
+  <text x="260" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">Total slide = 2d</text>
 </svg>`,
       caption: "The second flip restores the original orientation and slides the shape by exactly twice the gap between the mirrors.",
     },
@@ -91,8 +91,8 @@ export const extras: TopicExtras = {
   <text x="244" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">B</text>
   <text x="195" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">C₁</text>
   <text x="293" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good)">C₂</text>
-  <text x="148" y="106" font-size="11" font-weight="700" fill="var(--brand)">8 cm</text>
-  <text x="206" y="114" font-size="11" font-weight="700" fill="var(--brand)">5 cm</text>
+  <text x="136" y="104" font-size="11" font-weight="700" fill="var(--brand)">8 cm</text>
+  <text x="185" y="117" font-size="11" font-weight="700" fill="var(--brand)">5 cm</text>
   <text x="282" y="114" font-size="11" font-weight="700" fill="var(--good)">5 cm</text>
   <text x="415" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">Both △ABC₁ and △ABC₂</text>
   <text x="415" y="108" text-anchor="middle" font-size="11" fill="var(--ink-2)">share ∠A = 35°, AB = 8 cm,</text>
@@ -105,6 +105,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Felix Klein's Erlangen Programme (1872)",
     story:
-      "For over two thousand years after Euclid, geometry was studied mainly as a collection of static diagrams about triangles and circles. In 1872, a 23-year-old German mathematician named Felix Klein stood up at the University of Erlangen and turned geometry upside down: he proposed defining EVERY branch of geometry by the **group of transformations** it allows and the properties that stay **invariant** under them. Under rigid motions (reflections, rotations, translations), lengths and areas stay invariant — that is congruence geometry. Add enlargements, and angles and side ratios stay invariant — that is similarity geometry. Klein's insight unified mathematics and later became the mathematical language of Einstein's relativity and modern particle physics!",
+      "For most of the two thousand years after Euclid, geometry was studied mainly as a collection of static diagrams about triangles and circles. In 1872, a 23-year-old German mathematician named Felix Klein became a professor at the University of Erlangen and, in a printed text for the occasion, turned geometry upside down: he proposed defining EVERY branch of geometry by the **group of transformations** it allows and the properties that stay **invariant** under them. Under rigid motions (reflections, rotations, translations), lengths and areas stay invariant — that is congruence geometry. Add enlargements, and angles and side ratios stay invariant — that is similarity geometry. Klein's insight unified geometry, and groups of transformations later became the mathematical language of Einstein's relativity and modern particle physics!",
   },
 };

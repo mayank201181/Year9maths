@@ -19,7 +19,7 @@ function PythagorasSquaresExplorer() {
   const maxDim = Math.max(a + b, 10);
   const u = Math.min(18, 120 / maxDim);
   const ox = 155;
-  const oy = 165;
+  const oy = 152;
   const ax = ox;
   const ay = oy - a * u;
   const bx = ox + b * u;
@@ -146,7 +146,10 @@ function SohcahtoaExplorer() {
   const xRight = x0 + adj * scale;
   const yTop = y0 - opp * scale;
 
-  const arcR = Math.min(38, Math.max(18, adj * scale * 0.35));
+  // Small triangles: keep the arc and the right-angle box inside, and put the θ label beside the corner when it won't fit.
+  const arcR = Math.min(38, Math.max(18, adj * scale * 0.35), adj * scale * 0.6);
+  const box = Math.min(10, adj * scale * 0.3, opp * scale * 0.3);
+  const labelInside = (arcR + 6) * tanV > 18 && adj * scale - arcR > 42;
   const arcX = x0 + arcR * Math.cos(rad);
   const arcY = y0 - arcR * Math.sin(rad);
 
@@ -168,7 +171,7 @@ function SohcahtoaExplorer() {
       caption={
         <span>
           <strong>Active ratio:</strong> {activeFormula}. Changing <strong>H</strong> scales the whole triangle similarly, so{" "}
-          <strong>{ratio}({theta}°)</strong> never budges!
+          <strong>{ratio}({theta}°)</strong> never budges! (O and A are shown rounded; the ratio uses their full values.)
         </span>
       }
     >
@@ -192,15 +195,15 @@ function SohcahtoaExplorer() {
         </div>
 
         <div className="rounded-xl border border-line bg-surface-2 p-2">
-          <svg viewBox="0 0 360 225" className="h-auto w-full" role="img" aria-label="Dynamic right-angled triangle highlighting Hypotenuse, Opposite, and Adjacent sides for angle theta">
+          <svg viewBox="0 -36 360 261" className="h-auto w-full" role="img" aria-label="Dynamic right-angled triangle highlighting Hypotenuse, Opposite, and Adjacent sides for angle theta">
             <polygon points={`${x0},${y0} ${xRight},${y0} ${xRight},${yTop}`} fill="var(--brand-soft)" fillOpacity={0.35} stroke="var(--line)" strokeWidth={1.5} />
 
             {/* Right-angle marker */}
-            <polyline points={`${xRight - 10},${y0} ${xRight - 10},${y0 - 10} ${xRight},${y0 - 10}`} fill="none" stroke="var(--ink-2)" strokeWidth={1.6} />
+            <polyline points={`${xRight - box},${y0} ${xRight - box},${y0 - box} ${xRight},${y0 - box}`} fill="none" stroke="var(--ink-2)" strokeWidth={1.6} />
 
             {/* Angle arc */}
             <path d={`M ${x0 + arcR} ${y0} A ${arcR} ${arcR} 0 0 0 ${arcX} ${arcY}`} fill="none" stroke="var(--bad)" strokeWidth={2} />
-            <text x={x0 + arcR + 6} y={y0 - 6} fontSize={11.5} fontWeight={800} fill="var(--bad)">
+            <text x={labelInside ? x0 + arcR + 6 : x0 - 6} y={labelInside ? y0 - 6 : y0} textAnchor={labelInside ? "start" : "end"} fontSize={11.5} fontWeight={800} fill="var(--bad)">
               {theta}°
             </text>
 

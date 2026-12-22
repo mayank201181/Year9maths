@@ -90,7 +90,7 @@ export const drills: Drill[] = [
           ],
           solution: askX
             ? [`Set {{y = 0}}: {{${a === 1 ? "" : a}x = ${c}}} → {{x = ${p}}}.`]
-            : [`Set {{x = 0}}: {{${b}y = ${c}}} → {{y = ${q}}}.`],
+            : [`Set {{x = 0}}: {{${signTerm(b, "y", true)} = ${c}}} → {{y = ${q}}}.`],
         };
       }
 
@@ -110,7 +110,7 @@ export const drills: Drill[] = [
         ],
         solution: [
           `Substitute {{x = ${x0}}}: {{${a}(${x0}) + (${b})y = ${c}}} → {{${a * x0} ${b < 0 ? "-" : "+"} ${Math.abs(b) === 1 ? "" : Math.abs(b)}y = ${c}}}.`,
-          `Subtract {{${a * x0}}}: {{${b}y = ${c - a * x0}}} → {{y = ${y0}}}.`,
+          `Subtract {{${a * x0}}}: {{${signTerm(b, "y", true)} = ${c - a * x0}}} → {{y = ${y0}}}.`,
         ],
       };
     },
@@ -203,7 +203,7 @@ export const drills: Drill[] = [
           { spec: { type: "fraction", n: a, d: b, allowDecimal: true }, feedback: "When you move the x-term across the equals sign, its sign flips!" },
         ],
         solution: [
-          `Subtract {{${a}x}}: {{${b}y = ${-a}x ${c < 0 ? "-" : "+"} ${Math.abs(c)}}}.`,
+          `Subtract {{${signTerm(a, "x", true)}}}: {{${b}y = ${signTerm(-a, "x", true)} ${c < 0 ? "-" : "+"} ${Math.abs(c)}}}.`,
           `Divide by {{${b}}}: gradient {{m = ${-a}/${b}}}.`,
         ],
       };
@@ -390,7 +390,7 @@ export const drills: Drill[] = [
         ],
         solution: [
           `For each {{x >= ${a}}}, we need {{${b} <= y ${op} ${sumBound} - x}}.`,
-          `Column counts form the triangular sum {{${inclusive ? `${k + 1} + ${k} + … + 1` : `${k} + ${k - 1} + … + 1`} = ${count}}}.`,
+          `Column counts form the triangular sum {{${Array.from({ length: inclusive ? k + 1 : k }, (_, i) => (inclusive ? k + 1 : k) - i).join(" + ")} = ${count}}}.`,
         ],
       };
     },

@@ -24,7 +24,7 @@ export const morePapers: Paper[] = [
           "First simplify {{100/360 = 5/18}}. The exact arc length is {{(5/18) * 2 * pi * 18 = 10pi cm}}. Adding both straight radii ({{18 + 18 = 36 cm}}) gives the exact total perimeter {{10pi + 36 cm}}. This cannot be combined into a single multiple of {{pi}} because {{10pi}} (an irrational number) and {{36}} (a rational constant) are unlike terms.",
         markScheme: [
           {
-            point: "Simplifies {{100/360 = 5/18}} and calculates exact arc length {{10pi cm}}",
+            point: "Calculates the exact arc length {{10pi cm}}",
             keywords: ["10pi", "10π", "10 pi"],
           },
           {
@@ -115,7 +115,7 @@ export const morePapers: Paper[] = [
           "To convert {{cm^2}} to {{m^2}}, divide by {{100^2 = 10,000}}.",
         ],
         modelAnswer:
-          "The radius is {{r = 60 / 2 = 30 cm}}. Because the drum is open-topped, it has one circular base of area {{pi * 30^2 = 900pi cm^2}} and a curved wall of area {{2 * pi * 30 * 100 = 6,000pi cm^2}}. (a) Total external surface area = {{900pi + 6,000pi = 6,900pi cm^2}}. (b) Since {{1 m^2 = 10,000 cm^2}}, dividing by {{10,000}} gives {{6,900pi / 10,000 = 0.69pi m^2}}.",
+          "The radius is {{r = 60 / 2 = 30 cm}}. Because the drum is open-topped, it has one circular base of area {{pi * 30^2 = 900pi cm^2}} and a curved wall of area {{2 * pi * 30 * 100 = 6,000pi cm^2}}. (a) Total external surface area = {{900pi + 6,000pi = 6,900pi cm^2}}. (b) Since {{1 m^2 = 10,000 cm^2}}, dividing by {{10,000}} gives {{6,900pi ÷ 10,000 = 0.69pi m^2}}.",
         markScheme: [
           {
             point: "Halves diameter to {{r = 30 cm}} and finds single circular base {{900pi cm^2}}",
@@ -287,7 +287,7 @@ export const morePapers: Paper[] = [
           "Divide the capacity in litres by {{150}} to get minutes, then convert minutes to **hours**.",
         ],
         modelAnswer:
-          "Volume of the pool = {{12 * 5 * 1.5 = 90 m^3}}. Since {{1 m^3 = 1,000 \"litres\"}}, the capacity is {{90 * 1,000 = 90,000 \"litres\"}}. At {{150 \"litres\"}} per minute, the time taken is {{90,000 / 150 = 600}} minutes. Dividing by {{60}} converts this to {{600 / 60 = 10}} hours.",
+          "Volume of the pool = {{12 * 5 * 1.5 = 90 m^3}}. Since {{1 m^3 = 1,000 \"litres\"}}, the capacity is {{90 * 1,000 = 90,000 \"litres\"}}. At {{150 \"litres\"}} per minute, the time taken is {{90,000 ÷ 150 = 600}} minutes. Dividing by {{60}} converts this to {{600 / 60 = 10}} hours.",
         markScheme: [
           {
             point: "Calculates pool volume {{90 m^3}}",
@@ -367,7 +367,7 @@ export const morePapers: Paper[] = [
           "Find how many tiles are needed (floor area ÷ one tile area {{30 * 30}}), then divide by {{10}}.",
         ],
         modelAnswer:
-          "Converting to centimetres gives {{450 cm}} by {{360 cm}}, so the floor area is {{450 * 360 = 162,000 cm^2}} (or {{16.2 m^2}}). One tile has area {{30 * 30 = 900 cm^2}}, so the number of tiles needed is {{162,000 / 900 = 180}} tiles (check: {{15 * 12 = 180}}). Since tiles come in packs of {{10}}, {{180 / 10 = 18}} packs are required.",
+          "Converting to centimetres gives {{450 cm}} by {{360 cm}}, so the floor area is {{450 * 360 = 162,000 cm^2}} (or {{16.2 m^2}}). One tile has area {{30 * 30 = 900 cm^2}}, so the number of tiles needed is {{162,000 ÷ 900 = 180}} tiles (check: {{15 * 12 = 180}}). Since tiles come in packs of {{10}}, {{180 / 10 = 18}} packs are required.",
         markScheme: [
           {
             point: "Converts dimensions cleanly and finds floor area {{162,000 cm^2}} (or {{16.2 m^2}})",
@@ -641,13 +641,13 @@ export const morePapers: Paper[] = [
         guideRef: "area-volume-units",
         marks: 5,
         question:
-          "A solid metal bar is a prism of length {{1.5 m}} whose L-shaped cross-section is formed by removing a {{6 cm * 4 cm}} rectangle from a {{12 cm * 10 cm}} rectangle. The metal is melted down and poured into cylindrical moulds, each of internal volume {{500 ml}}. Showing all unit conversions clearly, calculate how many **complete** cylinders can be filled.",
+          "A solid metal bar is a prism of length {{1.5 m}} whose L-shaped cross-section is formed by removing a {{6 cm * 4 cm}} rectangle from a {{12 cm * 10 cm}} rectangle. The metal is melted down and poured into cylindrical moulds, each of internal volume {{500 ml}}. Showing all unit conversions clearly, calculate how many **complete** cylinders can be filled, and explain why you rounded up or down.",
         hints: [
           "Find the L-shaped cross-sectional area in {{cm^2}} by subtraction, and convert {{1.5 m}} into centimetres.",
           "Remember {{1 ml = 1 cm^3}}, and check carefully whether a decimal answer like {{28.8}} should be rounded up or rounded **down** for complete cylinders!",
         ],
         modelAnswer:
-          "Cross-sectional area = {{(12 * 10) - (6 * 4) = 120 - 24 = 96 cm^2}}. Converting the length gives {{1.5 m = 150 cm}}, so the volume of metal is {{96 * 150 = 14,400 cm^3}}. Since {{1 ml = 1 cm^3}}, this equals {{14,400 ml}}. Dividing by {{500 ml}} per mould gives {{14,400 / 500 = 28.8}}. Because {{0.8}} of a cylinder is incomplete (not enough metal left over for a 29th), we round down to **28 complete cylinders**.",
+          "Cross-sectional area = {{(12 * 10) - (6 * 4) = 120 - 24 = 96 cm^2}}. Converting the length gives {{1.5 m = 150 cm}}, so the volume of metal is {{96 * 150 = 14,400 cm^3}}. Since {{1 ml = 1 cm^3}}, this equals {{14,400 ml}}. Dividing by {{500 ml}} per mould gives {{14,400 ÷ 500 = 28.8}}. Because {{0.8}} of a cylinder is incomplete (not enough metal left over for a 29th), we round down to **28 complete cylinders**.",
         markScheme: [
           {
             point: "Calculates L-shaped cross-sectional area {{120 - 24 = 96 cm^2}}",
@@ -658,7 +658,7 @@ export const morePapers: Paper[] = [
             keywords: ["14,400", "14400"],
           },
           {
-            point: "Uses {{1 ml = 1 cm^3}} and divides {{14,400 / 500 = 28.8}}",
+            point: "Uses {{1 ml = 1 cm^3}} and divides {{14,400 ÷ 500 = 28.8}}",
             keywords: ["28.8"],
           },
           {

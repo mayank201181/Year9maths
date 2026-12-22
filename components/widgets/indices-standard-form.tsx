@@ -6,6 +6,11 @@ import { M, Readout, Segmented, Slider, Stepper, WidgetFrame, type WidgetDef } f
 const BASES = ["2", "3", "4", "5", "10"] as const;
 type BaseKey = (typeof BASES)[number];
 
+/** −4 → "⁻⁴": raises the digits as well as the minus sign. */
+function sup(n: number): string {
+  return (n < 0 ? "⁻" : "") + String(Math.abs(n)).replace(/\d/g, (d) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(d)]);
+}
+
 function fmtExactPower(base: number, exp: number): string {
   if (exp === 0) return "1";
   if (exp > 0) return (base ** exp).toLocaleString("en-GB");
@@ -15,8 +20,8 @@ function fmtExactPower(base: number, exp: number): string {
 function fmtDecimalPower(base: number, exp: number): string {
   const v = base ** exp;
   if (exp >= 0) return v.toLocaleString("en-GB");
-  if (v >= 0.001) return Number(v.toPrecision(4)).toString();
-  return v.toExponential(2);
+  const r = Number(v.toPrecision(4));
+  return `${Math.abs(r - v) > 1e-12 ? "≈ " : ""}${r}`;
 }
 
 function PowerStaircase() {
@@ -139,7 +144,7 @@ function PowerStaircase() {
                   fill={isSel ? "#ffffff" : isZero ? "var(--brand)" : "var(--ink)"}
                 >
                   {base}
-                  {e < 0 ? `⁻${Math.abs(e)}` : e === 0 ? "⁰" : e === 1 ? "¹" : e === 2 ? "²" : e === 3 ? "³" : "⁴"}
+                  {sup(e)}
                 </text>
                 <text
                   x={x + tileW / 2}
@@ -178,11 +183,11 @@ function ordinaryFromMantissa(tenths: number, exp: number): string {
 }
 
 function scaleHint(exp: number): string {
-  if (exp <= -5) return "Microscopic: size of a human red blood cell (m)";
-  if (exp === -4) return "Hair-thin: thickness of a human hair (m)";
+  if (exp <= -5) return "Hair-thin: thickness of a human hair (~7 × 10⁻⁵ m)";
+  if (exp === -4) return "Paper-thin: thickness of a sheet of paper (~1 × 10⁻⁴ m)";
   if (exp === -3) return "Millimetre scale: thickness of a coin (m)";
   if (exp === -2 || exp === -1) return "Centimetre scale: everyday pocket objects (m)";
-  if (exp === 0 || exp === 1) return "Human scale: height of a room or bus (m)";
+  if (exp === 0 || exp === 1) return "Human scale: height of a room or length of a bus (m)";
   if (exp === 2 || exp === 3) return "City scale: tall skyscrapers & kilometres (m)";
   if (exp === 4 || exp === 5) return "Regional scale: Singapore to neighbouring islands (m)";
   return "Planetary scale: radius of Earth (~6.4 × 10⁶ m)";
@@ -229,7 +234,9 @@ function StandardFormLab() {
         tab === "scale" ? (
           <span>
             <M>{`${mantStr} * 10^${exp < 0 ? `(${exp})` : exp}`}</M> = <strong>{ordStr}</strong>.{" "}
-            {exp >= 0
+            {exp === 0
+              ? "Power 0 means × 1 (10⁰ = 1), so the number does not change."
+              : exp > 0
               ? `Positive power +${exp} moves digits ${exp} place${exp === 1 ? "" : "s"} left (making the number large).`
               : `Negative power −${-exp} creates ${-exp} leading zero${-exp === 1 ? "" : "s"} before the first non-zero digit.`}
           </span>
@@ -274,7 +281,7 @@ function StandardFormLab() {
                 max={6}
                 step={1}
                 onChange={setExp}
-                format={(v) => (v < 0 ? `−${Math.abs(v)}` : `+${v}`)}
+                format={(v) => (v < 0 ? `−${Math.abs(v)}` : v > 0 ? `+${v}` : "0")}
               />
             </div>
 
@@ -301,7 +308,7 @@ function StandardFormLab() {
                       fontWeight={active ? 800 : 600}
                       fill={active ? "var(--brand)" : "var(--ink-2)"}
                     >
-                      10{p < 0 ? `⁻${Math.abs(p)}` : p === 0 ? "⁰" : p === 1 ? "¹" : p === 2 ? "²" : p === 3 ? "³" : p === 4 ? "⁴" : p === 5 ? "⁵" : "⁶"}
+                      10{sup(p)}
                     </text>
                   </g>
                 );
@@ -381,7 +388,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "standard-form-lab",
     title: "Standard Form Scale & See-Saw Adjuster",
-    blurb: "Explore huge and microscopic powers of 10 and practise balancing the see-saw when A leaves [1, 10).",
+    blurb: "Explore huge and microscopic powers of 10 and practise balancing the see-saw when A breaks the rule 1 ≤ A < 10.",
     Component: StandardFormLab,
   },
 ];

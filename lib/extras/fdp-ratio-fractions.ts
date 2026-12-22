@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "The number 142857 from {{1/7 = 0.142857142857...}} is a **cyclic number**: multiply it by 2, 3, 4, 5 or 6 and you get the exact same six digits rotated in a circle (285714, 428571, 571428, 714285, 857142) — and multiply by 7 to get 999999!",
     "Mathematically, 0.9̇ (`0.99999…`) is NOT 'just shy of 1' — it is **strictly equal to 1**! Let {{x = 0.999...}}, then {{10x - x = 9x = 9}}, so {{x = 1}}. There is no real number that fits between 0.9̇ and 1.",
-    "In base 12 (the dozenal system), {{1/3 = 0.4}} and {{1/6 = 0.2}} terminate cleanly — whether a fraction recurs depends on the number base we count in, not on the fraction itself!",
+    "In base 12 (the dozenal system), {{1/3 = 0.4}} and {{1/6 = 0.2}} terminate cleanly — whether a fraction recurs depends on the number base we count in as well as on the fraction itself!",
     "When Singapore's GST is 9%, retailers find the pre-tax price from a GST-inclusive receipt by dividing by {{1.09}}, because multiplying by {{0.91}} would undercount by {{1 - 1.09 * 0.91 = 0.0081}} (0.81%).",
     "Cancelling a factor like {{(x - 3)}} in {{(x^2 - 9)/(x - 3) = x + 3}} holds for every number *except* {{x = 3}}, where the original fraction creates a tiny invisible 'hole' ({{0/0}}) on its graph!",
   ],
@@ -55,12 +55,12 @@ export const extras: TopicExtras = {
         '<text x="155" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">Read</text>' +
         '<text x="155" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">clockwise →</text>' +
         '<rect x="276" y="46" width="264" height="184" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>' +
-        '<text x="294" y="72" font-size="12" font-weight="800" fill="var(--ink)">1/7 = 0.1̇42857̇   (starts at 1)</text>' +
-        '<text x="294" y="96" font-size="12" font-weight="700" fill="var(--ink)">2/7 = 0.2̇85714̇   (starts at 2)</text>' +
-        '<text x="294" y="120" font-size="12" font-weight="700" fill="var(--ink)">3/7 = 0.4̇28571̇   (starts at 4)</text>' +
-        '<text x="294" y="144" font-size="12" font-weight="700" fill="var(--ink)">4/7 = 0.5̇71428̇   (starts at 5)</text>' +
-        '<text x="294" y="168" font-size="12" font-weight="700" fill="var(--ink)">5/7 = 0.7̇14285̇   (starts at 7)</text>' +
-        '<text x="294" y="192" font-size="12" font-weight="700" fill="var(--ink)">6/7 = 0.8̇57142̇   (starts at 8)</text>' +
+        '<text x="294" y="72" font-size="12" font-weight="800" fill="var(--ink)">1/7 = 0.142857142857…   (starts at 1)</text>' +
+        '<text x="294" y="96" font-size="12" font-weight="700" fill="var(--ink)">2/7 = 0.285714285714…   (starts at 2)</text>' +
+        '<text x="294" y="120" font-size="12" font-weight="700" fill="var(--ink)">3/7 = 0.428571428571…   (starts at 4)</text>' +
+        '<text x="294" y="144" font-size="12" font-weight="700" fill="var(--ink)">4/7 = 0.571428571428…   (starts at 5)</text>' +
+        '<text x="294" y="168" font-size="12" font-weight="700" fill="var(--ink)">5/7 = 0.714285714285…   (starts at 7)</text>' +
+        '<text x="294" y="192" font-size="12" font-weight="700" fill="var(--ink)">6/7 = 0.857142857142…   (starts at 8)</text>' +
         '<text x="408" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="var(--good)">Same 6 digits, 6 starting gates!</text>' +
         '</svg>',
       caption: "Every proper seventh enters the exact same 6-digit remainder cycle at a different starting digit.",

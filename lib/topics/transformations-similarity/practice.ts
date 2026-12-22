@@ -429,8 +429,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "In a parallelogram, opposite sides are equal, so AB = CD and BC = DA. Diagonal AC is a common side shared by both triangles. Since all three pairs of corresponding sides are equal, the triangles are congruent by SSS.",
           markScheme: [
-            { point: "States opposite sides of a parallelogram are equal (AB = CD and BC = DA)", keywords: ["opposite sides", "ab = cd", "ab=cd", "bc = da", "bc=da"] },
-            { point: "States AC is a common / shared side", keywords: ["common side", "shared side", "common", "shared"] },
+            { point: "Gives two pairs of equal parts with a reason: opposite sides of a parallelogram (AB = CD and BC = DA), or alternate angles (∠BAC = ∠DCA and ∠BCA = ∠DAC), or one of each", keywords: ["opposite sides","ab = cd","ab=cd","bc = da","bc=da","alternate"] },
+            { point: "Gives the third fact needed: AC is a common / shared side (or the opposite angles ∠ABC and ∠CDA are equal)", keywords: ["common side", "shared side", "common", "shared"] },
             { point: "Concludes with a valid congruence condition (SSS, SAS, or ASA)", keywords: ["sss", "sas", "asa"] },
           ],
           commonError: "Simply stating 'they look identical' without justifying each of the three equal elements.",
@@ -703,9 +703,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Angle AEB = angle CED because they are vertically opposite angles. Angle BAE = angle DCE (and angle ABE = angle CDE) because they are alternate angles between parallel lines AB and DC. Since all three corresponding angles are equal (AAA), triangle ABE is similar to triangle CDE.",
           markScheme: [
-            { point: "Identifies vertically opposite angles at E are equal", keywords: ["vertically opposite"] },
-            { point: "Identifies alternate angles on the parallel lines are equal", keywords: ["alternate"] },
-            { point: "Concludes triangles are similar because all three corresponding angles are equal (AAA)", keywords: ["aaa", "three equal angles", "all three", "corresponding angles are equal"] },
+            { point: "Gives one pair of equal angles with its reason: ∠AEB = ∠CED (vertically opposite), or a pair of alternate angles because AB is parallel to DC", keywords: ["vertically opposite"] },
+            { point: "Gives a second pair of equal angles with its reason, e.g. ∠BAE = ∠DCE (alternate angles)", keywords: ["alternate"] },
+            { point: "Concludes the triangles are similar because matching angles are equal (AAA; two equal pairs are enough, since the third pair must then be equal too)", keywords: ["aaa", "three equal angles", "all three", "corresponding angles are equal"] },
           ],
           commonError: "Writing 'Z-angles' instead of the formal geometric term 'alternate angles'.",
         },

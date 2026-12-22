@@ -313,9 +313,9 @@ function InequalityRegionLab() {
                 <rect x={24} y={24} width={312} height={232} />
               </clipPath>
             </defs>
+            {polyPts ? <polygon points={polyPts} fill="var(--brand-soft)" opacity={0.75} /> : null}
             <PlaneGrid plane={plane} step={1} />
             <g clipPath={`url(#${clipId})`}>
-              {polyPts ? <polygon points={polyPts} fill="var(--brand-soft)" opacity={0.75} /> : null}
               <line
                 x1={px(-6)}
                 y1={py(m * -6 + c)}

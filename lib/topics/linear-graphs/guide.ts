@@ -36,10 +36,10 @@ export const guide: TopicGuide = {
         '<line x1="120" y1="220" x2="120" y2="28" stroke="var(--ink)" stroke-width="1.8"/>' +
         '<text x="307" y="189" font-size="12" font-weight="700" fill="var(--ink)">x</text>' +
         '<text x="116" y="22" font-size="12" font-weight="700" fill="var(--ink)">y</text>' +
-        '<text x="70" y="200" font-size="10" text-anchor="middle" fill="var(--ink-2)">−2</text>' +
+        '<text x="66" y="200" font-size="10" text-anchor="end" fill="var(--ink-2)">−2</text>' +
         '<text x="195" y="200" font-size="10" text-anchor="middle" fill="var(--ink-2)">3</text>' +
         '<text x="270" y="200" font-size="10" text-anchor="middle" fill="var(--ink-2)">6</text>' +
-        '<text x="111" y="129" font-size="10" text-anchor="end" fill="var(--ink-2)">2</text>' +
+        '<text x="111" y="139" font-size="10" text-anchor="end" fill="var(--ink-2)">2</text>' +
         '<text x="111" y="69" font-size="10" text-anchor="end" fill="var(--ink-2)">4</text>' +
         '<line x1="70" y1="35" x2="70" y2="215" stroke="var(--bad)" stroke-width="2.4" stroke-dasharray="6 4"/>' +
         '<line x1="45" y1="125" x2="295" y2="125" stroke="var(--good)" stroke-width="2.4" stroke-dasharray="6 4"/>' +
@@ -48,10 +48,10 @@ export const guide: TopicGuide = {
         '<circle cx="270" cy="185" r="5" fill="var(--brand)" stroke="var(--surface)" stroke-width="1.5"/>' +
         '<circle cx="195" cy="125" r="4.5" fill="var(--good)" stroke="var(--surface)" stroke-width="1.5"/>' +
         '<text x="128" y="60" font-size="11" font-weight="700" fill="var(--brand)">(0, 4)</text>' +
-        '<text x="270" y="175" font-size="11" font-weight="700" text-anchor="middle" fill="var(--brand)">(6, 0)</text>' +
+        '<text x="277" y="177" font-size="11" font-weight="700" fill="var(--brand)">(6, 0)</text>' +
         '<text x="204" y="118" font-size="10.5" font-weight="700" fill="var(--good)">(3, 2) check</text>' +
-        '<text x="260" y="118" font-size="11" font-weight="700" fill="var(--good)">y = 2</text>' +
-        '<text x="54" y="52" font-size="11" font-weight="700" fill="var(--bad)">x = −2</text>' +
+        '<text x="264" y="139" font-size="11" font-weight="700" fill="var(--good)">y = 2</text>' +
+        '<text x="65" y="52" font-size="11" font-weight="700" text-anchor="end" fill="var(--bad)">x = −2</text>' +
         '<rect x="330" y="24" width="212" height="202" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
         '<text x="344" y="48" font-size="13" font-weight="800" fill="var(--ink)">Cover-Up: 2x + 3y = 12</text>' +
         '<rect x="344" y="60" width="184" height="44" rx="7" fill="var(--brand-soft)"/>' +
@@ -155,11 +155,11 @@ export const guide: TopicGuide = {
         '<circle cx="260" cy="75" r="5" fill="var(--brand)" stroke="var(--surface)" stroke-width="1.5"/>' +
         '<circle cx="80" cy="235" r="4.5" fill="var(--bad)" stroke="var(--surface)" stroke-width="1.5"/>' +
         '<circle cx="80" cy="155" r="4.5" fill="var(--ink-2)" stroke="var(--surface)" stroke-width="1.5"/>' +
-        '<text x="128" y="185" font-size="10.5" font-weight="700" fill="var(--ink)">(1, 1)</text>' +
-        '<text x="266" y="72" font-size="10.5" font-weight="700" fill="var(--ink)">(4, 7)</text>' +
+        '<text x="117" y="189" font-size="10.5" font-weight="700" text-anchor="end" fill="var(--ink)">(1, 1)</text>' +
+        '<text x="267" y="89" font-size="10.5" font-weight="700" fill="var(--ink)">(4, 7)</text>' +
         '<text x="192" y="210" font-size="11" font-weight="700" text-anchor="middle" fill="var(--good)">run = 4 − 1 = 3</text>' +
         '<text x="265" y="140" font-size="11" font-weight="700" fill="var(--bad)">rise = 6</text>' +
-        '<text x="108" y="88" font-size="11" font-weight="700" fill="var(--ink-2)">y = 2x + 3 (parallel)</text>' +
+        '<text x="86" y="50" font-size="11" font-weight="700" fill="var(--ink-2)">y = 2x + 3 (parallel)</text>' +
         '<rect x="336" y="22" width="208" height="206" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
         '<text x="350" y="46" font-size="13" font-weight="800" fill="var(--ink)">Gradient &amp; Intercept</text>' +
         '<rect x="350" y="58" width="180" height="48" rx="7" fill="var(--brand-soft)"/>' +
@@ -281,11 +281,11 @@ export const guide: TopicGuide = {
         '</svg>',
       diagramCaption: "Units on the axes decode every graph: y-intercept carries the vertical unit ($), gradient carries vertical/horizontal ($/km).",
       whyItWorks:
-        "Dimensional analysis (tracking units) guarantees you never misinterpret a graph: dividing a vertical change in metres by a horizontal change in seconds literally produces metres per second (m/s), which is speed!",
+        "Tracking the units (dimensional analysis) tells you what a gradient measures: dividing a vertical change in metres by a horizontal change in seconds literally produces metres per second (m/s), which is speed!",
       keyPoints: [
         "The **{{y}}-intercept {{c}}** gives the **starting value or fixed charge** when the horizontal variable is {{0}}.",
         "The **gradient {{m}}** gives the **rate of change** — its unit is always **(vertical unit) per (horizontal unit)**.",
-        "On a **distance–time graph**: gradient = **speed**, horizontal line = **stationary**, negative gradient = **returning**.",
+        "On a **distance–time graph**: size of the gradient = **speed**, horizontal line = **stationary**, negative gradient = **returning** (a gradient of {{-20}} km/h means a speed of {{20}} km/h back towards the start).",
         "A **conversion graph** through {{(0, 0)}} shows direct proportion ({{y = kx}}), where {{k}} is the conversion factor.",
         "In exam 'interpret in context' questions, **always mention both the number AND the real-world quantity with units** (e.g. 'the cost increases by £3.50 per hour', never just 'the gradient is 3.5').",
       ],
@@ -316,10 +316,10 @@ export const guide: TopicGuide = {
         {
           title: "Speed from a distance–time graph",
           problem:
-            "A cyclist travels steadily from {{10}} km away from school to {{34}} km away from school between {{09:00}} and {{10:30}}. Calculate the gradient and interpret it in context.",
+            "A cyclist travels steadily from {{10}} km away from school to {{34}} km away from school between 09:00 and 10:30. Calculate the gradient and interpret it in context.",
           steps: [
             "Vertical change (distance): {{34 - 10 = 24}} km.",
-            "Horizontal change (time): {{10:30 - 09:00 = 1.5}} hours (be careful: {{1}} h {{30}} min is {{1.5}} h, NOT {{1.3}} h!).",
+            "Horizontal change (time): 10:30 − 09:00 = {{1.5}} hours (be careful: {{1}} h {{30}} min is {{1.5}} h, NOT {{1.3}} h!).",
             "Gradient {{= 24 / 1.5 = 16}} km/h.",
           ],
           answer: "Gradient is {{16}}, meaning the cyclist travels at a constant speed of **{{16}} km/h**.",
@@ -341,7 +341,7 @@ export const guide: TopicGuide = {
           "Test {{(2, 5)}} in {{y >= x}}: is {{5 >= 2}}? YES! So the entire half-plane above the line {{y = x}} satisfies {{y >= x}}. Because {{>=}} includes 'or equal to', points *on* the line count — so draw a **solid** line.",
       },
       body:
-        "A linear equation like {{x + y = 5}} defines a 1D **line**. Replacing {{=}} with {{<, <=, >, >=}} defines an entire 2D **half-plane (region)** on one side of that boundary line.\n\n**The 4-step method for plotting an inequality region:**\n1. **Draw the boundary line** by temporarily swapping the inequality sign for {{=}} (e.g. for {{2x + y < 6}}, plot {{2x + y = 6}}).\n2. **Choose solid vs dashed:**\n   - **Solid line (───)** for **{{<=}}** or **{{>=}}** (boundary points are *included*).\n   - **Dashed line (- - -)** for **{{<}}** or **{{>}}** (boundary points are *excluded*).\n3. **Test one point not on the line** — **{{(0, 0)}}** is the easiest whenever the line does not pass through the origin!\n   - Substitute its coordinates into the inequality.\n   - If the statement is **true**, that side is the **wanted** region; if **false**, the **other** side is wanted.\n4. **Read the shading instruction carefully!** In UK/IGCSE exams, read whether you are asked to shade the *wanted* region OR leave the wanted region **unshaded** (shading out the unwanted parts) and label it **{{R}}**.\n\n**Simultaneous inequality regions:**\nWhen two or three inequalities hold together (such as {{x >= 1}}, {{y < 4}}, and {{y >= x}}), the solution region **{{R}}** is the overlap where **ALL** inequalities are true at once. **Integer points** inside {{R}} are lattice points {{(x, y)}} with whole-number coordinates — remember that points on a **solid** boundary count, whereas points on a **dashed** boundary do **NOT** count!",
+        "A linear equation like {{x + y = 5}} defines a 1D **line**. Replacing {{=}} with {{<, <=, >, >=}} defines an entire 2D **half-plane (region)** on one side of that boundary line.\n\n**The 4-step method for plotting an inequality region:**\n1. **Draw the boundary line** by temporarily swapping the inequality sign for {{=}} (e.g. for {{2x + y < 6}}, plot {{2x + y = 6}}).\n2. **Choose solid vs dashed:**\n   - **Solid line (───)** for **{{<=}}** or **{{>=}}** (boundary points are *included*).\n   - **Dashed line (- - -)** for **{{<}}** or **{{>}}** (boundary points are *excluded*).\n3. **Test one point not on the line** — **{{(0, 0)}}** is the easiest whenever the line does not pass through the origin!\n   - Substitute its coordinates into the inequality.\n   - If the statement is **true**, that side is the **wanted** region; if **false**, the **other** side is wanted.\n4. **Read the shading instruction carefully!** In UK/IGCSE exams, read whether you are asked to shade the *wanted* region OR leave the wanted region **unshaded** (shading out the unwanted parts) and label it **{{R}}**.\n\n**Simultaneous inequality regions:**\nWhen two or three inequalities hold together (such as {{x >= 1}}, {{y < 4}}, and {{y >= x}}), the solution region **{{R}}** is the overlap where **ALL** inequalities are true at once. **Integer points** inside {{R}} are lattice points {{(x, y)}} whose coordinates are both integers (positive, negative or zero) — remember that points on a **solid** boundary count, whereas points on a **dashed** boundary do **NOT** count!",
       diagram:
         '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shaded triangular inequality region R bounded by solid x = 1, dashed y = 4, and solid y = x">' +
         '<rect x="0" y="0" width="560" height="250" rx="10" fill="var(--surface)"/>' +
@@ -358,21 +358,21 @@ export const guide: TopicGuide = {
         '<line x1="85" y1="242" x2="85" y2="35" stroke="var(--ink)" stroke-width="1.8"/>' +
         '<text x="311" y="209" font-size="12" font-weight="700" fill="var(--ink)">x</text>' +
         '<text x="81" y="29" font-size="12" font-weight="700" fill="var(--ink)">y</text>' +
-        '<text x="121" y="220" font-size="10" text-anchor="middle" fill="var(--ink-2)">1</text>' +
+        '<text x="117" y="220" font-size="10" text-anchor="end" fill="var(--ink-2)">1</text>' +
         '<text x="157" y="220" font-size="10" text-anchor="middle" fill="var(--ink-2)">2</text>' +
         '<text x="229" y="220" font-size="10" text-anchor="middle" fill="var(--ink-2)">4</text>' +
-        '<text x="77" y="81" font-size="10" text-anchor="end" fill="var(--ink-2)">4</text>' +
+        '<text x="77" y="91" font-size="10" text-anchor="end" fill="var(--ink-2)">4</text>' +
         '<text x="77" y="177" font-size="10" text-anchor="end" fill="var(--ink-2)">1</text>' +
         '<line x1="121" y1="45" x2="121" y2="237" stroke="var(--brand)" stroke-width="2.8"/>' +
         '<line x1="49" y1="77" x2="301" y2="77" stroke="var(--bad)" stroke-width="2.6" stroke-dasharray="7 5"/>' +
         '<line x1="49" y1="237" x2="265" y2="45" stroke="var(--good)" stroke-width="2.8"/>' +
-        '<text x="150" y="102" font-size="18" font-weight="800" fill="var(--brand)">R</text>' +
+        '<text x="128" y="99" font-size="18" font-weight="800" fill="var(--brand)">R</text>' +
         '<circle cx="157" cy="109" r="4.5" fill="var(--good)" stroke="var(--surface)" stroke-width="1.5"/>' +
-        '<text x="165" y="114" font-size="10.5" font-weight="700" fill="var(--good)">(2, 3) ✓</text>' +
+        '<text x="152" y="98" font-size="10.5" font-weight="700" fill="var(--good)">(2, 3) ✓</text>' +
         '<circle cx="85" cy="205" r="4" fill="var(--bad)"/>' +
         '<text x="268" y="69" font-size="10.5" font-weight="700" fill="var(--bad)">y = 4</text>' +
         '<text x="125" y="57" font-size="10.5" font-weight="700" fill="var(--brand)">x = 1</text>' +
-        '<text x="255" y="100" font-size="10.5" font-weight="700" fill="var(--good)">y = x</text>' +
+        '<text x="216" y="106" font-size="10.5" font-weight="700" fill="var(--good)">y = x</text>' +
         '<rect x="330" y="22" width="214" height="206" rx="10" fill="var(--surface-2)" stroke="var(--line)"/>' +
         '<text x="344" y="46" font-size="13" font-weight="800" fill="var(--ink)">Region R Inequalities</text>' +
         '<text x="344" y="72" font-size="11.5" font-weight="700" fill="var(--brand)">───  x ≥ 1  (solid, right)</text>' +
@@ -412,7 +412,7 @@ export const guide: TopicGuide = {
           ],
           answer: "{{(0, 0)}} is inside the region; {{(3, 2)}} is outside; boundary is dashed.",
           yourTurn: {
-            question: "Which side of {{3x - y <= 6}} contains the point {{(3, 2)}}? Evaluate {{3x - y}} at {{(3, 2)}}.",
+            question: "Is the point {{(3, 2)}} in the region {{3x - y <= 6}}? To find out, work out the value of {{3x - y}} at {{(3, 2)}} and type that value.",
             answer: { type: "number", value: 7, display: "7" },
             solution: "{{3(3) - 2 = 9 - 2 = 7}}. Since {{7 <= 6}} is false, {{(3, 2)}} is outside the region.",
           },
@@ -466,19 +466,19 @@ export const guide: TopicGuide = {
       "List or count integer coordinate pairs inside a region {{R}}, carefully respecting solid vs dashed boundaries.",
     ],
     misconceptions: [
-      { wrong: "The line {{x = 4}} is horizontal because the {{x}}-axis is horizontal.", right: "{{x = 4}} is a **vertical** line! Every point on it — {{(4, 0), (4, 1), (4, 2)}} — sits vertically above {{x = 4}}." },
+      { wrong: "The line {{x = 4}} is horizontal because the {{x}}-axis is horizontal.", right: "{{x = 4}} is a **vertical** line! Every point on it — such as {{(4, -1), (4, 0), (4, 2)}} — has {{x}}-coordinate {{4}}, so the points stack straight up and down." },
       { wrong: "Gradient is run divided by rise: {{(x_2 - x_1)/(y_2 - y_1)}}.", right: "Gradient is always **rise over run**: {{m = (y_2 - y_1)/(x_2 - x_1)}} — vertical change on top!" },
       { wrong: "The gradient of {{3y = 6x + 9}} is {{6}} and its {{y}}-intercept is {{9}}.", right: "Always isolate **single {{y}}** first! Dividing by {{3}} gives {{y = 2x + 3}}, so {{m = 2}} and {{c = 3}}." },
       { wrong: "If a graph goes up 2 grid squares and right 1 grid square, the gradient is {{2}}.", right: "Check the **axis scales**! If 1 vertical square = {{10}} metres and 1 horizontal square = {{2}} seconds, the gradient is {{20 / 2 = 10}} m/s, not {{2}}." },
-      { wrong: "For {{2x - y <= 4}}, the '{{<=}}' sign means shade *below* the line.", right: "Because {{y}} is **negative**, rearranging flips the sign: {{y >= 2x - 4}} (which is **above** the line!). Always verify with a test point like {{(0, 0)}}." },
-      { wrong: "In {{y = 5 - 3x}}, the gradient is {{5}} and the {{y}}-intercept is {{-3}}.", right: "The gradient is ALWAYS the coefficient of **{{x}}**, regardless of order! Here {{m = -3}} and {{c = 5}}." },
+      { wrong: "For {{2x - y <= 4}}, the '{{<=}}' sign means shade *below* the line.", right: "Because the {{y}}-term is **negative** ({{-y}}), dividing by {{-1}} flips the sign: {{y >= 2x - 4}} (which is **above** the line!). Always verify with a test point like {{(0, 0)}}." },
+      { wrong: "In {{y = 5 - 3x}}, the gradient is {{5}} and the {{y}}-intercept is {{-3}}.", right: "Once {{y}} is on its own, the gradient is ALWAYS the coefficient of **{{x}}**, regardless of order! Here {{m = -3}} and {{c = 5}}." },
     ],
     examMistakes: [
       "Mixing up the order of subtraction in {{m = (y_2 - y_1)/(x_2 - x_1)}} (computing {{y_2 - y_1}} on top but {{x_1 - x_2}} on the bottom) — flips the sign of the gradient!",
       "Forgetting to include the minus sign in {{y = 7 - 2x}} and writing {{m = 2}} instead of {{m = -2}}.",
       "Writing 'the gradient is 4' instead of interpreting it in context with units ('the hire cost increases by £4 per hour').",
       "Converting {{1}} hour {{30}} minutes into {{1.3}} hours instead of {{1.5}} hours when calculating speed from a distance–time graph.",
-      "Drawing a solid line instead of a dashed line for a strict inequality ({{<}} or {{>}}) — costs a guaranteed mark on graph questions.",
+      "Drawing a solid line instead of a dashed line for a strict inequality ({{<}} or {{>}}) — it wrongly shows the boundary points as included. (Many exams expect the right line style. The Edexcel IGCSE specification says it is not required, but it is still good practice.)",
       "Counting an integer point that sits on a **dashed** boundary line as inside the region {{R}}.",
       "Shading the wanted region when the exam question explicitly asked you to 'shade the unwanted regions and leave {{R}} unshaded'.",
     ],
@@ -500,9 +500,9 @@ export const guide: TopicGuide = {
       },
     ],
     realWorld: [
-      { emoji: "🚕", title: "Ride-Hailing & Utility Tariffs", detail: "Taxi meters, electricity bills, and plumber invoices all follow C = mx + c: a fixed standing/flag-fall charge c plus a constant rate m per km, kWh, or hour." },
+      { emoji: "🚕", title: "Ride-Hailing & Utility Tariffs", detail: "Taxi meters, electricity bills, and plumber invoices can all be modelled by C = mx + c: a fixed standing/flag-fall charge c plus a constant rate m per km, kWh, or hour." },
       { emoji: "🚅", title: "Train Timetables & Distance–Time Graphs", detail: "Rail planners plot every train as a line on a distance–time chart: steeper slopes mean express trains, flat segments show station stops, and crossings show where trains pass each other." },
-      { emoji: "💱", title: "Currency & Unit Conversion", detail: "Live exchange charts (e.g. SGD to AUD or °C to °F) are linear functions — SGD↔AUD passes through (0, 0), whereas °F = 1.8°C + 32 has y-intercept 32." },
+      { emoji: "💱", title: "Currency & Unit Conversion", detail: "Conversion graphs (e.g. SGD to AUD at one fixed rate, or °C to °F) are straight lines — SGD↔AUD passes through (0, 0), whereas °F = 1.8°C + 32 has y-intercept 32." },
       { emoji: "🏭", title: "Linear Programming & Budget Constraints", detail: "Airlines, factories, and nutritionists plot simultaneous inequality regions (like budget ≤ $500 and weight ≤ 20 kg) to find the optimal mix inside the feasible region R." },
     ],
     videos: [
@@ -518,7 +518,7 @@ export const guide: TopicGuide = {
       { name: "Parallel Lines Condition", formula: "{{m_1 = m_2}}", note: "Equal gradients after rewriting both lines as {{y = mx + c}}" },
       { name: "Horizontal Line", formula: "{{y = k}}", note: "Parallel to the {{x}}-axis; gradient {{m = 0}}" },
       { name: "Vertical Line", formula: "{{x = k}}", note: "Parallel to the {{y}}-axis; gradient is not defined (run = 0)" },
-      { name: "Speed on Distance–Time Graph", formula: "{{\"Speed\" = \"Change in distance\" / \"Change in time\"}}", note: "Equals the gradient of the line segment" },
+      { name: "Speed on Distance–Time Graph", formula: "{{\"Speed\" = \"Change in distance\" / \"Change in time\"}}", note: "Equals the gradient of the line segment (if it slopes down, leave out the minus sign)" },
       { name: "Direct Proportion Graph", formula: "{{y = kx}}", note: "Straight line passing through the origin {{(0, 0)}}" },
       { name: "Inclusive Boundary", formula: "{{y <= mx + c}} or {{y >= mx + c}}", note: "Draw a SOLID line; points on the boundary are included" },
       { name: "Strict Boundary", formula: "{{y < mx + c}} or {{y > mx + c}}", note: "Draw a DASHED line; points on the boundary are excluded" },

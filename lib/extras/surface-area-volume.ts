@@ -1,13 +1,13 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "Why does rolling a single sheet of paper the short way hold **over 40% more** popcorn than rolling the exact same sheet the tall way—and why did Archimedes ask for a cylinder and sphere to be carved on his tombstone?",
+  hook: "Why does rolling a single sheet of A4 paper the short way hold **over 40% more** popcorn than rolling the exact same sheet the tall way—and why did Archimedes ask for a cylinder and sphere to be carved on his tombstone?",
   didYouKnow: [
     "If you cut a soda can's label and lay it flat, it is a perfect rectangle whose width is {{2pi r}}—and real beverage companies choose the height-to-radius ratio carefully to save thousands of tonnes of aluminium every year.",
-    "One **cubic metre** of water ({{1 m^3 = 1,000 \"litres\"}}) weighs **one metric tonne** ({{1,000 kg}})! That is why rooftop swimming pools require massive steel beams underneath.",
+    "One **cubic metre** of water ({{1 m^3 = 1,000 \"litres\"}}) weighs **one metric tonne** ({{1,000 kg}})! That is why rooftop swimming pools need very strong supports underneath.",
     "A cone and a square pyramid with the same base area and height have the exact same volume {{(1/3)Ah}}, even though one has curved walls and the other has flat triangular faces (Cavalieri's Principle).",
     "In 1999, NASA lost the $125 million Mars Climate Orbiter because one engineering team used imperial units while another used metric units—proof that unit discipline saves spacecraft!",
-    "When NASA grinds telescope mirrors, the glass thickness error interval is narrower than {{0.00001 mm}}—less than one-thousandth the width of a human hair.",
+    "The main mirror of the Hubble Space Telescope had to be polished until its curved surface was accurate to about {{0.00001 mm}} (10 nanometres)—thousands of times smaller than the width of a human hair.",
   ],
   activities: [
     {
@@ -62,16 +62,14 @@ export const extras: TopicExtras = {
   <line x1="204" y1="125" x2="250" y2="125" stroke="var(--ink-2)" stroke-width="2.2"/>
   <polygon points="250,119 262,125 250,131" fill="var(--ink-2)"/>
   <text x="232" y="114" font-size="11" font-weight="700" fill="var(--ink-2)" text-anchor="middle">flatten</text>
-  <!-- Right: Unrolled sector of radius l=105 centred at (385, 62), spanning 130 deg downward -->
-  <!-- -155 deg to -25 deg? In SVG y-down, +25 deg is down-right, +155 deg is down-left -->
-  <!-- Centre (395, 58), R=118. Angle 30 deg: (395+102.2, 58+59) = (497.2, 117). Angle 150 deg: (395-102.2, 58+59) = (292.8, 117) -->
-  <path d="M 395 58 L 497.2 117 A 118 118 0 0 1 292.8 117 Z" fill="var(--surface)" stroke="var(--bad)" stroke-width="2.4" stroke-linejoin="round"/>
-  <path d="M 497.2 117 A 118 118 0 0 1 292.8 117" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round"/>
-  <text x="458" y="80" font-size="13" font-weight="800" fill="var(--bad)">l</text>
-  <text x="332" y="80" font-size="13" font-weight="800" fill="var(--bad)">l</text>
-  <text x="395" y="196" font-size="13" font-weight="800" fill="var(--brand)" text-anchor="middle">Arc length = 2πr</text>
-  <text x="395" y="130" font-size="14" font-weight="800" fill="var(--ink)" text-anchor="middle">Area = (1/2) × arc × l</text>
-  <text x="395" y="152" font-size="15" font-weight="800" fill="var(--good)" text-anchor="middle">= (1/2)(2πr)l = πrl</text>
+  <!-- Right: true net of the cone on the left. l = sqrt(58^2 + 138^2) = 149.7, angle = 360 x 58 / 149.7 = 139.5 deg, centre (409, 30) -->
+  <path d="M 409 30 L 549.4 81.8 A 149.7 149.7 0 0 1 268.6 81.8 Z" fill="var(--surface)" stroke="var(--bad)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 549.4 81.8 A 149.7 149.7 0 0 1 268.6 81.8" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round"/>
+  <text x="486" y="50" font-size="13" font-weight="800" fill="var(--bad)">l</text>
+  <text x="328" y="50" font-size="13" font-weight="800" fill="var(--bad)">l</text>
+  <text x="409" y="200" font-size="13" font-weight="800" fill="var(--brand)" text-anchor="middle">Arc length = 2πr</text>
+  <text x="409" y="110" font-size="14" font-weight="800" fill="var(--ink)" text-anchor="middle">Area = (1/2) × arc × l</text>
+  <text x="409" y="134" font-size="15" font-weight="800" fill="var(--good)" text-anchor="middle">= (1/2)(2πr)l = πrl</text>
   <text x="395" y="232" font-size="12" fill="var(--ink-2)" text-anchor="middle">Slant height l becomes the radius of the flat sector!</text>
 </svg>`,
       caption:

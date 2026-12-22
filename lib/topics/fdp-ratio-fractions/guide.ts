@@ -59,13 +59,13 @@ export const guide: TopicGuide = {
         '<text x="418" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">RECURRING (other prime factor)</text>' +
         '<text x="418" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">5/12 = 5 / (2² × 3)</text>' +
         '<text x="418" y="100" text-anchor="middle" font-size="11" fill="var(--ink-2)">Factor 3 never divides 10ⁿ</text>' +
-        '<text x="418" y="119" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">= 0.416666… = 0.416̇ (loops!)</text>' +
+        '<text x="418" y="119" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">= 0.416666… (6 loops forever!)</text>' +
         '<rect x="16" y="144" width="528" height="94" rx="10" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.5"/>' +
-        '<text x="280" y="164" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Converting x = 0.27̇ = 0.27777… back to a fraction</text>' +
-        '<text x="40" y="187" font-size="12" font-weight="700" fill="var(--ink)">100x  =  27 . 7777…</text>' +
-        '<text x="40" y="206" font-size="12" font-weight="700" fill="var(--ink)">− 10x  =   2 . 7777…</text>' +
+        '<text x="280" y="164" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Converting x = 0.27777… back to a fraction</text>' +
+        '<text y="187" font-size="12" font-weight="700" fill="var(--ink)"><tspan x="92" text-anchor="end">100x</tspan><tspan x="99">=</tspan><tspan x="136" text-anchor="end">27</tspan><tspan x="136">.7777…</tspan></text>' +
+        '<text y="206" font-size="12" font-weight="700" fill="var(--ink)"><tspan x="92" text-anchor="end">− 10x</tspan><tspan x="99">=</tspan><tspan x="136" text-anchor="end">2</tspan><tspan x="136">.7777…</tspan></text>' +
         '<line x1="36" y1="213" x2="215" y2="213" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="40" y="230" font-size="12" font-weight="800" fill="var(--good)"> 90x  =  25 . 0000…</text>' +
+        '<text y="230" font-size="12" font-weight="800" fill="var(--good)"><tspan x="92" text-anchor="end">90x</tspan><tspan x="99">=</tspan><tspan x="136" text-anchor="end">25</tspan><tspan x="136">.0000…</tspan></text>' +
         '<rect x="242" y="176" width="84" height="34" rx="8" fill="var(--surface)" stroke="var(--good)" stroke-width="1.2"/>' +
         '<text x="284" y="191" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">Same tails</text>' +
         '<text x="284" y="204" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">cancel to 0!</text>' +
@@ -108,7 +108,7 @@ export const guide: TopicGuide = {
         },
       ],
       whyItWorks:
-        "A terminating decimal with {{k}} decimal places is simply an integer divided by {{10^k = 2^k * 5^k}}. So {{p/q}} can equal an integer over {{10^k}} if and only if every prime factor of the reduced denominator {{q}} already divides {{2^k * 5^k}} — meaning {{q}} can have no primes other than 2 and 5. Meanwhile, subtracting {{100x - 10x}} works because shifting by one full period aligns every single infinitely-many digit identically after the decimal point.",
+        "A terminating decimal with {{k}} decimal places is simply an integer divided by {{10^k = 2^k * 5^k}}. So {{p/q}} can equal an integer over {{10^k}} if and only if the reduced denominator {{q}} divides {{2^k * 5^k}} — meaning {{q}} can have no primes other than 2 and 5. Meanwhile, subtracting {{100x - 10x}} works because shifting by one full period aligns every single infinitely-many digit identically after the decimal point.",
       keyPoints: [
         "Always simplify {{p/q}} first — e.g. {{9/15 = 3/5}} terminates even though 15 has a factor of 3.",
         "Terminating test: reduced denominator has ONLY prime factors 2 and/or 5.",
@@ -384,16 +384,16 @@ export const guide: TopicGuide = {
         "2. **Change** {{÷}} to {{*}}.\n" +
         "3. **Flip** the second fraction upside down.\n" +
         "4. **Factorise**, cancel common factors, and multiply across!\n\n" +
-        "> **Careful**: Never cancel *before* flipping a division! Flip first, then cancel.",
+        "> **Careful**: Never cross-cancel *before* flipping a division! Flip first, then cancel.",
       diagram:
         '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Legal vs illegal cancelling in algebraic fractions and Keep-Change-Flip division">' +
         '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>' +
         '<text x="280" y="23" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Algebraic Fractions: Factorise First, Cancel Only Factors!</text>' +
         '<rect x="16" y="38" width="252" height="96" rx="10" fill="var(--surface-2)" stroke="var(--bad)" stroke-width="1.6"/>' +
         '<text x="142" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">✗ NEVER Cancel Across + or −</text>' +
-        '<text x="142" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">(x + 6) / x  ≠  6</text>' +
-        '<line x1="89" y1="88" x2="103" y2="70" stroke="var(--bad)" stroke-width="2"/>' +
-        '<line x1="145" y1="88" x2="159" y2="70" stroke="var(--bad)" stroke-width="2"/>' +
+        '<text y="83" font-size="14" font-weight="700" fill="var(--ink)"><tspan x="99" text-anchor="end">(</tspan><tspan x="104" text-anchor="middle">x</tspan><tspan x="112">+ 6) /</tspan><tspan x="156" text-anchor="middle">x</tspan><tspan x="169">≠ 6</tspan></text>' +
+        '<line x1="99" y1="88" x2="109" y2="70" stroke="var(--bad)" stroke-width="2"/>' +
+        '<line x1="151" y1="88" x2="161" y2="70" stroke="var(--bad)" stroke-width="2"/>' +
         '<text x="142" y="106" text-anchor="middle" font-size="11" fill="var(--ink-2)">Test x = 2: (2 + 6)/2 = 4 ≠ 6</text>' +
         '<text x="142" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">x is a TERM here, not a factor!</text>' +
         '<rect x="292" y="38" width="252" height="96" rx="10" fill="var(--surface-2)" stroke="var(--good)" stroke-width="1.6"/>' +
@@ -451,7 +451,7 @@ export const guide: TopicGuide = {
         "NEVER cancel individual terms separated by + or − signs.",
         "Always factorise both numerator and denominator completely before cancelling.",
         "Look out for difference of two squares: {{x^2 - a^2 = (x - a)(x + a)}}.",
-        "For division, flip the second fraction BEFORE cancelling anything.",
+        "For division, flip the second fraction BEFORE any cross-cancelling.",
       ],
       strategies: [
         "Substitute a small test number (like {{x = 2}} or {{x = 3}}) into both the original and your simplified fraction — if the values differ, catch the mistake immediately!",
@@ -497,7 +497,7 @@ export const guide: TopicGuide = {
       { wrong: "Never write: A 5% increase has multiplier 1.5.", right: "Write instead: 5% is {{0.05}}, so a 5% increase has multiplier **1.05** (1.5 would be a 50% increase!)." },
       { wrong: "Never write: To undo a 20% sale discount, add 20% back onto the sale price.", right: "Write instead: The sale price is 80% of the original, so **divide by 0.8** to recover 100%." },
       { wrong: "Never write: If {{a : b = 3 : 5}}, then {{a}} is {{3/5}} of the total.", right: "Write instead: Total parts = {{3 + 5 = 8}}, so {{a}} is **{{3/8}}** of the total." },
-      { wrong: "Never write: {{(x + 5)/x = 5}} by crossing out the {{x}}s.", right: "Write instead: You cannot cancel across `+`; {{(x + 5)/x = 1 + 5/x}} (already simplified as a single fraction)." },
+      { wrong: "Never write: {{(x + 5)/x = 5}} by crossing out the {{x}}s.", right: "Write instead: You cannot cancel across `+`. {{(x + 5)/x}} is already in its simplest form (split up, it is {{1 + 5/x}}, not 5)." },
       { wrong: "Never write: {{(a)/(b) ÷ (c)/(d) = (b)/(a) * (c)/(d)}} (flipping the first fraction).", right: "Write instead: Always flip the **second** fraction (the divisor): {{(a)/(b) * (d)/(c)}}." },
     ],
     examMistakes: [
@@ -506,7 +506,7 @@ export const guide: TopicGuide = {
       "Using simple interest instead of compound multipliers (multiplying a 10% rise by 3 years to get +30% instead of {{1.1^3 = 1.331}}, i.e. +33.1%).",
       "Dividing by the *new* value instead of the *original* value when computing percentage increase or decrease.",
       "Forgetting to convert ratio quantities into the same units (e.g. simplifying `40 cm : 2 m` as `20 : 1` instead of `40 cm : 200 cm = 1 : 5`).",
-      "Cancelling before flipping when dividing algebraic fractions.",
+      "Cross-cancelling before flipping when dividing algebraic fractions.",
       "Dropping a factor of 1 when an entire numerator cancels out (e.g. writing {{(x + 2)/(3(x + 2)) = 3}} instead of {{1/3}}).",
     ],
     mnemonics: [

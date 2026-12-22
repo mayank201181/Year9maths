@@ -69,13 +69,13 @@ export const morePapers: Paper[] = [
         guideRef: "pythagoras-theorem",
         marks: 3,
         question:
-          "A triangular metal bracket has side lengths {{10 cm}}, {{24 cm}}, and {{27 cm}}. Use the converse of Pythagoras' theorem to determine whether the bracket contains a right angle. Show all working clearly and state a full conclusion.",
+          "A triangular metal bracket has side lengths {{10 cm}}, {{24 cm}}, and {{27 cm}}. Use Pythagoras' theorem to determine whether the bracket contains a right angle. Show all working clearly and state a full conclusion.",
         hints: [
           "Square and add the two shorter sides separately: compute {{10^2 + 24^2}}.",
           "Compute the square of the longest side ({{27^2}}) and compare the two totals directly.",
         ],
         modelAnswer:
-          "Sum of squares of the two shorter sides: 10² + 24² = 100 + 576 = 676. Square of the longest side: 27² = 729. Since 676 ≠ 729 (a² + b² ≠ c²), by the converse of Pythagoras' theorem the bracket is NOT right-angled.",
+          "Sum of squares of the two shorter sides: 10² + 24² = 100 + 576 = 676. Square of the longest side: 27² = 729. Since 676 ≠ 729, a² + b² ≠ c². Every right-angled triangle fits a² + b² = c², so the bracket is NOT right-angled.",
         markScheme: [
           {
             point: "Calculates {{10^2 + 24^2 = 100 + 576 = 676}}",
@@ -363,7 +363,7 @@ export const morePapers: Paper[] = [
             keywords: ["24 × 0.5", "24 * 0.5", "o / 24", "o/24", "= 12"],
           },
           {
-            point: "States {{cos(60°) = 0.5}} (or {{1/2}}) because the {{12 cm}} side is adjacent to {{60°}}",
+            point: "States {{cos(60°) = 0.5}} (or {{1/2}}) with a reason, e.g. the {{12 cm}} side is adjacent to {{60°}}, or {{cos(60°) = sin(30°)}} because {{30°}} and {{60°}} add up to {{90°}}",
             keywords: ["adjacent to 60", "12 / 24", "12/24", "= 0.5", "= 1/2"],
           },
         ],
@@ -670,7 +670,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Using the side length {{15 cm}} instead of the base diagonal {{17 cm}} when computing {{tan(theta)}}, or using the rounded {{19.7 cm}} inside {{sin^(-1)(10 / 19.7)}}.",
+          "Using the side length {{15 cm}} instead of the base diagonal {{17 cm}} when computing {{tan(theta)}}. ({{sin^(-1)(10 / 19.7)}} happens to round to {{30.5°}} here too, but using a rounded length early can change the last digit.)",
       },
     ],
   },

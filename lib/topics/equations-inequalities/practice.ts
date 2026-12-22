@@ -183,7 +183,7 @@ export const practice: TopicPractice = {
       question: "Solve the inequality {{-3x <= 18}}.",
       answer: {
         type: "text",
-        accept: ["x >= -6", "-6 <= x"],
+        accept: ["x >= -6","-6 <= x","x => -6","-6 =< x"],
         display: "{{x >= -6}}",
       },
       traps: [
@@ -515,7 +515,7 @@ export const practice: TopicPractice = {
           question: "Solve the inequality {{5x - 9 >= 2x + 6}}.",
           answer: {
             type: "text",
-            accept: ["x >= 5", "5 <= x"],
+            accept: ["x >= 5","5 <= x","x => 5","5 =< x"],
             display: "{{x >= 5}}",
           },
           hints: [
@@ -685,7 +685,7 @@ export const practice: TopicPractice = {
             "Expand {{(x - 1)(x + 4)}}, subtract {{6}} to make {{= 0}}, then factorise.",
           ],
           modelAnswer:
-            "The zero-product property ONLY works when the right-hand side is equal to 0 (not 6), because many factor pairs multiply to 6 without either factor being 6. Expanding gives {{x^2 + 3x - 4 = 6}}, so {{x^2 + 3x - 10 = 0}}. Factorising gives {{(x + 5)(x - 2) = 0}}, so the true solutions are {{x = -5}} and {{x = 2}}.",
+            "The zero-product property ONLY works when the right-hand side is equal to 0 (not 6), because many factor pairs multiply to 6 without either factor being 6. Expanding gives {{x^2 + 3x - 4 = 6}}, so {{x^2 + 3x - 10 = 0}}. Factorising gives {{(x + 5)(x - 2) = 0}}, so the true solutions are {{x = -5}} and {{x = 2}}; Noah's {{x + 4 = 6}} does give {{x = 2}}, but only by luck, because {{1 * 6 = 6}}. His {{x - 1 = 6}} gives {{x = 7}}, which fails, because {{6 * 11 = 66}}.",
           markScheme: [
             {
               point: "Explains the right-hand side must equal {{0}} for the zero-product property",
@@ -803,11 +803,11 @@ export const practice: TopicPractice = {
             "Let {{p}} = price of one popcorn and {{d}} = price of one drink: {{2p + 3d = 17}} and {{4p + 5d = 31}}. Multiplying the first equation by {{2}} gives {{4p + 6d = 34}}. Subtracting {{4p + 5d = 31}} gives {{d = 3}}, so a drink costs {{£3}}. Substituting into {{2p + 3(3) = 17}} gives {{2p = 8}}, so {{p = 4}} — one popcorn costs {{£4}}.",
           markScheme: [
             {
-              point: "Forms correct equations and scales first equation to {{4p + 6d = 34}} (or equivalent)",
-              keywords: ["4p + 6d = 34", "4x + 6y = 34", "34"],
+              point: "Forms both correct equations: {{2p + 3d = 17}} and {{4p + 5d = 31}} (any letters)",
+              keywords: ["2p + 3d = 17","4p + 5d = 31","2x + 3y = 17","4x + 5y = 31","2p+3d=17","2x+3y=17","4p + 6d = 34","34"],
             },
             {
-              point: "Finds drink costs {{£3}} ({{d = 3}})",
+              point: "Solves correctly, by elimination or substitution, to find that one drink costs {{£3}} ({{d = 3}})",
               keywords: ["d = 3", "y = 3", "£3"],
             },
             {
@@ -892,7 +892,7 @@ export const practice: TopicPractice = {
           question: "Solve the double inequality {{-7 <= 5 - 3x < 14}}.",
           answer: {
             type: "text",
-            accept: ["-3 < x <= 4", "4 >= x > -3"],
+            accept: ["-3 < x <= 4","4 >= x > -3","-3 < x =< 4","4 => x > -3","x > -3 and x <= 4","x <= 4 and x > -3","x > -3, x <= 4","x <= 4, x > -3","-3 < x and x <= 4"],
             display: "{{-3 < x <= 4}}",
           },
           hints: [

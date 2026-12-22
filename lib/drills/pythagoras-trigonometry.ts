@@ -146,7 +146,7 @@ export const drills: Drill[] = [
           const subTrap = a !== b ? round1(Math.sqrt(Math.abs(a * a - b * b))) : 0;
           return {
             prompt: `A right-angled triangle has perpendicular legs {{${a} cm}} and {{${b} cm}}. Calculate the hypotenuse to {{1}} decimal place (in cm).`,
-            answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+            answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
             hint: `Add the squares ${a}² + ${b}² = ${a * a + b * b}, then take the square root.`,
             traps:
               subTrap > 0 && Math.abs(subTrap - ans) > 0.3
@@ -162,7 +162,7 @@ export const drills: Drill[] = [
         const addTrap = round1(Math.hypot(c, b));
         return {
           prompt: `A right-angled triangle has hypotenuse {{${c} cm}} and one shorter side {{${b} cm}}. Calculate the other shorter side to {{1}} decimal place (in cm).`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
           hint: `Subtract squares: ${c}² − ${b}² = ${diff}, then take the square root.`,
           traps:
             Math.abs(addTrap - ans) > 0.3
@@ -185,7 +185,7 @@ export const drills: Drill[] = [
         const ans = round1(Math.sqrt(sumSq));
         return {
           prompt: `Find the straight-line distance between points {{A(${x1}, ${y1})}} and {{B(${x2}, ${y2})}}, giving your answer to {{1}} decimal place.`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans}` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans}` },
           hint: `Horizontal step = ${dx}, vertical step = ${dy}. Compute √(${dx}² + ${dy}²).`,
           solution: [`{{dx = ${dx}}}, {{dy = ${dy}}}, so {{d = sqrt(${dx}^2 + ${dy}^2) = sqrt(${sumSq}) = ${ans}}} (to {{1}} d.p.).`],
         };
@@ -198,7 +198,7 @@ export const drills: Drill[] = [
         const ans = round1(Math.sqrt(diff));
         return {
           prompt: `An isosceles triangle has two equal sides of {{${slant} cm}} and a base of {{${base} cm}}. Find its perpendicular height to {{1}} decimal place (in cm).`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
           hint: `First halve the base (${base} ÷ 2 = ${halfBase} cm), then compute √(${slant}² − ${halfBase}²).`,
           solution: [
             `Half-base {{= ${base} / 2 = ${halfBase} cm}}.`,
@@ -212,7 +212,7 @@ export const drills: Drill[] = [
       const ans = round1(Math.sqrt(sumSq));
       return {
         prompt: `A rectangle has length {{${l} cm}} and width {{${w} cm}}. Calculate the length of its diagonal to {{1}} decimal place (in cm).`,
-        answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+        answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
         hint: `Compute √(${l}² + ${w}²).`,
         solution: [`{{d = sqrt(${l}^2 + ${w}^2) = sqrt(${sumSq}) = ${ans} cm}} (to {{1}} d.p.).`],
       };
@@ -294,7 +294,7 @@ export const drills: Drill[] = [
           const flipDeg = round1((Math.atan(a / o) * 180) / Math.PI);
           return {
             prompt: `*(Extension)* In a right-angled triangle, the side opposite acute angle {{theta}} is {{${o} cm}} and the adjacent side is {{${a} cm}}. Find {{theta}} to {{1}} decimal place (in degrees).`,
-            answer: { type: "number", value: deg, tolerance: 0.1, display: `${deg}°` },
+            answer: { type: "number", value: deg, tolerance: 0.05, display: `${deg}°` },
             hint: `Use TOA: tan θ = ${o} ÷ ${a}, then press SHIFT tan (tan⁻¹) in DEG mode.`,
             traps:
               Math.abs(flipDeg - deg) > 0.3
@@ -310,7 +310,7 @@ export const drills: Drill[] = [
         const sideWord = fn === "sin" ? "opposite" : "adjacent to";
         return {
           prompt: `*(Extension)* In a right-angled triangle, the side ${sideWord} acute angle {{theta}} is {{${leg} cm}} and the hypotenuse is {{${hyp} cm}}. Find {{theta}} to {{1}} decimal place (in degrees).`,
-          answer: { type: "number", value: deg, tolerance: 0.1, display: `${deg}°` },
+          answer: { type: "number", value: deg, tolerance: 0.05, display: `${deg}°` },
           hint: `Use ${fn === "sin" ? "SOH (sin⁻¹)" : "CAH (cos⁻¹)"} on ${leg} ÷ ${hyp} in DEG mode.`,
           traps:
             Math.abs(otherDeg - deg) > 0.3
@@ -330,11 +330,11 @@ export const drills: Drill[] = [
       if (!unknownOnBottom) {
         const ans = round1(known * val);
         const divTrap = round1(known / val);
-        const knownLabel = fn === "tan" ? `adjacent to {{${theta}°}}` : "hypotenuse";
+        const knownLabel = fn === "tan" ? `the side adjacent to {{${theta}°}}` : "hypotenuse";
         const targetLabel = fn === "cos" ? "adjacent" : "opposite";
         return {
           prompt: `In a right-angled triangle with ${knownLabel} equal to {{${known} cm}} and acute angle {{${theta}°}}, calculate the **${targetLabel}** side to {{1}} decimal place (in cm).`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
           hint: `Write ${fn}(${theta}°) = x ÷ ${known}. Since x is on top, multiply: ${known} × ${fn}(${theta}°).`,
           traps:
             Math.abs(divTrap - ans) > 0.3
@@ -350,10 +350,10 @@ export const drills: Drill[] = [
       const ans = round1(known / val);
       const mulTrap = round1(known * val);
       const knownLabel = fn === "cos" ? `adjacent to {{${theta}°}}` : `opposite {{${theta}°}}`;
-      const targetLabel = fn === "tan" ? "adjacent" : "hypotenuse";
+      const targetLabel = fn === "tan" ? "adjacent side" : "hypotenuse";
       return {
         prompt: `In a right-angled triangle, the side ${knownLabel} is {{${known} cm}}. Calculate the **${targetLabel}** to {{1}} decimal place (in cm).`,
-        answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+        answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
         hint: `Write ${fn}(${theta}°) = ${known} ÷ x. Since x is on the bottom, swap and divide: ${known} ÷ ${fn}(${theta}°).`,
         traps:
           Math.abs(mulTrap - ans) > 0.3

@@ -22,8 +22,8 @@ const SUBJECT_CARDS = [
     "title": "1. Indices, Standard Form & Percentage Multipliers",
     "badge": "Number & Ratio",
     "lines": [
-      "`a^m × a^n = a^(m+n)` · `a^m ÷ a^n = a^(m−n)` · `(a^m)^n = a^(mn)` · `a^0 = 1` · `a^(−n) = 1/a^n`.",
-      "Standard form: `A × 10^n` where **`1 ≤ A < 10`** (never `0.4 × 10^5` or `12 × 10^3`!).",
+      "{{a^m * a^n = a^(m + n)}} · {{a^m ÷ a^n = a^(m - n)}} · {{(a^m)^n = a^(mn)}} · {{a^0 = 1}} · {{a^(-n) = 1/a^n}}.",
+      "Standard form: {{A * 10^n}} where **{{1 <= A < 10}}** (never {{0.4 * 10^5}} or {{12 * 10^3}}!).",
       "Percentage increase by `r%` → multiply by `1 + r/100`; decrease by `r%` → multiply by `1 − r/100`. For reverse %, **divide** by the multiplier."
     ]
   },
@@ -31,7 +31,7 @@ const SUBJECT_CARDS = [
     "title": "2. Algebra, Equations & Inequalities",
     "badge": "Algebra",
     "lines": [
-      "Quadratics like `x^2 = 25` have **two** solutions: `x = 5` **and** `x = −5` (`±√`).",
+      "Quadratics like `x² = 25` have **two** solutions: `x = 5` **and** `x = −5` (`±√`).",
       "Always **flip** the inequality sign (`<` ↔ `>`) when multiplying or dividing both sides by a **negative** number.",
       "Straight line `y = mx + c`: gradient `m = (y₂ − y₁)/(x₂ − x₁)` and `y`-intercept `(0, c)`. Dashed line for `<, >`; solid line for `≤, ≥`."
     ]
@@ -42,15 +42,15 @@ const SUBJECT_CARDS = [
     "lines": [
       "Polygon interior sum = `(n − 2) × 180°` · Exterior angle sum = `360°` · Interior + Exterior = `180°`.",
       "Bearings: measure **from North**, **clockwise**, **3 digits** (e.g. `045°`). Back bearing = `± 180°`.",
-      "Pythagoras `a^2 + b^2 = c^2` (`c` is hypotenuse) · `sin θ = O/H`, `cos θ = A/H`, `tan θ = O/A` (calculator in **DEG** mode!)."
+      "Pythagoras `a² + b² = c²` (`c` is hypotenuse) · `sin θ = O/H`, `cos θ = A/H`, `tan θ = O/A` (calculator in **DEG** mode!)."
     ]
   },
   {
     "title": "4. Sectors, 3D Measure, Units & Grouped Statistics",
     "badge": "Measure & Stats",
     "lines": [
-      "Sector arc = `(θ/360) × 2πr`, sector perimeter = `arc + 2r`, sector area = `(θ/360) × πr^2`.",
-      "Cone volume = `(1/3)πr^2h` · Cylinder volume = `πr^2h` · `1 m^2 = 10,000 cm^2` · `1 m^3 = 1,000,000 cm^3`.",
+      "Sector arc = `(θ/360) × 2πr`, sector perimeter = `arc + 2r`, sector area = `(θ/360) × πr²`.",
+      "Cone volume = `(1/3)πr²h` · Cylinder volume = `πr²h` · `1 m² = 10,000 cm²` · `1 m³ = 1,000,000 cm³`.",
       "Grouped mean uses **class midpoints** (`∑fx / ∑f`); plot cumulative frequency at **upper class boundaries**; `IQR = UQ − LQ`."
     ]
   }
@@ -74,7 +74,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="chip border-0 bg-bad-soft text-bad">❌→✅ {totalTraps} Mark-Scheme Swaps</span>
-            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Examiner Warnings</span>
+            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Common Exam Mistakes</span>
             <span className="chip border-0 bg-brand-soft text-brand">📖 {totalFormulas} Key Rules &amp; Definitions</span>
           </div>
           <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl print:text-xl">
@@ -174,7 +174,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
               {showTraps && traps.length > 0 ? (
                 <div>
                   <h3 className="text-sm font-black uppercase tracking-wider text-bad">
-                    ❌ Never Write This → ✅ Write This Instead (CIE Mark-Scheme Precision)
+                    ❌ Never Write This → ✅ Write This Instead (Mark-Scheme Precision)
                   </h3>
                   <ul className="mt-2 space-y-2.5">
                     {traps.map((m, idx) => (
@@ -199,7 +199,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
 
               {showTraps && mistakes.length > 0 ? (
                 <div>
-                  <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Examiner Report Warnings</h3>
+                  <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Common Exam Mistakes</h3>
                   <ul className="mt-2 grid gap-2 sm:grid-cols-2">
                     {mistakes.map((x, idx) => (
                       <li key={idx} className="flex gap-2.5 rounded-xl border border-line bg-surface-2 p-3 text-sm">

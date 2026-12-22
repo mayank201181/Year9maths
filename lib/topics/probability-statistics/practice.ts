@@ -604,7 +604,7 @@ export const practice: TopicPractice = {
             },
           ],
           hints: [
-            "Odd numbers on {{1..5}} are {{1, 3, 5}}, so {{P(odd) = 3/5}}.",
+            "Odd numbers from {{1}} to {{5}} are {{1, 3, 5}}, so {{P(odd) = 3/5}}.",
             "Calculate {{350 * (3/5)}}.",
           ],
           solution: [
@@ -705,7 +705,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "grouped-data-stem-leaf",
           question:
-            "Find the **interquartile range (IQR)** of the {{10}} ordered numbers: {{5, 8, 10, 13, 15, 19, 22, 25, 28, 31}}.",
+            "Find the **interquartile range (IQR)** of the {{10}} ordered numbers: {{5, 8, 10, 13, 15, 19, 22, 25, 28, 31}}. (Take the quartiles as the medians of the lower and upper halves.)",
           answer: { type: "number", value: 15, display: "15" },
           hints: [
             "Split the {{10}} numbers into a lower half of {{5}} numbers ({{5, 8, 10, 13, 15}}) and an upper half of {{5}} numbers ({{19, 22, 25, 28, 31}}).",

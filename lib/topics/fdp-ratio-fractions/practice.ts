@@ -177,7 +177,7 @@ export const practice: TopicPractice = {
         { point: "Subtract equations cleanly to obtain 90x = 33", keywords: ["90x", "33"] },
         { point: "Write x = 33/90 and simplify by dividing by 3 to reach 11/30", keywords: ["33/90", "divide by 3", "simplif"] },
       ],
-      commonError: "Subtracting 10x − x gives 9x = 3.3 and still works only if converted cleanly to 33/90; using 100x − 10x keeps both sides exact integers.",
+      commonError: "Writing 36/99, which treats both digits as recurring (0.3̇6̇), when only the 6 recurs. (Subtracting 10x − x is not a slip: 9x = 3.3 also gives x = 33/90 = 11/30.)",
     },
   ],
 
@@ -500,8 +500,8 @@ export const practice: TopicPractice = {
             "First simplify both fractions: 14/35 simplifies by 7 to 2/5 (= 0.4), whose denominator only has the prime factor 5, so it terminates. Meanwhile 14/30 simplifies by 2 to 7/15, and 15 = 3 × 5 contains a prime factor of 3 (other than 2 and 5), so it recurs.",
           markScheme: [
             { point: "Simplify 14/35 to 2/5 (denominator has only prime factor 5 → terminates as 0.4)", keywords: ["2/5", "0.4"] },
-            { point: "Simplify 14/30 to 7/15", keywords: ["7/15"] },
-            { point: "Identify that 15 = 3 × 5 has a prime factor of 3 (not just 2 and 5)", keywords: ["prime factor", "factor of 3", "3 * 5", "3 × 5"] },
+            { point: "Simplify 14/30 to 7/15 (or say that the 3 in 30 = 2 × 3 × 5 does not cancel with 14)", keywords: ["7/15","not cancel","doesn't cancel","no factor of 3"] },
+            { point: "State that a prime factor of 3 (not 2 or 5) in the simplified denominator makes the decimal recur", keywords: ["prime factor", "factor of 3", "3 * 5", "3 × 5"] },
           ],
         },
         {
@@ -724,13 +724,13 @@ export const practice: TopicPractice = {
       answer: { type: "fraction", n: 24, d: 11, simplest: true, form: "improper" },
       hints: [
         "Convert each recurring decimal into an exact fraction before dividing.",
-        "{{0.3̇6̇ = 36/99 = 4/11}} and {{0.16̇ = 15/90 = 1/6}}.",
+        "0.3̇6̇ = {{36/99 = 4/11}} and 0.16̇ = {{15/90 = 1/6}}.",
         "Divide {{4/11}} by {{1/6}} using Keep–Change–Flip.",
       ],
       strategy: "Convert to exact form first",
       solution: [
-        "{{0.3̇6̇ = 36/99 = 4/11}}.",
-        "{{0.16̇ = (16 - 1)/90 = 15/90 = 1/6}}.",
+        "0.3̇6̇ = {{36/99 = 4/11}}.",
+        "0.16̇ = {{(16 - 1)/90 = 15/90 = 1/6}}.",
         "{{(4/11) ÷ (1/6) = (4/11) * (6/1) = 24/11}}.",
       ],
     },

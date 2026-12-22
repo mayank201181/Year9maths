@@ -50,7 +50,7 @@ In Year 9 and IGCSE exams you will meet two ways of writing circle answers:
   <path d="M 176 130 A 26 26 0 0 0 137 107.5" fill="none" stroke="var(--ink)" stroke-width="2"/>
   <circle cx="150" cy="130" r="3.5" fill="var(--ink)"/>
   <!-- Labels on circle -->
-  <text x="163" y="114" font-size="15" font-weight="700" fill="var(--ink)">θ</text>
+  <text x="154" y="123" font-size="13" font-weight="700" fill="var(--ink)" text-anchor="middle">θ</text>
   <text x="195" y="148" font-size="14" font-weight="700" fill="var(--good)" text-anchor="middle">r</text>
   <text x="115" y="102" font-size="14" font-weight="700" fill="var(--good)" text-anchor="middle">r</text>
   <text x="218" y="64" font-size="14" font-weight="700" fill="var(--brand)">Arc length</text>
@@ -99,7 +99,7 @@ In Year 9 and IGCSE exams you will meet two ways of writing circle answers:
           answer: "Arc = {{4pi cm}}, Area = {{12pi cm^2}}, Perimeter = {{4pi + 12 cm}}",
           yourTurn: {
             question:
-              "A sector has radius {{9 cm}} and central angle {{80°}}. Find its exact **area** in terms of {{pi}} (type e.g. `18pi`).",
+              "A sector has radius {{9 cm}} and central angle {{80°}}. Find its exact **area** in terms of {{pi}} (type e.g. `10pi`).",
             answer: { type: "expression", expr: "18pi", display: "{{18pi}} cm²" },
             solution:
               "Fraction = {{80/360 = 2/9}}. Area = {{(2/9) * pi * 9^2 = (2/9) * 81pi = 18pi cm^2}}.",
@@ -161,7 +161,7 @@ Watch out for **open-topped** containers (like a drinking glass or open water ta
   <!-- Radius line -->
   <line x1="95" y1="70" x2="141" y2="70" stroke="var(--brand)" stroke-width="2"/>
   <circle cx="95" cy="70" r="2.8" fill="var(--brand)"/>
-  <text x="118" y="64" font-size="13" font-weight="700" fill="var(--brand)" text-anchor="middle">r</text>
+  <text x="112" y="80" font-size="12" font-weight="700" fill="var(--brand)" text-anchor="middle">r</text>
   <!-- Height label -->
   <line x1="154" y1="70" x2="154" y2="178" stroke="var(--good)" stroke-width="2"/>
   <line x1="149" y1="70" x2="159" y2="70" stroke="var(--good)" stroke-width="2"/>
@@ -177,15 +177,15 @@ Watch out for **open-topped** containers (like a drinking glass or open water ta
   <circle cx="395" cy="48" r="28" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
   <text x="395" y="53" font-size="13" font-weight="700" fill="var(--brand)" text-anchor="middle">πr²</text>
   <!-- Middle rectangle -->
-  <rect x="275" y="76" width="240" height="94" rx="3" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
-  <text x="395" y="117" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="middle">Curved wall = 2πrh</text>
-  <text x="395" y="138" font-size="12" fill="var(--ink-2)" text-anchor="middle">width = circumference = 2πr</text>
-  <text x="526" y="128" font-size="14" font-weight="700" fill="var(--good)">h</text>
+  <rect x="307" y="76" width="176" height="66" rx="1" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+  <text x="395" y="105" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="middle">Curved wall = 2πrh</text>
+  <text x="395" y="126" font-size="11" fill="var(--ink-2)" text-anchor="middle">width = circumference = 2πr</text>
+  <text x="493" y="114" font-size="14" font-weight="700" fill="var(--good)">h</text>
   <!-- Bottom circle -->
-  <circle cx="395" cy="198" r="28" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
-  <text x="395" y="203" font-size="13" font-weight="700" fill="var(--brand)" text-anchor="middle">πr²</text>
+  <circle cx="395" cy="170" r="28" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
+  <text x="395" y="175" font-size="13" font-weight="700" fill="var(--brand)" text-anchor="middle">πr²</text>
   <!-- Summary label -->
-  <text x="395" y="242" font-size="12" font-weight="700" fill="var(--ink)" text-anchor="middle">Total SA = 2πr² + 2πrh</text>
+  <text x="395" y="222" font-size="12" font-weight="700" fill="var(--ink)" text-anchor="middle">Total SA = 2πr² + 2πrh</text>
 </svg>`,
       diagramCaption:
         "Unrolling a closed cylinder reveals two circles (area πr² each) and one rectangle of width 2πr and height h.",
@@ -238,7 +238,7 @@ Watch out for **open-topped** containers (like a drinking glass or open water ta
           answer: "Volume = {{160pi cm^3}}, Total SA = {{112pi cm^2}}",
           yourTurn: {
             question:
-              "A closed cylinder has radius {{5 cm}} and height {{7 cm}}. Find its exact **total surface area** in terms of {{pi}} (type e.g. `120pi`).",
+              "A closed cylinder has radius {{5 cm}} and height {{7 cm}}. Find its exact **total surface area** in terms of {{pi}} (type e.g. `10pi`).",
             answer: { type: "expression", expr: "120pi", display: "{{120pi}} cm²" },
             solution:
               "Two circles = {{2 * pi * 5^2 = 50pi}}; curved wall = {{2 * pi * 5 * 7 = 70pi}}; total = {{50pi + 70pi = 120pi cm^2}}.",
@@ -274,7 +274,7 @@ Often an exam gives you the **volume** and asks for an unknown length, height, o
 1. Write down the volume formula for the shape.
 2. Substitute every known number (including the given volume).
 3. Rearrange using inverse operations—if you are finding {{r}} from {{r^2}}, remember to take the positive square root at the end!`,
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cone showing internal right-angled triangle with radius r, perpendicular height h, slant height l, and volume comparison with cylinder">
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cone showing internal right-angled triangle with radius r, perpendicular height h, and slant height l, next to the cone formulae">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface-2)"/>
   <!-- Cone on left: apex (145, 34), base centre (145, 188), rx=74, ry=20 -->
   <ellipse cx="145" cy="188" rx="74" ry="20" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
@@ -312,7 +312,7 @@ Often an exam gives you the **volume** and asks for an unknown length, height, o
         "Cone curved surface area is {{pi r l}}—use the **slant** height {{l}}, found with {{l = sqrt(r^2 + h^2)}} if only {{r}} and {{h}} are given.",
         "For a **solid** cone, add the circular base {{pi r^2}} to get {{\"Total SA\" = pi r^2 + pi r l}}. An open party hat has CSA {{pi r l}} only.",
         "When reversing a cone volume, multiply by {{3}} first ({{3V = pi r^2 h}}) before dividing.",
-        "When solving for a missing radius {{r}} from {{pi r^2 h = V}}, cancel {{pi}} on both sides first if {{V}} is given in terms of {{pi}}, then take {{sqrt(r^2)}}.",
+        "When solving for a missing radius {{r}} from {{pi r^2 h = V}}, cancel {{pi}} on both sides first if {{V}} is given in terms of {{pi}}, divide by {{h}}, then take the square root.",
       ],
       strategies: [
         "**Sketch the inner right triangle**: write {{r}}, {{h}}, and {{l}} on its three sides immediately so you never plug {{l}} into volume or {{h}} into surface area.",
@@ -335,7 +335,7 @@ Often an exam gives you the **volume** and asks for an unknown length, height, o
           answer: "Volume = {{96pi cm^3}}, Total SA = {{96pi cm^2}}",
           yourTurn: {
             question:
-              "A solid cone has base radius {{3 cm}} and perpendicular height {{4 cm}}. Find its exact **total surface area** in terms of {{pi}} (type e.g. `24pi`).",
+              "A solid cone has base radius {{3 cm}} and perpendicular height {{4 cm}}. Find its exact **total surface area** in terms of {{pi}} (type e.g. `10pi`).",
             answer: { type: "expression", expr: "24pi", display: "{{24pi}} cm²" },
             solution:
               "Slant height {{l = sqrt(3^2 + 4^2) = 5 cm}}. Base = {{9pi}}, CSA = {{pi * 3 * 5 = 15pi}}. Total SA = {{9pi + 15pi = 24pi cm^2}}.",
@@ -391,7 +391,7 @@ Memorise the key metric conversions—or better yet, rebuild them in two seconds
 **Capacity (litres and millilitres)** connects straight to cubic centimetres:
 - {{1 ml = 1 cm^3}} (a tiny {{1 cm * 1 cm * 1 cm}} cube holds exactly one millilitre!)
 - {{1 "litre" = 1,000 ml = 1,000 cm^3}}
-- {{1 m^3 = 1,000 "litres"}} (since {{1,000,000 cm^3 / 1,000 = 1,000}} litres)
+- {{1 m^3 = 1,000 "litres"}} (since {{1,000,000 cm^3 ÷ 1,000 = 1,000}} litres)
 
 **Direction check**: converting from a **bigger** unit to a **smaller** unit (like {{m^2 -> cm^2}}) produces a **bigger** number (multiply). Converting from a **smaller** unit to a **bigger** unit (like {{cm^3 -> m^3}}) produces a **smaller** number (divide).`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1D length, 2D area, and 3D volume unit conversion ladder showing 1 m = 100 cm, 1 m squared = 10000 cm squared, and 1 m cubed = 1000000 cm cubed">
@@ -458,7 +458,7 @@ Memorise the key metric conversions—or better yet, rebuild them in two seconds
             "(a) {{1 m = 100 cm}}, so {{1 m^2 = 100^2 = 10,000 cm^2}}.",
             "Multiply (bigger unit to smaller unit): {{3.4 * 10,000 = 34,000 cm^2}}.",
             "(b) {{1 cm = 10 mm}}, so {{1 cm^2 = 10^2 = 100 mm^2}}.",
-            "Divide (smaller unit to bigger unit): {{45,000 / 100 = 450 cm^2}}.",
+            "Divide (smaller unit to bigger unit): {{45,000 ÷ 100 = 450 cm^2}}.",
           ],
           answer: "(a) {{34,000 cm^2}}, (b) {{450 cm^2}}",
           yourTurn: {
@@ -475,7 +475,7 @@ Memorise the key metric conversions—or better yet, rebuild them in two seconds
           steps: [
             "Find the volume in {{cm^3}}: {{V = 60 * 30 * 40 = 72,000 cm^3}}.",
             "Recall that {{1 \"litre\" = 1,000 cm^3}}.",
-            "Divide by {{1,000}}: {{72,000 / 1,000 = 72 \"litres\"}}.",
+            "Divide by {{1,000}}: {{72,000 ÷ 1,000 = 72 \"litres\"}}.",
           ],
           answer: "{{72 \"litres\"}}",
           yourTurn: {
@@ -497,7 +497,7 @@ Memorise the key metric conversions—or better yet, rebuild them in two seconds
       discovery: {
         problem:
           "A ruler is marked only in whole centimetres. You measure a pencil as **{{14 cm}} to the nearest cm**. What is the **smallest** actual length the pencil could have, and why is {{14.499 cm}} possible while {{14.5 cm}} is NOT?",
-        idea: "Any length from {{13.5 cm}} upwards rounds up to {{14 cm}}, so {{13.5 cm}} is the **lower bound**. At the top end, {{14.4999... cm}} still rounds down to {{14 cm}}, but {{14.5 cm}} itself rounds **up** to {{15 cm}}! That is why we write the **error interval** as {{13.5 <= x < 14.5}}—using {{<=}} on the left and a strict {{<}} on the right.",
+        idea: "Any length from {{13.5 cm}} upwards rounds up to {{14 cm}}, so {{13.5 cm}} is the **lower bound**. At the top end, {{14.4999 cm}} still rounds down to {{14 cm}}, but {{14.5 cm}} itself rounds **up** to {{15 cm}}! That is why we write the **error interval** as {{13.5 <= x < 14.5}}—using {{<=}} on the left and a strict {{<}} on the right.",
       },
       body: `Every real-world measurement is rounded to some degree of accuracy (nearest whole unit, nearest {{10}}, {{1}} decimal place, {{1}} significant figure, etc.). Because of rounding, the true value {{x}} lies inside an **error interval**:
 
@@ -592,7 +592,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
             "A concert attendance {{N}} is reported as {{30,000}} correct to 1 significant figure. Write down the error interval for {{N}}.",
           steps: [
             "The first significant figure is in the **ten-thousands** column, so the rounding unit is {{10,000}}.",
-            "Half of the rounding unit = {{10,000 / 2 = 5,000}}.",
+            "Half of the rounding unit = {{10,000 ÷ 2 = 5,000}}.",
             "Lower bound = {{30,000 - 5,000 = 25,000}}; Upper bound = {{30,000 + 5,000 = 35,000}}.",
             "Error interval: {{25,000 <= N < 35,000}}.",
           ],
@@ -652,7 +652,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
       },
       {
         wrong: "For {{x = 12}} to the nearest integer, writing the error interval as {{11.5 <= x <= 12.49}} or {{11.5 <= x <= 12.5}}.",
-        right: "Write {{11.5 <= x < 12.5}}—strict {{<}} at {{12.5}} includes {{12.4999...}} while excluding {{12.5}} itself.",
+        right: "Write {{11.5 <= x < 12.5}}—strict {{<}} at {{12.5}} includes values such as {{12.4999}} while excluding {{12.5}} itself.",
       },
       {
         wrong: "Adding {{6pi + 12}} to get {{18pi}}.",
@@ -686,7 +686,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
       {
         topic: "Unit Conversion Powers",
         device: "Power on the Unit = Power on the Factor",
-        explanation: "{{cm^1}} uses {{100^1}}, {{cm^2}} uses {{100^2 = 10,000}}, and {{cm^3}} uses {{100^3 = 1,000,000}}.",
+        explanation: "Between metres and centimetres, {{cm^1}} uses {{100^1}}, {{cm^2}} uses {{100^2 = 10,000}}, and {{cm^3}} uses {{100^3 = 1,000,000}}. (Between cm and mm it is {{10}}, {{10^2}}, {{10^3}}.)",
       },
     ],
     realWorld: [
@@ -711,7 +711,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
         detail: "Every jet engine bolt has a strict error interval (e.g. {{12.45 <= d < 12.55 mm}}): too wide and it jams; too narrow and it rattles loose.",
       },
       {
-        title: "Ice-cream cones & architectural domes",
+        title: "Ice-cream cones & conical roofs",
         emoji: "🍦",
         detail: "Sheet-metal fabricators cut flat circular sectors of radius {{l}} and roll them into conical funnels, roofs, and loudspeakers using {{\"CSA\" = pi r l}}.",
       },
@@ -748,7 +748,7 @@ Because {{14.499}} is bigger than {{14.49}} and STILL rounds to {{14}}! In fact,
       { name: "Volume of a Cone", formula: "{{V = (1/3) pi r^2 h}}", note: "Uses perpendicular height {{h}}" },
       { name: "Total Surface Area of a Solid Cone", formula: "{{A = pi r^2 + pi r l}}", note: "Slant height {{l = sqrt(r^2 + h^2)}}" },
       { name: "Area & Volume Metric Conversions", formula: "{{1 m^2 = 10,000 cm^2}}, {{1 m^3 = 1,000,000 cm^3}}", note: "{{1 cm^2 = 100 mm^2}}, {{1 \"litre\" = 1,000 cm^3}}" },
-      { name: "Error Interval (Rounding)", formula: "{{\"LB\" <= x < \"UB\"}}", note: "{{LB = x - u/2}}, {{UB = x + u/2}} for rounding unit {{u}}" },
+      { name: "Error Interval (Rounding)", formula: "{{\"LB\" <= x < \"UB\"}}", note: "{{\"LB\" = \"rounded value\" - u/2}}, {{\"UB\" = \"rounded value\" + u/2}}, where {{u}} is the rounding unit" },
     ],
   },
 };

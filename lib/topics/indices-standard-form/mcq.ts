@@ -135,7 +135,7 @@ export const mcqPapers: Paper[] = [
           "Standard form must look like {{A * 10^n}} with {{1 <= A < 10}} and base 10.",
         ],
         explanation:
-          "{{3.4 * 10^5}} has base 10 and {{1 <= 3.4 < 10}}. Both 34 and 0.34 lie outside {{[1, 10)}}, and {{5^10}} uses the wrong base.",
+          "{{3.4 * 10^5}} has base 10 and {{1 <= 3.4 < 10}}. Neither 34 nor 0.34 satisfies {{1 <= A < 10}}, and {{5^10}} uses the wrong base.",
       },
       {
         id: "indices-standard-form-m1-q10",
@@ -811,7 +811,7 @@ export const mcqPapers: Paper[] = [
           "{{3 * 10^(-5) = 0.3 * 10^(-4)}}, then add {{8.4 + 0.3}}.",
         ],
         explanation:
-          "{{8.4 * 10^(-4) + 0.3 * 10^(-4) = 8.7 * 10^(-4)}} (check: `0.00084 + 0.00003 = 0.00087`). Adding 8.4 + 3 = 11.4 ignores that the second term is ten times smaller.",
+          "{{8.4 * 10^(-4) + 0.3 * 10^(-4) = 8.7 * 10^(-4)}} (check: `0.00084 + 0.00003 = 0.00087`). Adding 8.4 + 3 = 11.4 ignores that {{10^(-5)}} is ten times smaller than {{10^(-4)}}.",
       },
       {
         id: "indices-standard-form-m3-q14",
@@ -997,7 +997,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Check whether the bases match and whether the correct operation (add, subtract or multiply) is applied to the exponents.",
-          "Index laws never combine different bases like 2 and 3, and never apply directly to addition.",
+          "You can only add or subtract indices when the bases are the same, and there is no index law for a sum of powers.",
         ],
         explanation:
           "{{(7^2)^5 = 7^(2*5) = 7^10}} correctly multiplies exponents for a power of a power. By contrast, {{2^3 * 3^4}} has different bases, {{5^6 / 5^2 = 5^4}} (subtract, don't divide exponents), and {{4^3 + 4^3 = 2 * 4^3}} (not {{4^6}}).",
@@ -1586,7 +1586,7 @@ export const mcqPapers: Paper[] = [
           "Substitute the given values of {{2^m}} and {{2^n}} directly — you don't need to find {{m}} or {{n}}!",
         ],
         explanation:
-          "By the multiplication law, {{2^(m + n) = 2^m * 2^n = 5 * 3 = 15}}. Adding {{5 + 3 = 8}} wrongly replaces multiplication with addition, while {{5^3 = 125}} computes {{(2^m)^n = 2^(mn)}} instead.",
+          "By the multiplication law, {{2^(m + n) = 2^m * 2^n = 5 * 3 = 15}}. Adding {{5 + 3 = 8}} wrongly replaces multiplication with addition, while {{5^3 = 125}} uses 3 as the index, but 3 is the value of {{2^n}}, not of {{n}}.",
       },
       {
         id: "indices-standard-form-m6-q04",

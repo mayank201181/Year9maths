@@ -48,7 +48,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "pythagoras-theorem",
       question: "Find the hypotenuse of a right-angled triangle with legs {{12 cm}} and {{7 cm}}. Give your answer to {{1}} decimal place (in cm).",
-      answer: { type: "number", value: 13.9, tolerance: 0.1, display: "13.9 cm" },
+      answer: { type: "number", value: 13.9, tolerance: 0.05, display: "13.9 cm" },
       traps: [
         { spec: { type: "number", value: 9.7, tolerance: 0.1 }, feedback: "Finding the hypotenuse means ADDING squares (12² + 7²), not subtracting." },
       ],
@@ -95,7 +95,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "trig-finding-lengths",
       question: "In a right-angled triangle with hypotenuse {{20 cm}} and acute angle {{42°}}, calculate the length of the **opposite** side to {{1}} decimal place (in cm).",
-      answer: { type: "number", value: 13.4, tolerance: 0.1, display: "13.4 cm" },
+      answer: { type: "number", value: 13.4, tolerance: 0.05, display: "13.4 cm" },
       traps: [
         { spec: { type: "number", value: 14.9, tolerance: 0.1 }, feedback: "20 × cos(42°) finds the ADJACENT side! For the opposite side, use sin(42°)." },
       ],
@@ -111,7 +111,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "trig-finding-lengths",
       question: "In a right-angled triangle, the side opposite {{25°}} is {{7 cm}}. Calculate the **hypotenuse** to {{1}} decimal place (in cm).",
-      answer: { type: "number", value: 16.6, tolerance: 0.1, display: "16.6 cm" },
+      answer: { type: "number", value: 16.6, tolerance: 0.05, display: "16.6 cm" },
       traps: [
         { spec: { type: "number", value: 3.0, tolerance: 0.1 }, feedback: "A hypotenuse cannot be shorter than 7 cm! Since x is in the denominator of sin(25°) = 7/x, DIVIDE: 7 ÷ sin(25°)." },
       ],
@@ -127,7 +127,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "trig-finding-lengths",
       question: "*(Extension)* In a right-angled triangle, the side opposite acute angle {{theta}} is {{8 cm}} and the adjacent side is {{6 cm}}. Find angle {{theta}} to {{1}} decimal place (in degrees).",
-      answer: { type: "number", value: 53.1, tolerance: 0.1, display: "53.1°" },
+      answer: { type: "number", value: 53.1, tolerance: 0.05, display: "53.1°" },
       traps: [
         { spec: { type: "number", value: 36.9, tolerance: 0.1 }, feedback: "You computed tan⁻¹(6/8) instead of tan⁻¹(8/6)! Remember tan θ = Opposite ÷ Adjacent." },
       ],
@@ -194,7 +194,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "A right-angled triangle has hypotenuse {{15 cm}} and one shorter side {{8 cm}}. Find the other shorter side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 12.7, tolerance: 0.1, display: "12.7 cm" },
+          answer: { type: "number", value: 12.7, tolerance: 0.05, display: "12.7 cm" },
           traps: [
             { spec: { type: "number", value: 17, tolerance: 0.1 }, feedback: "17 cm is longer than the hypotenuse! Subtract squares: 15² − 8²." },
           ],
@@ -210,7 +210,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "A rectangle measures {{9 cm}} by {{14 cm}}. Calculate the length of its diagonal to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 16.6, tolerance: 0.1, display: "16.6 cm" },
+          answer: { type: "number", value: 16.6, tolerance: 0.05, display: "16.6 cm" },
           hints: [
             "A diagonal splits a rectangle into two right-angled triangles with legs {{9 cm}} and {{14 cm}}.",
             "Compute {{sqrt(9^2 + 14^2) = sqrt(277)}} to {{1}} d.p.",
@@ -271,7 +271,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle with hypotenuse {{14 cm}} and acute angle {{52°}}, find the **adjacent** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 8.6, tolerance: 0.1, display: "8.6 cm" },
+          answer: { type: "number", value: 8.6, tolerance: 0.05, display: "8.6 cm" },
           traps: [
             { spec: { type: "number", value: 11.0, tolerance: 0.1 }, feedback: "14 × sin(52°) finds the OPPOSITE side! Use cos(52°) for adjacent." },
           ],
@@ -287,7 +287,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle, the side **adjacent** to {{34°}} is {{11 cm}}. Find the **opposite** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 7.4, tolerance: 0.1, display: "7.4 cm" },
+          answer: { type: "number", value: 7.4, tolerance: 0.05, display: "7.4 cm" },
           traps: [
             { spec: { type: "number", value: 16.3, tolerance: 0.1 }, feedback: "In tan(34°) = O / 11, the unknown O is on TOP, so MULTIPLY: 11 × tan(34°)." },
           ],
@@ -303,7 +303,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle, the side **adjacent** to {{50°}} is {{8 cm}}. Find the **hypotenuse** to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 12.4, tolerance: 0.1, display: "12.4 cm" },
+          answer: { type: "number", value: 12.4, tolerance: 0.05, display: "12.4 cm" },
           traps: [
             { spec: { type: "number", value: 5.1, tolerance: 0.1 }, feedback: "The hypotenuse must be longer than 8 cm! Since H is on the bottom of cos(50°) = 8/H, DIVIDE." },
           ],
@@ -319,7 +319,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle, the side **opposite** {{38°}} is {{14 cm}}. Find the **adjacent** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 17.9, tolerance: 0.1, display: "17.9 cm" },
+          answer: { type: "number", value: 17.9, tolerance: 0.05, display: "17.9 cm" },
           traps: [
             { spec: { type: "number", value: 10.9, tolerance: 0.1 }, feedback: "Check: in tan(38°) = 14/A, the unknown A is on the BOTTOM, so divide: 14 ÷ tan(38°)." },
           ],
@@ -335,7 +335,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "*(Extension)* In a right-angled triangle, the side opposite acute angle {{theta}} is {{9 cm}} and the hypotenuse is {{13 cm}}. Calculate {{theta}} to {{1}} decimal place (in degrees).",
-          answer: { type: "number", value: 43.8, tolerance: 0.1, display: "43.8°" },
+          answer: { type: "number", value: 43.8, tolerance: 0.05, display: "43.8°" },
           traps: [
             { spec: { type: "number", value: 46.2, tolerance: 0.1 }, feedback: "46.2° comes from cos⁻¹(9/13)! Opposite and Hypotenuse use sin⁻¹(9/13)." },
           ],
@@ -430,7 +430,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "Calculate the hypotenuse of a right-angled triangle with legs {{6 cm}} and {{10 cm}}, to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 11.7, tolerance: 0.1, display: "11.7 cm" },
+          answer: { type: "number", value: 11.7, tolerance: 0.05, display: "11.7 cm" },
           traps: [
             { spec: { type: "number", value: 8, tolerance: 0.1 }, feedback: "8 cm would be the missing leg if 10 cm were the hypotenuse! Here both 6 and 10 are legs, so ADD squares." },
           ],
@@ -446,12 +446,12 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "A right-angled triangle has hypotenuse {{13 cm}} and one shorter side {{8 cm}}. Find the other shorter side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 10.2, tolerance: 0.1, display: "10.2 cm" },
+          answer: { type: "number", value: 10.2, tolerance: 0.05, display: "10.2 cm" },
           hints: [
             "Subtract squares: {{13^2 - 8^2 = 169 - 64 = 105}}.",
             "Evaluate {{sqrt(105)}} to {{1}} d.p.",
           ],
-          solution: ["{{a = sqrt(169 - 64) = sqrt(105) = 10.247... = 10.2 cm}} (to {{1}} d.p.)."],
+          solution: ["{{a = sqrt(169 - 64) = sqrt(105) = 10.246... = 10.2 cm}} (to {{1}} d.p.)."],
         },
         {
           id: "pythagoras-trigonometry-p2-q04",
@@ -459,7 +459,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "Calculate the length of the diagonal of a square with side length {{8 cm}}, to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 11.3, tolerance: 0.1, display: "11.3 cm" },
+          answer: { type: "number", value: 11.3, tolerance: 0.05, display: "11.3 cm" },
           hints: [
             "Both perpendicular legs of the half-square are {{8 cm}}.",
             "Compute {{sqrt(8^2 + 8^2) = sqrt(128)}} to {{1}} d.p.",
@@ -472,7 +472,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "pythagoras-theorem",
           question: "Find the perpendicular height of an equilateral triangle of side length {{10 cm}}, giving your answer to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 8.7, tolerance: 0.1, display: "8.7 cm" },
+          answer: { type: "number", value: 8.7, tolerance: 0.05, display: "8.7 cm" },
           hints: [
             "Drop the perpendicular height to split the base into two equal halves of {{5 cm}}.",
             "Calculate {{h = sqrt(10^2 - 5^2) = sqrt(75)}} to {{1}} d.p.",
@@ -524,7 +524,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle with hypotenuse {{13 cm}} and acute angle {{37°}}, calculate the **adjacent** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 10.4, tolerance: 0.1, display: "10.4 cm" },
+          answer: { type: "number", value: 10.4, tolerance: 0.05, display: "10.4 cm" },
           hints: [
             "Write **CAH**: {{cos(37°) = A / 13}}.",
             "Multiply: {{A = 13 * cos(37°)}}.",
@@ -537,7 +537,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle with hypotenuse {{17 cm}} and acute angle {{29°}}, calculate the **opposite** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 8.2, tolerance: 0.1, display: "8.2 cm" },
+          answer: { type: "number", value: 8.2, tolerance: 0.05, display: "8.2 cm" },
           hints: [
             "Write **SOH**: {{sin(29°) = O / 17}}.",
             "Multiply: {{O = 17 * sin(29°)}}.",
@@ -550,7 +550,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle, the side **adjacent** to {{42°}} is {{11 cm}}. Calculate the **hypotenuse** to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 14.8, tolerance: 0.1, display: "14.8 cm" },
+          answer: { type: "number", value: 14.8, tolerance: 0.05, display: "14.8 cm" },
           traps: [
             { spec: { type: "number", value: 8.2, tolerance: 0.1 }, feedback: "Unknown H is in the denominator of cos(42°) = 11/H, so DIVIDE: 11 ÷ cos(42°)." },
           ],
@@ -558,7 +558,7 @@ export const practice: TopicPractice = {
             "Write **CAH**: {{cos(42°) = 11 / H}}.",
             "Divide: {{H = 11 / cos(42°)}}.",
           ],
-          solution: ["{{H = 11 / cos(42°) = 14.802... = 14.8 cm}} (to {{1}} d.p.)."],
+          solution: ["{{H = 11 / cos(42°) = 14.801... = 14.8 cm}} (to {{1}} d.p.)."],
         },
         {
           id: "pythagoras-trigonometry-p2-q11",
@@ -566,7 +566,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "In a right-angled triangle, the side **opposite** {{54°}} is {{16 cm}}. Calculate the **adjacent** side to {{1}} decimal place (in cm).",
-          answer: { type: "number", value: 11.6, tolerance: 0.1, display: "11.6 cm" },
+          answer: { type: "number", value: 11.6, tolerance: 0.05, display: "11.6 cm" },
           traps: [
             { spec: { type: "number", value: 22.0, tolerance: 0.1 }, feedback: "Since 54° > 45°, the adjacent side must be SHORTER than 16 cm! Divide: 16 ÷ tan(54°)." },
           ],
@@ -582,7 +582,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "*(Extension)* In a right-angled triangle, the side adjacent to acute angle {{theta}} is {{6 cm}} and the hypotenuse is {{11 cm}}. Find {{theta}} to {{1}} decimal place (in degrees).",
-          answer: { type: "number", value: 56.9, tolerance: 0.1, display: "56.9°" },
+          answer: { type: "number", value: 56.9, tolerance: 0.05, display: "56.9°" },
           hints: [
             "Write **CAH**: {{cos(theta) = 6 / 11}}.",
             "Use inverse cosine: {{theta = cos^(-1)(6 / 11)}}.",
@@ -595,7 +595,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "trig-finding-lengths",
           question: "*(Extension)* In a right-angled triangle, the side opposite acute angle {{theta}} is {{14 cm}} and the adjacent side is {{9 cm}}. Find {{theta}} to {{1}} decimal place (in degrees).",
-          answer: { type: "number", value: 57.3, tolerance: 0.1, display: "57.3°" },
+          answer: { type: "number", value: 57.3, tolerance: 0.05, display: "57.3°" },
           hints: [
             "Write **TOA**: {{tan(theta) = 14 / 9}}.",
             "Evaluate {{tan^(-1)(14 / 9)}} in DEG mode.",
@@ -656,7 +656,7 @@ export const practice: TopicPractice = {
       strategy: "Find the shared bridge side first and keep full calculator precision",
       question:
         "Two right-angled triangles {{ABD}} and {{CBD}} share the vertical side {{BD}}, with {{∠ADB = ∠CDB = 90°}}. In {{△ABD}}, hypotenuse {{AB = 12 cm}} and {{∠BAD = 35°}}. In {{△CBD}}, {{∠BCD = 48°}}. Calculate hypotenuse {{BC}} to {{1}} decimal place (in cm), keeping full precision for {{BD}}.",
-      answer: { type: "number", value: 9.3, tolerance: 0.1, display: "9.3 cm" },
+      answer: { type: "number", value: 9.3, tolerance: 0.05, display: "9.3 cm" },
       hints: [
         "First work in {{△ABD}} to find the shared vertical side {{BD}} (opposite {{35°}} with hypotenuse {{12 cm}}).",
         "{{BD = 12 * sin(35°) = 6.8829... cm}} — keep this full value in your calculator (`ANS`)!",
@@ -664,7 +664,7 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "In {{△ABD}}: {{BD = 12 * sin(35°) = 6.882917... cm}}.",
-        "In {{△CBD}}: {{sin(48°) = BD / BC => BC = (12 * sin(35°)) / sin(48°) = 9.2619... cm}}.",
+        "In {{△CBD}}: {{sin(48°) = BD / BC => BC = (12 * sin(35°)) / sin(48°) = 9.2618... cm}}.",
         "Rounded to {{1}} d.p.: {{BC = 9.3 cm}}.",
       ],
     },
@@ -721,7 +721,7 @@ export const practice: TopicPractice = {
       strategy: "Decompose overlapping right-angled triangles sharing one height",
       question:
         "From the top of a vertical {{30 m}} lighthouse, two boats lie on the same straight line out to sea. The angle of depression to the closer boat is {{42°}}, and to the farther boat is {{28°}}. Calculate the distance between the two boats to {{1}} decimal place (in m).",
-      answer: { type: "number", value: 23.1, tolerance: 0.1, display: "23.1 m" },
+      answer: { type: "number", value: 23.1, tolerance: 0.05, display: "23.1 m" },
       hints: [
         "Use alternate angles: the angles of elevation from the two boats up to the lighthouse top are {{42°}} and {{28°}}.",
         "Find each boat's horizontal distance from the foot of the lighthouse: {{d_1 = 30 / tan(42°)}} and {{d_2 = 30 / tan(28°)}}.",
@@ -761,7 +761,7 @@ export const practice: TopicPractice = {
       strategy: "Locate the midpoint right-angled sub-triangle before applying inverse trig",
       question:
         "*(Extension)* In right-angled triangle {{PQR}} with {{∠Q = 90°}}, {{PQ = 10 cm}} and {{QR = 15 cm}}. Point {{M}} is the midpoint of {{PQ}}. Calculate angle {{∠QMR}} to {{1}} decimal place (in degrees).",
-      answer: { type: "number", value: 71.6, tolerance: 0.1, display: "71.6°" },
+      answer: { type: "number", value: 71.6, tolerance: 0.05, display: "71.6°" },
       traps: [
         { spec: { type: "number", value: 56.3, tolerance: 0.1 }, feedback: "56.3° is ∠QPR using the full side PQ = 10 cm! Use the midpoint leg QM = 5 cm instead." },
       ],
@@ -784,7 +784,7 @@ export const practice: TopicPractice = {
       strategy: "Split an isosceles triangle along its axis of symmetry",
       question:
         "An isosceles triangle has a horizontal base of {{16 cm}} and two equal base angles of {{52°}}. Use trigonometry to calculate the **area** of the triangle to {{1}} decimal place (in {{cm^2}}).",
-      answer: { type: "number", value: 81.9, tolerance: 0.1, display: "81.9 cm²" },
+      answer: { type: "number", value: 81.9, tolerance: 0.05, display: "81.9 cm²" },
       traps: [
         { spec: { type: "number", value: 163.8, tolerance: 0.1 }, feedback: "Remember to HALVE the base (8 cm) when finding height h = 8 × tan(52°), OR check the ½ in Area = ½ × base × height!" },
       ],

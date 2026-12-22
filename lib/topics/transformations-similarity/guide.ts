@@ -25,7 +25,7 @@ export const guide: TopicGuide = {
         "- **Horizontal line {{y = b}}**: the {{x}}-coordinate stays fixed; the new {{y}}-coordinate is {{2b - y}}.\n" +
         "- **Diagonal line {{y = x}}**: swap the coordinates — {{(x, y) -> (y, x)}}.\n" +
         "- **Diagonal line {{y = -x}}**: swap and negate both — {{(x, y) -> (-y, -x)}}.\n\n" +
-        "A **translation** slides every point of a shape by the exact same distance in the exact same direction, without turning or flipping it. We write a translation using a **column vector** {{(dx, dy)}} (often written vertically with {{dx}} on top and {{dy}} underneath):\n\n" +
+        "A **translation** slides every point of a shape by the exact same distance in the exact same direction, without turning or flipping it. We write a translation using a **column vector** {{(dx, dy)}} with {{dx}} on top and {{dy}} underneath. This app has to type it on one line, but on paper and in exams you must ALWAYS write it **vertically**, inside one tall pair of brackets with no line between the numbers. (Written sideways, it is a pair of coordinates, not a vector.) Read it like this:\n\n" +
         "- Top number {{dx}}: **positive = right**, **negative = left**.\n" +
         "- Bottom number {{dy}}: **positive = up**, **negative = down**.\n\n" +
         "To describe a transformation fully in an exam, name the **single** transformation type plus its defining property: for a **reflection**, state the **equation of the mirror line** (e.g. *reflection in the line {{x = 2}}*); for a **translation**, state the **column vector** (e.g. *translation by vector {{(4, -3)}}*).",
@@ -50,7 +50,7 @@ export const guide: TopicGuide = {
     <text x="54" y="16" font-size="11" font-weight="700" fill="var(--ink-2)">y</text>
     <!-- Mirror line y = x passing through (48,168) with slope -1 in SVG -->
     <line x1="24" y1="192" x2="210" y2="6" stroke="var(--bad)" stroke-width="2" stroke-dasharray="6,4"/>
-    <text x="194" y="28" font-size="11" font-weight="700" fill="var(--bad)">y = x</text>
+    <text x="200" y="34" font-size="11" font-weight="700" fill="var(--bad)">y = x</text>
     <!-- Object triangle: (1,4)->(72,72), (1,6)->(72,24), (3,4)->(120,72) -->
     <polygon points="72,72 72,24 120,72" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
     <text x="84" y="60" font-size="11" font-weight="700" fill="var(--brand)">A</text>
@@ -81,7 +81,7 @@ export const guide: TopicGuide = {
     <text x="38" y="60" font-size="11" font-weight="700" fill="var(--brand)">P</text>
     <!-- Translated by (+4 right = +96px, -2 down = +48px): (120,120) (120,72) (168,120) -->
     <polygon points="120,120 120,72 168,120" fill="var(--surface)" fill-opacity="0.7" stroke="var(--good)" stroke-width="2"/>
-    <text x="134" y="109" font-size="11" font-weight="700" fill="var(--good)">P'</text>
+    <text x="124" y="117" font-size="11" font-weight="700" fill="var(--good)">P'</text>
     <!-- Step path: +4 right, -2 down from (24,24) to (120,72) -->
     <line x1="24" y1="24" x2="120" y2="24" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
     <line x1="120" y1="24" x2="120" y2="72" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
@@ -96,7 +96,7 @@ export const guide: TopicGuide = {
   </g>
 </svg>`,
       diagramCaption:
-        "Reflection flips orientation across a perpendicular mirror line (left); translation slides every vertex by the same column vector without turning or flipping (right).",
+        "Reflection flips the shape over: the mirror line cuts every line from a point to its image in half, at right angles (left); translation slides every vertex by the same column vector without turning or flipping (right).",
       whyItWorks:
         "In a reflection across {{y = x}}, the mirror makes a {{45°}} angle with both axes, so going horizontally by {{x}} and vertically by {{y}} becomes going vertically by {{x}} and horizontally by {{y}} — swapping the coordinates! In a translation, every vertex moves by the same displacement {{(dx, dy)}}, so the vector between any two vertices of the shape is unchanged, guaranteeing all lengths and angles stay identical.",
       keyPoints: [
@@ -197,10 +197,10 @@ export const guide: TopicGuide = {
     <text x="226" y="106" font-size="11" font-weight="700" fill="var(--brand)">T</text>
     <!-- 90 ACW about C(1,1): vecs (0,2),(0,4),(-1,4) -> (1,3)=(154,66), (1,5)=(154,22), (0,5)=(132,22) -->
     <polygon points="154,66 154,22 132,22" fill="var(--surface)" fill-opacity="0.8" stroke="var(--good)" stroke-width="2"/>
-    <text x="145" y="42" font-size="11" font-weight="700" fill="var(--good)">T₁</text>
+    <text x="160" y="42" font-size="11" font-weight="700" fill="var(--good)">T₁</text>
     <!-- 180 about C(1,1): vecs (-2,0),(-4,0),(-4,-1) -> (-1,1)=(110,110), (-3,1)=(66,110), (-3,0)=(66,132) -->
     <polygon points="110,110 66,110 66,132" fill="var(--surface)" fill-opacity="0.8" stroke="var(--ink)" stroke-width="2"/>
-    <text x="78" y="124" font-size="11" font-weight="700" fill="var(--ink)">T₂</text>
+    <text x="49" y="125" font-size="11" font-weight="700" fill="var(--ink)">T₂</text>
     <!-- L-arm from C to P and C to P' -->
     <line x1="154" y1="110" x2="198" y2="110" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
     <line x1="154" y1="110" x2="154" y2="66" stroke="var(--bad)" stroke-width="1.8" stroke-dasharray="4,3"/>
@@ -234,7 +234,7 @@ export const guide: TopicGuide = {
         "About {{(0, 0)}}: {{90°}} ACW maps {{(x, y) -> (-y, x)}}; {{90°}} CW maps {{(x, y) -> (y, -x)}}; {{180°}} maps {{(x, y) -> (-x, -y)}}.",
         "About centre {{C(a, b)}}: shift to the vector from {{C}}, rotate the vector, then add back to {{C}}.",
         "A {{180°}} rotation clockwise and {{180°}} anticlockwise are identical — the midpoint of any vertex and its image is the centre of rotation!",
-        "Rotations preserve both size and orientation (a clockwise shape stays clockwise), so the object and image are congruent.",
+        "Rotations turn a shape but never change its size or flip it over: vertices that run clockwise still run clockwise (this is what we mean by keeping the same *orientation*). So the object and image are congruent.",
       ],
       strategies: [
         "Check your rotation direction visually: clockwise follows a clock's hands (top goes right); anticlockwise goes top to left.",
@@ -291,14 +291,14 @@ export const guide: TopicGuide = {
       body:
         "An **enlargement** scales every length of a shape by a **scale factor {{k}}** from a fixed **centre of enlargement {{C(a, b)}}**. Unlike reflections, translations and rotations, an enlargement changes the size (unless {{k = 1}}) while keeping every angle identical and every image side parallel to its original side.\n\n" +
         "**Vector-ray method for enlarging any vertex {{P}} from centre {{C}} by scale factor {{k}}:**\n" +
-        "1. Find the vector from {{C}} to {{P}}: {{vec(CP) = (x - a, y - b)}}.\n" +
-        "2. Multiply both components by {{k}}: {{vec(CP') = (k(x - a), k(y - b))}}.\n" +
+        "1. Find the vector from {{C}} to {{P}}: {{CP = (x - a, y - b)}}.\n" +
+        "2. Multiply both components by {{k}}: {{CP' = (k(x - a), k(y - b))}}.\n" +
         "3. Measure this scaled vector from {{C}} (not from {{P}}!) to locate {{P'}}.\n\n" +
         "**Fractional scale factors ({{0 < k < 1}}):** If {{k = 1/2}}, every distance from the centre is halved, so the image sits *closer* to the centre than the original shape. Always remember:\n" +
         "- **Scale factor {{k}}** = {{(" + '"image length"' + ")/(" + '"object length"' + ")}} — NEVER object divided by image!\n\n" +
-        "**Finding the centre of enlargement:** Draw straight **ray lines** through at least two (ideally three) pairs of corresponding vertices ({{A}} through {{A'}}, {{B}} through {{B'}}, {{C}} through {{C'}}). Where all the rays intersect is the **centre of enlargement**.\n\n" +
+        "**Finding the centre of enlargement:** Draw straight **ray lines** through at least two (ideally three) pairs of corresponding vertices ({{P}} through {{P'}}, {{Q}} through {{Q'}}, {{R}} through {{R'}}). Where all the rays intersect is the **centre of enlargement**.\n\n" +
         "**Describing an enlargement fully (3 facts):** state **enlargement**, the **scale factor {{k}}**, and the **centre coordinates {{(a, b)}}**.",
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Enlargement diagram showing ray lines from centre C(1, 1) scaling triangle A by scale factor 2 to A' and by fractional scale factor 1/2 to A_small">
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Enlargement diagram showing ray lines from centre C(1, 1) scaling the object triangle by scale factor 2 to a larger image and by fractional scale factor 1/2 to a smaller image">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="280" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Enlargement Rays from Centre C(1, 1): k = 2 and k = ½</text>
   <g transform="translate(24, 34)">
@@ -324,10 +324,10 @@ export const guide: TopicGuide = {
     <text x="72" y="156" font-size="9.5" font-weight="700" fill="var(--ink)">½</text>
     <!-- Original triangle (k=1) -->
     <polygon points="96,144 156,144 96,99" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
-    <text x="114" y="136" font-size="11" font-weight="700" fill="var(--brand)">Object</text>
+    <text x="99.5" y="140" font-size="11" font-weight="700" fill="var(--brand)">Object</text>
     <!-- Enlarged triangle (k=2) -->
     <polygon points="156,114 276,114 156,24" fill="var(--surface)" fill-opacity="0.65" stroke="var(--good)" stroke-width="2.2"/>
-    <text x="198" y="96" font-size="12" font-weight="700" fill="var(--good)">Image (k = 2)</text>
+    <text x="190" y="42" font-size="12" font-weight="700" fill="var(--good)">Image (k = 2)</text>
     <!-- Centre C -->
     <circle cx="36" cy="174" r="4.5" fill="var(--bad)"/>
     <text x="12" y="191" font-size="11" font-weight="700" fill="var(--bad)">Centre C</text>
@@ -407,18 +407,7 @@ export const guide: TopicGuide = {
           "Knowing only the three angles (**AAA**) fixes the *shape* — you can still zoom the triangle bigger or smaller, so the triangles are **similar** but not necessarily congruent! Knowing all three side lengths (**SSS**) locks every angle rigidly in place, forcing the triangles to be **congruent**.",
       },
       body:
-        "Two shapes are **congruent** (symbol {{≡}}) if they have the **exact same shape AND size** — one can be mapped onto the other by a reflection, rotation, and/or translation. For triangles, you do not need to check all 6 measurements (3 sides + 3 angles). Any ONE of the **4 congruence conditions** is sufficient:\n\n" +
-        "- **SSS** (Side–Side–Side): all three pairs of corresponding sides are equal.\n" +
-        "- **SAS** (Side–Angle–Side): two sides and the **included angle** *between* them are equal.\n" +
-        "- **ASA** (Angle–Side–Angle, or AAS): two angles and a corresponding side are equal (since two angles fix the third via {{180°}}).\n" +
-        "- **RHS** (Right angle–Hypotenuse–Side): both have a {{90°}} angle, equal **hypotenuses**, and one other pair of equal sides.\n\n" +
-        "**Two traps that DO NOT prove congruence:**\n" +
-        "- **AAA** proves *similarity*, not congruence (sizes can differ).\n" +
-        "- **ASS / SSA** (non-included angle) can create two completely different triangles unless the angle is {{90°}}.\n\n" +
-        "Two shapes are **similar** if one is an enlargement of the other: **all corresponding angles are equal**, and **all corresponding sides are in the same ratio** (multiplied by the same linear scale factor {{k}}). To find a missing length on similar shapes:\n" +
-        "1. Pair up corresponding sides (the sides opposite equal angles!).\n" +
-        "2. Find the scale factor {{k = (" + '"target side"' + ")/(" + '"known matching side"' + ")}}.\n" +
-        "3. Multiply (or divide) to find the unknown length.",
+        "Two shapes are **congruent** (symbol {{≡}}) if they have the **exact same shape AND size** — one can be mapped onto the other by a reflection, rotation, and/or translation. For triangles, you do not need to check all 6 measurements (3 sides + 3 angles). Any ONE of the **4 congruence conditions** is sufficient:\n\n- **SSS** (Side–Side–Side): all three pairs of corresponding sides are equal.\n- **SAS** (Side–Angle–Side): two sides and the **included angle** *between* them are equal.\n- **ASA** (Angle–Side–Angle, or AAS): two angles and a corresponding side are equal (since two angles fix the third via {{180°}}).\n- **RHS** (Right angle–Hypotenuse–Side): both have a {{90°}} angle, equal **hypotenuses**, and one other pair of equal sides.\n\n**Two traps that DO NOT prove congruence:**\n- **AAA** proves *similarity*, not congruence (sizes can differ).\n- **ASS / SSA** (the equal angle is not between the two equal sides) can create two completely different triangles when that angle is acute. If the angle is {{90°}}, use **RHS** instead.\n\nTwo shapes are **similar** if one is an enlargement of the other: **all corresponding angles are equal**, and **all corresponding sides are in the same ratio** (multiplied by the same linear scale factor {{k}}). To find a missing length on similar shapes:\n1. Pair up corresponding sides (the sides opposite equal angles!).\n2. Use a pair of matching sides that you **know**: {{k}} = side on the shape with the missing length ÷ matching side on the other shape.\n3. Multiply the side that matches the missing length by {{k}}.",
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of the four triangle congruence conditions SSS, SAS, ASA, RHS on the left and two similar triangles with equal angles and scale factor 1.5 on the right">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <!-- Left panel: 4 Congruence Tests -->
@@ -440,7 +429,8 @@ export const guide: TopicGuide = {
     <polygon points="154,78 234,78 188,30" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
     <path d="M 168 78 A 14 14 0 0 0 163 68" fill="none" stroke="var(--bad)" stroke-width="2"/>
     <line x1="194" y1="74" x2="194" y2="82" stroke="var(--ink)" stroke-width="1.8"/>
-    <line x1="168" y1="50" x2="175" y2="56" stroke="var(--ink)" stroke-width="1.8"/>
+    <line x1="166.3" y1="52.4" x2="173.8" y2="57.7" stroke="var(--ink)" stroke-width="1.8"/>
+    <line x1="169.2" y1="48.3" x2="176.7" y2="53.6" stroke="var(--ink)" stroke-width="1.8"/>
     <!-- Box 3: ASA -->
     <rect x="0" y="102" width="124" height="92" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
     <text x="62" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">ASA (or AAS)</text>
@@ -461,19 +451,19 @@ export const guide: TopicGuide = {
   <g transform="translate(292, 34)">
     <rect x="0" y="0" width="252" height="194" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
     <!-- Small triangle -->
-    <polygon points="20,148 92,148 44,92" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
-    <path d="M 34 148 A 14 14 0 0 0 29 138" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
-    <text x="56" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">6 cm</text>
-    <text x="18" y="118" font-size="11" font-weight="700" fill="var(--brand)">4 cm</text>
+    <polygon points="34,148 106,148 58,106.4" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2"/>
+    <path d="M 48 148 A 14 14 0 0 0 41 135.9" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
+    <text x="70" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">6 cm</text>
+    <text x="40" y="124" text-anchor="end" font-size="11" font-weight="700" fill="var(--brand)">4 cm</text>
     <!-- Scale arrow -->
     <text x="115" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">× 1.5</text>
     <line x1="94" y1="80" x2="132" y2="80" stroke="var(--good)" stroke-width="2"/>
     <polygon points="136,80 128,76 128,84" fill="var(--good)"/>
     <!-- Large similar triangle -->
-    <polygon points="124,148 232,148 160,64" fill="var(--surface)" stroke="var(--good)" stroke-width="2.2"/>
-    <path d="M 138 148 A 14 14 0 0 0 133 138" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
-    <text x="178" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">9 cm</text>
-    <text x="128" y="102" font-size="11" font-weight="700" fill="var(--good)">x = 6 cm</text>
+    <polygon points="132,148 240,148 168,85.6" fill="var(--surface)" stroke="var(--good)" stroke-width="2.2"/>
+    <path d="M 146 148 A 14 14 0 0 0 139 135.9" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
+    <text x="186" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">9 cm</text>
+    <text x="144" y="114" text-anchor="end" font-size="11" font-weight="700" fill="var(--good)">x = 6 cm</text>
     <text x="126" y="184" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-2)">Equal angles &amp; constant side ratio 9 ÷ 6 = 1.5</text>
   </g>
 </svg>`,
@@ -483,7 +473,7 @@ export const guide: TopicGuide = {
         "When two triangles share the same three angles, you can enlarge the smaller one so that one side matches its corresponding side on the larger triangle. Because enlargement preserves all angles, the two triangles now share two angles and the included side (**ASA**), making them congruent — proving every other side must have been scaled by the exact same factor!",
       keyPoints: [
         "The ONLY 4 valid triangle congruence conditions are **SSS**, **SAS** (included angle!), **ASA** (or AAS), and **RHS**.",
-        "**AAA** guarantees similarity (not congruence); **ASS/SSA** is invalid because two different triangles can share the same non-included angle.",
+        "**AAA** guarantees similarity (not congruence); **ASS/SSA** is invalid because two different triangles can have the same two sides and the same non-included angle.",
         "Similar shapes have **equal corresponding angles** and **proportional corresponding sides** (same scale factor {{k}}).",
         "In nested triangles with a parallel line cutting two sides, the small top triangle and the **whole** large triangle are similar — always use the **full** outer side length, not just the lower segment!",
       ],
@@ -524,7 +514,7 @@ export const guide: TopicGuide = {
           answer: "RHS",
           yourTurn: {
             question: "Two triangles both have side lengths {{5 cm}}, {{8 cm}}, and {{10 cm}}. Which 3-letter congruence condition proves they are congruent?",
-            answer: { type: "text", accept: ["SSS"], display: "SSS" },
+            answer: { type: "text", accept: ["SSS","side side side","SSS condition","SSS congruence","by SSS"], display: "SSS" },
             solution: "All three pairs of corresponding sides are equal, so the triangles are congruent by **SSS**.",
           },
         },
@@ -604,7 +594,7 @@ export const guide: TopicGuide = {
     misconceptions: [
       {
         wrong: "Never write: 'Move the shape 4 right and 2 down' without stating the transformation type or vector.",
-        right: "Write instead: 'Translation by column vector {{(4, -2)}}' — always name the single transformation and give the vector.",
+        right: "Write instead: 'Translation by column vector {{(4, -2)}}' — always name the single transformation and give the vector (on paper, written vertically: {{4}} above {{-2}}).",
       },
       {
         wrong: "Never write: 'Reflect in the line {{x = 3}}' as a horizontal line.",
@@ -672,7 +662,7 @@ export const guide: TopicGuide = {
       {
         title: "M. C. Escher Tessellations & Textile Design",
         detail:
-          "Repeating wallpaper, Islamic geometric tiling, and Escher's interlocking birds are built by applying translations, reflections, and rotations to a single congruent tile.",
+          "Repeating wallpaper, Islamic geometric tiling, and Escher's interlocking birds are built by applying translations, reflections, and rotations to one basic design, so every copy is congruent to it.",
         emoji: "🎨",
       },
       {

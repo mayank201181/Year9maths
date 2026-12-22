@@ -18,7 +18,7 @@ export const guide: TopicGuide = {
       heading: "Theoretical Probability & Relative Frequency",
       discovery: {
         problem:
-          "Maya spins a mysterious 4-colour spinner {{10}} times and lands on Red {{6}} times. Lucas spins the **exact same** spinner {{500}} times and lands on Red {{155}} times. Whose estimate of {{P(Red)}} should you trust more, and what is your best estimate of how many Reds you would get in {{200}} future spins?",
+          "Maya spins a mysterious 4-colour spinner {{10}} times and lands on Red {{6}} times. Lucas spins the **exact same** spinner {{500}} times and lands on Red {{155}} times. Whose estimate of {{P(Red)}} should you trust more, and, using that estimate on its own, how many Reds would you expect in {{200}} future spins?",
         idea: "Trust **Lucas**! Maya's estimate ({{6/10 = 0.6}}) comes from only {{10}} spins, where random luck causes wild swings. Lucas's **relative frequency** ({{155/500 = 0.31}}) comes from {{500}} trials, so random fluctuations cancel out much better. In {{200}} future spins, the expected count is {{200 * 0.31 = 62}} Reds!",
       },
       body: `Every probability lies between {{0}} (**impossible**) and {{1}} (**certain**), and may be written as an exact fraction, a decimal, or a percentage—**never** as a ratio like {{1 : 4}} or words like "1 in 4" in formal exam answers.
@@ -146,10 +146,10 @@ By the **Law of Large Numbers**, the more trials you carry out, the closer the r
    Best for sorting a population by **two categorical variables** (such as Year 9 vs Year 10, and Bus vs Walk vs Cycle). Every row adds to its **row total**, every column adds to its **column total**, and both totals add to the **grand total** in the bottom-right corner. Read the **denominator** of probability questions carefully: 'chosen from all students' uses the grand total, while 'given that the student is in Year 9' uses only the Year 9 row total!
 
 3. **Venn Diagrams**:
-   Best for **overlapping sets** (like Maths {{M}} and Physics {{P}} inside the universal set {{xi}}).
+   Best for **overlapping sets** (like Maths {{M}} and Physics {{P}} inside the universal set {{ξ}}).
    - **GOLDEN RULE**: ALWAYS fill the **intersection** ({{A ∩ B}}, the middle overlap) FIRST!
    - Then subtract the overlap to find **only A** and **only B**.
-   - Finally, subtract the sum of the three circle regions from the total to find **neither** (outside both circles, inside the rectangle {{xi}}).
+   - Finally, subtract the sum of the three circle regions from the total to find **neither** (outside both circles, inside the rectangle {{ξ}}).
    - Know the symbols: {{A ∩ B}} means **A AND B** (overlap); {{A ∪ B}} means **A OR B** (everything inside either circle, including the overlap); {{A'}} means **NOT A**.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sample space grid for two 4-sided spinners on the left and a 2-set Venn diagram on the right showing intersection subtracted from each set">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface-2)"/>
@@ -198,7 +198,7 @@ By the **Law of Large Numbers**, the more trials you carry out, the closer the r
 
   <!-- RIGHT PANEL: Venn Diagram -->
   <rect x="266" y="18" width="278" height="214" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
-  <text x="405" y="40" font-size="13" font-weight="800" fill="var(--ink)" text-anchor="middle">Venn Diagram (ξ = 30)</text>
+  <text x="405" y="40" font-size="13" font-weight="800" fill="var(--ink)" text-anchor="middle">Venn Diagram (30 students)</text>
   <!-- Outer universal box -->
   <rect x="284" y="52" width="242" height="148" rx="8" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.4"/>
   <text x="294" y="68" font-size="12" font-weight="700" fill="var(--ink-2)">ξ</text>
@@ -217,11 +217,11 @@ By the **Law of Large Numbers**, the more trials you carry out, the closer the r
       diagramCaption:
         "Left: a 4 × 4 sample space grid makes all 16 equally likely pairs visible at once. Right: fill the Venn intersection (7) first so nobody is double-counted.",
       whyItWorks:
-        "Counting the two circles separately ({{|A| + |B|}}) counts every element in the overlap {{A ∩ B}} **twice**. Subtracting the overlap once gives the Inclusion-Exclusion Principle: {{|A ∪ B| = |A| + |B| - |A ∩ B|}}. Similarly, in a 2-dice sample space, {{(2, 5)}} and {{(5, 2)}} are **two distinct** equally likely outcomes—which is why sum = {{7}} occurs {{6}} ways out of {{36}} while sum = {{12}} occurs only once!",
+        "Counting the two circles separately ({{n(A) + n(B)}}, where {{n(A)}} means the number of elements in {{A}}) counts every element in the overlap {{A ∩ B}} **twice**. Subtracting the overlap once gives the Inclusion-Exclusion Principle: {{n(A ∪ B) = n(A) + n(B) - n(A ∩ B)}}. Similarly, in a 2-dice sample space, {{(2, 5)}} and {{(5, 2)}} are **two distinct** equally likely outcomes—which is why sum = {{7}} occurs {{6}} ways out of {{36}} while sum = {{12}} occurs only once!",
       keyPoints: [
         "Rolling two fair 6-sided dice creates {{6 * 6 = 36}} equally likely ordered pairs—never treat {{(3, 5)}} and {{(5, 3)}} as the same outcome!",
         "In a Venn diagram, **always fill the intersection ({{A ∩ B}}) first**, then subtract it from each circle's total.",
-        "Always check that all four Venn regions (**only A**, **both**, **only B**, **neither**) add up to the universal total {{xi}}.",
+        "Always check that all four Venn regions (**only A**, **both**, **only B**, **neither**) add up to the total number in the universal set {{ξ}}.",
         "In a two-way table, fill any row or column that has only **one** missing entry, then cascade until every cell is complete.",
         "Watch conditional wording: 'Given that a student is a girl, find P(Walk)' means the denominator is the **total number of girls**, not the whole school!",
       ],
@@ -602,7 +602,7 @@ A box plot condenses a distribution into its **5-number summary**:
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface-2)"/>
   <!-- TOP: Cumulative Frequency Curve (x: 0..80 mapped to 70..470, y: 0..80 mapped to 150..30) -->
   <!-- x scale: px(v) = 70 + v * 5.0; y scale: py(cf) = 150 - cf * 1.5 -->
-  <rect x="26" y="14" width="508" height="222" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+  <rect x="10" y="14" width="540" height="222" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
   <!-- Axes -->
   <line x1="70" y1="28" x2="70" y2="150" stroke="var(--ink)" stroke-width="1.8"/>
   <line x1="70" y1="150" x2="480" y2="150" stroke="var(--ink)" stroke-width="1.8"/>
@@ -709,7 +709,7 @@ A box plot condenses a distribution into its **5-number summary**:
       "Compute experimental relative frequencies and explain why larger trial counts produce more reliable estimates.",
       "Construct and read 2D sample space diagrams (e.g. two dice or spinners) and complete two-way tables.",
       "Populate 2-set Venn diagrams from summary totals without double-counting the intersection, and read {{P(A ∩ B)}}, {{P(A ∪ B)}}, and {{P(A')}}.",
-      "Estimate the mean from grouped frequency tables using class midpoints ({{sum fx / sum f}}) and find the modal and median classes.",
+      "Estimate the mean from grouped frequency tables using class midpoints ({{(sum fx) / (sum f)}}) and find the modal and median classes.",
       "Calculate median, lower quartile, upper quartile, range, and IQR from ordered raw data and ordered stem-and-leaf diagrams (with Key).",
       "Describe correlation (positive, negative, zero), spot outliers, draw a balanced line of best fit, and distinguish interpolation from unreliable extrapolation.",
       "Construct cumulative frequency tables and curves (plotting at UPPER class boundaries) and read LQ, Median, UQ, IQR, and 'more than {{k}}' counts.",
@@ -764,14 +764,14 @@ A box plot condenses a distribution into its **5-number summary**:
       {
         topic: "Venn Diagram Setup",
         device: "Middle First, Subtract the Rest",
-        explanation: "Drop the overlap ({{A ∩ B}}) into the centre first, then subtract it to fill 'only A' and 'only B', then subtract the total from {{xi}} for 'neither'.",
+        explanation: "Drop the overlap ({{A ∩ B}}) into the centre first, then subtract it to fill 'only A' and 'only B', then subtract those three numbers from the overall total for 'neither'.",
       },
     ],
     realWorld: [
       {
         title: "Weather forecasting & tropical rainfall models",
         emoji: "⛈️",
-        detail: "Meteorologists run thousands of atmospheric simulations and compute the **relative frequency** of rain to report a 70% chance of afternoon showers in Singapore.",
+        detail: "Meteorologists run dozens of atmospheric simulations and compute the **relative frequency** of rain to report a 70% chance of afternoon showers in Singapore.",
       },
       {
         title: "Medical screening & two-way contingency tables",
@@ -818,10 +818,10 @@ A box plot condenses a distribution into its **5-number summary**:
     ],
     formulas: [
       { name: "Theoretical Probability", formula: "{{P(A) = (\"favourable\") / (\"total\")}}", note: "Requires equally likely outcomes" },
-      { name: "Complement Rule", formula: "{{P(\"not\" A) = 1 - P(A)}}", note: "All mutually exclusive outcomes sum to 1" },
+      { name: "Complement Rule", formula: "{{P(\"not\" A) = 1 - P(A)}}", note: "The probabilities of ALL the possible outcomes (mutually exclusive and exhaustive) sum to 1" },
       { name: "Expected Frequency", formula: "{{\"Expected count\" = n * p}}", note: "Multiply trials n by probability p" },
       { name: "Relative Frequency", formula: "{{\"Relative frequency\" = (\"successes\") / (\"trials\")}}", note: "More trials → more reliable estimate" },
-      { name: "Venn Union (Inclusion–Exclusion)", formula: "{{|A ∪ B| = |A| + |B| - |A ∩ B|}}", note: "Fill intersection A ∩ B first" },
+      { name: "Venn Union (Inclusion–Exclusion)", formula: "{{n(A ∪ B) = n(A) + n(B) - n(A ∩ B)}}", note: "n(A) = number of elements in A; fill A ∩ B first" },
       { name: "Estimated Mean (Grouped Data)", formula: "{{\"Mean\" ~= (sum fx) / (sum f)}}", note: "x = class midpoint; divide by total frequency" },
       { name: "Interquartile Range (IQR)", formula: "{{\"IQR\" = \"UQ\" - \"LQ\"}}", note: "Spread of the middle 50% (ignores outliers)" },
       { name: "Cumulative Frequency Quartiles", formula: "{{\"LQ at\" 0.25N, \"Med at\" 0.5N, \"UQ at\" 0.75N}}", note: "Plot CF at UPPER class boundaries" },

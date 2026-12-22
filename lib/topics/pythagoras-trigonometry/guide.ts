@@ -43,7 +43,7 @@ export const guide: TopicGuide = {
     <line x1="206" y1="162" x2="206" y2="46" stroke="var(--bad)" stroke-width="3.2"/>
     <line x1="36" y1="162" x2="206" y2="162" stroke="var(--good)" stroke-width="3.2"/>
     <!-- Labels -->
-    <text x="104" y="92" font-size="12" font-weight="800" fill="var(--brand)">H (Hypotenuse)</text>
+    <text x="112" y="92" text-anchor="end" font-size="12" font-weight="800" fill="var(--brand)">H (Hypotenuse)</text>
     <text x="213" y="108" font-size="11.5" font-weight="800" fill="var(--bad)">O</text>
     <text x="213" y="122" font-size="10" font-weight="600" fill="var(--bad)">(Opp)</text>
     <text x="121" y="180" text-anchor="middle" font-size="12" font-weight="800" fill="var(--good)">A (Adjacent)</text>
@@ -59,13 +59,13 @@ export const guide: TopicGuide = {
     <polyline points="192,162 192,148 206,148" fill="none" stroke="var(--ink)" stroke-width="1.8"/>
     <!-- Angle phi arc at (206,46) -->
     <path d="M 206 84 A 38 38 0 0 1 176 67" fill="none" stroke="var(--bad)" stroke-width="2.2"/>
-    <text x="184" y="88" font-size="13" font-weight="800" fill="var(--bad)">φ</text>
+    <text x="181" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="var(--bad)">φ</text>
     <!-- Highlighted sides (O and A swapped!) -->
     <line x1="36" y1="162" x2="206" y2="46" stroke="var(--brand)" stroke-width="3.2"/>
     <line x1="206" y1="162" x2="206" y2="46" stroke="var(--good)" stroke-width="3.2"/>
     <line x1="36" y1="162" x2="206" y2="162" stroke="var(--bad)" stroke-width="3.2"/>
     <!-- Labels -->
-    <text x="104" y="92" font-size="12" font-weight="800" fill="var(--brand)">H (Still Hyp!)</text>
+    <text x="112" y="92" text-anchor="end" font-size="12" font-weight="800" fill="var(--brand)">H (Still Hyp!)</text>
     <text x="213" y="108" font-size="11.5" font-weight="800" fill="var(--good)">A</text>
     <text x="213" y="122" font-size="10" font-weight="600" fill="var(--good)">(Adj)</text>
     <text x="121" y="180" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">O (Opposite)</text>
@@ -259,27 +259,25 @@ export const guide: TopicGuide = {
   <g transform="translate(20, 36)">
     <rect x="0" y="0" width="334" height="196" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
     <!-- Base at y=170, vertex at (26, 170). Angle 30 deg: tan(30)=0.577 -->
-    <!-- Small tri: base=90 -> x=116, h=52 -> y=118 -->
-    <!-- Med tri: base=165 -> x=191, h=95 -> y=75 -->
-    <!-- Large tri: base=255 -> x=281, h=147 -> y=23 -->
-    <polygon points="26,170 281,170 281,23" fill="var(--surface)" stroke="var(--good)" stroke-width="2"/>
-    <polygon points="26,170 191,170 191,75" fill="var(--brand-soft)" fill-opacity="0.45" stroke="var(--brand)" stroke-width="2"/>
-    <polygon points="26,170 116,170 116,118" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
+    <!-- True scale, 29.44 px per cm. Small: O=2, H=4. Medium: O=3, H=6. Large: O=5, H=10 -->
+    <polygon points="26,170 281,170 281,22.8" fill="var(--surface)" stroke="var(--good)" stroke-width="2"/>
+    <polygon points="26,170 179,170 179,81.7" fill="var(--brand-soft)" fill-opacity="0.45" stroke="var(--brand)" stroke-width="2"/>
+    <polygon points="26,170 128,170 128,111.1" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
     <!-- Right-angle markers -->
-    <polyline points="107,170 107,161 116,161" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
-    <polyline points="182,170 182,161 191,161" fill="none" stroke="var(--brand)" stroke-width="1.4"/>
+    <polyline points="119,170 119,161 128,161" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+    <polyline points="170,170 170,161 179,161" fill="none" stroke="var(--brand)" stroke-width="1.4"/>
     <polyline points="272,170 272,161 281,161" fill="none" stroke="var(--good)" stroke-width="1.4"/>
     <!-- 30 deg arc -->
     <path d="M 66 170 A 40 40 0 0 0 61 150" fill="none" stroke="var(--bad)" stroke-width="2.2"/>
     <text x="69" y="164" font-size="11.5" font-weight="800" fill="var(--bad)">30°</text>
     <!-- Opposite labels -->
-    <text x="122" y="148" font-size="10.5" font-weight="700" fill="var(--ink)">O = 2</text>
-    <text x="197" y="128" font-size="10.5" font-weight="700" fill="var(--brand)">O = 3</text>
+    <text x="134" y="146" font-size="10.5" font-weight="700" fill="var(--ink)">O = 2</text>
+    <text x="185" y="130" font-size="10.5" font-weight="700" fill="var(--brand)">O = 3</text>
     <text x="287" y="102" font-size="10.5" font-weight="700" fill="var(--good)">O = 5</text>
     <!-- Hypotenuse labels -->
-    <text x="64" y="133" font-size="10.5" font-weight="700" fill="var(--ink)">H=4</text>
-    <text x="115" y="102" font-size="10.5" font-weight="700" fill="var(--brand)">H=6</text>
-    <text x="180" y="64" font-size="10.5" font-weight="700" fill="var(--good)">H=10</text>
+    <text x="116" y="107" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--ink)">H=4</text>
+    <text x="167" y="78" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--brand)">H=6</text>
+    <text x="266" y="21" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--good)">H=10</text>
     <text x="167" y="188" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink-2)">sin 30° = 2/4 = 3/6 = 5/10 = 0.5 ALWAYS!</text>
   </g>
   <!-- Right SOHCAHTOA panel -->
@@ -298,7 +296,7 @@ export const guide: TopicGuide = {
   </g>
 </svg>`,
       diagramCaption:
-        "All right-angled triangles with a 30° angle are enlargements of one another, so the ratio O ÷ H stays locked at 0.5 no matter how large or small the triangle grows.",
+        "All right-angled triangles with a 30° angle are enlargements of one another, so the ratio O ÷ H stays locked at 0.5 no matter how large or small the triangle grows. Each H is the whole slanted side of its own triangle, measured from the 30° corner.",
       whyItWorks:
         "If you enlarge a right-angled triangle by any scale factor {{k}}, its opposite side multiplies by {{k}} ({{O -> kO}}) and its hypotenuse multiplies by {{k}} ({{H -> kH}}). When you form the ratio {{(kO)/(kH)}}, the scale factor {{k}} cancels cleanly from top and bottom, leaving {{O/H}} completely unchanged! That is why a single lookup table (or scientific calculator) can store {{sin}}, {{cos}}, and {{tan}} for EVERY right-angled triangle in the universe.",
       keyPoints: [
@@ -313,7 +311,7 @@ export const guide: TopicGuide = {
         "Watch out for the complementary angle relation: in any right-angled triangle, {{sin(theta) = cos(90° - theta)}} because one angle's Opposite is the other angle's Adjacent!",
       ],
       thinkDeeper:
-        "In a right-angled triangle with legs {{a, b}} and hypotenuse {{c}}, notice that {{sin(theta) = a/c}} and {{cos(theta) = b/c}}. What happens if you divide {{sin(theta)}} by {{cos(theta)}}? And what happens if you square and add them: {{(sin(theta))^2 + (cos(theta))^2}}?",
+        "In a right-angled triangle with legs {{a, b}} and hypotenuse {{c}}, let {{theta}} be the angle opposite side {{a}}. Notice that {{sin(theta) = a/c}} and {{cos(theta) = b/c}}. What happens if you divide {{sin(theta)}} by {{cos(theta)}}? And what happens if you square and add them: {{(sin(theta))^2 + (cos(theta))^2}}?",
       workedExamples: [
         {
           title: "Finding exact trig ratios from a 5–12–13 triangle",
@@ -344,7 +342,7 @@ export const guide: TopicGuide = {
           answer: "{{tan(38°) = x / 14}}",
           yourTurn: {
             question: "In a right-angled triangle, you know the **Hypotenuse** and want to find the **Adjacent** side for a marked angle {{theta}}. Which trig ratio (`sin`, `cos`, or `tan`) should you use?",
-            answer: { type: "text", accept: ["cos", "cosine"], display: "cos" },
+            answer: { type: "text", accept: ["cos","cosine","CAH","cos θ","cos(θ)","cos theta","cos(theta)","cosine (CAH)","cos (CAH)","CAH (cos)","cosine ratio","cos ratio","the cosine ratio","use cos","use cosine"], display: "cos" },
             solution: "Adjacent (A) and Hypotenuse (H) belong to **CAH** → **cos**.",
           },
         },
@@ -380,12 +378,12 @@ export const guide: TopicGuide = {
     <rect x="0" y="0" width="254" height="218" rx="10" fill="var(--surface-2)" stroke="var(--good)" stroke-width="1.8"/>
     <text x="127" y="24" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--good)">Case 1: Unknown on TOP → Multiply</text>
     <!-- Right triangle -->
-    <polygon points="34,132 198,132 198,54" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
-    <polyline points="186,132 186,120 198,120" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-    <path d="M 70 132 A 36 36 0 0 0 66 116" fill="none" stroke="var(--bad)" stroke-width="2"/>
-    <text x="74" y="126" font-size="11" font-weight="700" fill="var(--bad)">32°</text>
-    <text x="102" y="84" font-size="11.5" font-weight="800" fill="var(--brand)">H = 14 cm</text>
-    <text x="205" y="96" font-size="12" font-weight="800" fill="var(--good)">x (O)</text>
+    <polygon points="46,134 169.5,134 169.5,56.8" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
+    <polyline points="157.5,134 157.5,122 169.5,122" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+    <path d="M 82 134 A 36 36 0 0 0 76.5 114.9" fill="none" stroke="var(--bad)" stroke-width="2"/>
+    <text x="87" y="128" font-size="11" font-weight="700" fill="var(--bad)">32°</text>
+    <text x="100" y="88" text-anchor="end" font-size="11.5" font-weight="800" fill="var(--brand)">H = 14 cm</text>
+    <text x="177" y="99" font-size="12" font-weight="800" fill="var(--good)">x (O)</text>
     <!-- Equation steps -->
     <text x="127" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">sin 32° = x ÷ 14</text>
     <text x="127" y="182" text-anchor="middle" font-size="12" font-weight="800" fill="var(--good)">x = 14 × sin 32° = 7.4 cm</text>
@@ -396,12 +394,12 @@ export const guide: TopicGuide = {
     <rect x="0" y="0" width="254" height="218" rx="10" fill="var(--surface-2)" stroke="var(--bad)" stroke-width="1.8"/>
     <text x="127" y="24" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--bad)">Case 2: Unknown on BOTTOM → Divide</text>
     <!-- Right triangle -->
-    <polygon points="34,132 198,132 198,54" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
-    <polyline points="186,132 186,120 198,120" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-    <path d="M 70 132 A 36 36 0 0 0 66 116" fill="none" stroke="var(--bad)" stroke-width="2"/>
-    <text x="74" y="126" font-size="11" font-weight="700" fill="var(--bad)">35°</text>
-    <text x="102" y="84" font-size="12" font-weight="800" fill="var(--bad)">x (H)</text>
-    <text x="204" y="96" font-size="11.5" font-weight="800" fill="var(--brand)">9 cm (O)</text>
+    <polygon points="34,134 167.7,134 167.7,40.4" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
+    <polyline points="155.7,134 155.7,122 167.7,122" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+    <path d="M 70 134 A 36 36 0 0 0 63.5 113.4" fill="none" stroke="var(--bad)" stroke-width="2"/>
+    <text x="75" y="128" font-size="11" font-weight="700" fill="var(--bad)">35°</text>
+    <text x="92" y="80" text-anchor="end" font-size="12" font-weight="800" fill="var(--bad)">x (H)</text>
+    <text x="175" y="91" font-size="11.5" font-weight="800" fill="var(--brand)">9 cm (O)</text>
     <!-- Equation steps -->
     <text x="127" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">sin 35° = 9 ÷ x</text>
     <text x="127" y="182" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">x = 9 ÷ sin 35° = 15.7 cm</text>
@@ -439,7 +437,7 @@ export const guide: TopicGuide = {
           answer: "(a) {{x = 7.4 cm}}, (b) {{y = 15.7 cm}}",
           yourTurn: {
             question: "In a right-angled triangle with hypotenuse {{12 cm}} and acute angle {{40°}}, find the **adjacent** side to {{1}} decimal place (in cm).",
-            answer: { type: "number", value: 9.2, tolerance: 0.1, display: "9.2 cm" },
+            answer: { type: "number", value: 9.2, tolerance: 0.05, display: "9.2 cm" },
             solution: "We have **H** and want **A** → **cos**: {{cos(40°) = A / 12 => A = 12 * cos(40°) = 9.1925... = 9.2 cm}} (to {{1}} d.p.).",
           },
         },
@@ -456,7 +454,7 @@ export const guide: TopicGuide = {
           answer: "(a) {{a = 13.3 cm}}, (b) {{theta = 39.5°}}",
           yourTurn: {
             question: "*(Extension)* In a right-angled triangle, the side opposite angle {{theta}} is {{6 cm}} and the hypotenuse is {{10 cm}}. Find angle {{theta}} to {{1}} decimal place (in degrees).",
-            answer: { type: "number", value: 36.9, tolerance: 0.1, display: "36.9°" },
+            answer: { type: "number", value: 36.9, tolerance: 0.05, display: "36.9°" },
             solution: "{{sin(theta) = 6 / 10 = 0.6 => theta = sin^(-1)(0.6) = 36.869... = 36.9°}} (to {{1}} d.p.).",
           },
         },
@@ -604,13 +602,13 @@ export const guide: TopicGuide = {
       {
         title: "Land Surveying & Mountain Heights",
         detail:
-          "Mount Everest's height was first measured in 1852 without anyone climbing it — surveyors used precision angle-of-elevation measurements (theodolites) and trigonometry from miles away!",
+          "Mount Everest's height was first worked out in 1852 without anyone climbing it — surveyors used precision angle-of-elevation measurements (theodolites) and trigonometry from miles away!",
         emoji: "🏔️",
       },
       {
         title: "2D/3D Game Hitboxes & Distance Checks",
         detail:
-          "Every game checks whether an enemy is inside blast radius using Pythagoras' coordinate distance formula √((x₂ − x₁)² + (y₂ − y₁)²), and calculates projectile trajectories using cos θ and sin θ.",
+          "Many games check whether an enemy is inside a blast radius using Pythagoras' coordinate distance formula √((x₂ − x₁)² + (y₂ − y₁)²), and work out projectile paths using cos θ and sin θ.",
         emoji: "🎯",
       },
     ],
@@ -683,7 +681,7 @@ export const guide: TopicGuide = {
         note: "Swap and divide when x sits on the bottom.",
       },
       {
-        name: "Finding an Angle (Inverse Trig)",
+        name: "Finding an Angle (Extension: Inverse Trig)",
         formula: "{{theta = sin^(-1)(O / H)}}",
         note: "Likewise cos⁻¹(A/H) and tan⁻¹(O/A) in DEG mode.",
       },

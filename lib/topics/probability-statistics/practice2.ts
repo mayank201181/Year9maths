@@ -37,7 +37,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Thinking {{5 : 20}} is equivalent to {{5/20}}, or failing to check that every probability lies in {{[0, 1]}}.",
+          "Writing the probability {{5/20}} as the ratio {{5 : 20}}, or failing to check that every probability lies in {{[0, 1]}}.",
       },
       {
         id: "probability-statistics-p3-q02",
@@ -83,7 +83,7 @@ export const morePapers: Paper[] = [
           "List every ordered pair whose sum is {{5}} and every ordered pair whose sum is {{6, 7, or 8}}, then simplify over {{16}}.",
         ],
         modelAnswer:
-          "Spinner 1 has 4 equally likely outcomes and Spinner 2 has 4 equally likely outcomes, forming a 4 × 4 = 16 cell sample space grid of ordered pairs. The pairs (1, 4) and (4, 1) are two distinct physical outcomes because Spinner 1 and Spinner 2 land on different numbers in each case. The four pairs summing to 5 are (1, 4), (2, 3), (3, 2), and (4, 1), giving P(sum = 5) = 4/16 = 1/4. The six pairs with sum at least 6 are (2, 4), (3, 3), (3, 4), (4, 2), (4, 3), and (4, 4), giving P(sum >= 6) = 6/16 = 3/8.",
+          "Spinner 1 has 4 equally likely outcomes and Spinner 2 has 4 equally likely outcomes, forming a 4 × 4 = 16 cell sample space grid of ordered pairs. The pairs (1, 4) and (4, 1) are two distinct physical outcomes because Spinner 1 and Spinner 2 land on different numbers in each case. The four pairs summing to 5 are (1, 4), (2, 3), (3, 2), and (4, 1), giving P(sum = 5) = 4/16 = 1/4. The six pairs with sum at least 6 are (2, 4), (3, 3), (3, 4), (4, 2), (4, 3), and (4, 4), giving P(sum ≥ 6) = 6/16 = 3/8.",
         markScheme: [
           {
             point: "Explains the 4 × 4 = 16 ordered pairs in the 2D sample space grid",
@@ -98,7 +98,7 @@ export const morePapers: Paper[] = [
             keywords: ["1/4", "4/16", "0.25"],
           },
           {
-            point: "Finds P(sum >= 6) = 6/16 = 3/8",
+            point: "Finds P(sum ≥ 6) = 6/16 = 3/8",
             keywords: ["3/8", "6/16", "0.375"],
           },
         ],
@@ -153,10 +153,10 @@ export const morePapers: Paper[] = [
           "Check what you must divide {{sum fx = 525}} by — and use cumulative frequencies ({{2, 12, 21, 25}}) to locate the 13th suitcase.",
         ],
         modelAnswer:
-          "For the modal class, Kai wrote the highest frequency (10) instead of the class interval itself; the correct modal class is 10 <= m < 20. For the estimated mean, Kai divided sum fx = 525 by the 4 table rows instead of the total frequency 25 (131.25 kg fails the sanity check because every suitcase is under 40 kg). Using cumulative frequencies 2, 12, 21, 25, the 13th value lies in the median class 20 <= m < 30. Dividing correctly gives estimated mean = 525 / 25 = 21 kg.",
+          "For the modal class, Kai wrote the highest frequency (10) instead of the class interval itself; the correct modal class is 10 ≤ m < 20. For the estimated mean, Kai divided sum fx = 525 by the 4 table rows instead of the total frequency 25 (131.25 kg fails the sanity check because every suitcase is under 40 kg). Using cumulative frequencies 2, 12, 21, 25, the 13th value lies in the median class 20 ≤ m < 30. Dividing correctly gives estimated mean = 525 / 25 = 21 kg.",
         markScheme: [
           {
-            point: "Explains modal class error (wrote frequency instead of interval) and gives 10 <= m < 20",
+            point: "Explains modal class error (wrote frequency instead of interval) and gives 10 ≤ m < 20",
             keywords: ["interval", "not the frequency", "instead of the class"],
           },
           {
@@ -164,7 +164,7 @@ export const morePapers: Paper[] = [
             keywords: ["total frequency", "rows", "instead of 25", "sanity"],
           },
           {
-            point: "Identifies the median class as 20 <= m < 30 via the 13th cumulative position",
+            point: "Identifies the median class as 20 ≤ m < 30 via the 13th cumulative position",
             keywords: ["13th", "13-th", "cumulative"],
           },
           {
@@ -217,7 +217,7 @@ export const morePapers: Paper[] = [
         guideRef: "scatter-diagrams",
         marks: 3,
         question:
-          "A town's monthly library book loans and monthly hot-chocolate sales show strong **positive correlation**. First, list **two** key rules for drawing a valid line of best fit by eye on this scatter diagram. Second, explain why a councillor's claim that 'borrowing library books causes people to buy hot chocolate' is statistically flawed.",
+          "A town's monthly library book loans and monthly hot-chocolate sales show strong **positive correlation**. First, list **two** key rules for drawing a valid line of best fit by eye on a scatter diagram. Second, explain why a councillor's claim that 'borrowing library books causes people to buy hot chocolate' is statistically flawed.",
         hints: [
           "Recall how a line of best fit is drawn (straight ruler line, balance of points, origin rule, outliers).",
           "Remember 'correlation does not imply causation' — what seasonal weather factor increases both variables together?",
@@ -234,7 +234,7 @@ export const morePapers: Paper[] = [
             keywords: ["origin", "0, 0", "outlier", "dot-to-dot", "dot to dot"],
           },
           {
-            point: "Explains correlation does not imply causation and suggests a confounding variable (e.g. cold/winter weather)",
+            point: "Explains that correlation does not imply causation, or that a third factor (e.g. cold winter weather) could drive both",
             keywords: ["causation", "confounding", "third variable", "weather", "cold", "winter"],
           },
         ],
@@ -436,14 +436,14 @@ export const morePapers: Paper[] = [
           "Sum each column (Swim, Gym, Yoga), and remember part (b) uses the **Gym column total** as the denominator!",
         ],
         modelAnswer:
-          "There are 120 - 65 = 55 men. For women, Gym = 65 - 28 - 17 = 20; for men, Swim = 55 - 22 - 13 = 20. Column totals are Swim = 28 + 20 = 48, Gym = 20 + 22 = 42, and Yoga = 17 + 13 = 30 (check: 48 + 42 + 30 = 120). (a) From all 120 members, P(Swim) = 48/120 = 2/5 (or 0.4). (b) From the 42 members who choose Gym, P(Woman | Gym) = 20/42 = 10/21.",
+          "There are 120 - 65 = 55 men. For women, Gym = 65 - 28 - 17 = 20; for men, Swim = 55 - 22 - 13 = 20. Column totals are Swim = 28 + 20 = 48, Gym = 20 + 22 = 42, and Yoga = 17 + 13 = 30 (check: 48 + 42 + 30 = 120). (a) From all 120 members, P(Swim) = 48/120 = 2/5 (or 0.4). (b) From the 42 members who choose Gym, P(Woman given Gym) = 20/42 = 10/21.",
         markScheme: [
           {
             point: "Finds Men total = 55, Women Gym = 20, and Men Swim = 20",
             keywords: ["55", "20"],
           },
           {
-            point: "Computes column totals: Swim = 48, Gym = 42, Yoga = 30",
+            point: "Computes the column totals needed: Swim = 48 and Gym = 42 (Yoga = 30)",
             keywords: ["48", "42", "30"],
           },
           {
@@ -478,7 +478,7 @@ export const morePapers: Paper[] = [
             keywords: ["4x + 24", "4x+24", "4x = 48", "4x=48"],
           },
           {
-            point: "Solves accurately to get x = 12 and Science only = 28",
+            point: "Solves accurately to get x = 12 (so Science only = 28)",
             keywords: ["28", "x = 12", "x=12"],
           },
           {
@@ -506,10 +506,10 @@ export const morePapers: Paper[] = [
           "Find EVERY class midpoint from {{(\"lower\" + \"upper\") / 2}} separately because the widths are {{4, 6, 10, 20}}.",
         ],
         modelAnswer:
-          "The cumulative frequencies are 10, 20, 40, and 50; for 50 visitors the 25th and 26th values lie between 20 and 40, so the median class is 10 <= t < 20. Computing each midpoint individually gives 2, 7, 15, and 30. Then sum fx = 10(2) + 10(7) + 20(15) + 10(30) = 20 + 70 + 300 + 300 = 690, and dividing by total frequency 50 gives estimated mean = 690 / 50 = 13.8 minutes. Assuming evenly spaced midpoints fails because the class widths are different (4, 6, 10, and 20 minutes), so each midpoint must be calculated separately from its own boundaries.",
+          "The cumulative frequencies are 10, 20, 40, and 50; for 50 visitors the running total goes from 20 to 40 in the third class, so the 25th and 26th values are both there and the median class is 10 ≤ t < 20. Computing each midpoint individually gives 2, 7, 15, and 30. Then sum fx = 10(2) + 10(7) + 20(15) + 10(30) = 20 + 70 + 300 + 300 = 690, and dividing by total frequency 50 gives estimated mean = 690 / 50 = 13.8 minutes. Assuming evenly spaced midpoints fails because the class widths are different (4, 6, 10, and 20 minutes), so each midpoint must be calculated separately from its own boundaries.",
         markScheme: [
           {
-            point: "Identifies the median class as 10 <= t < 20 via cumulative frequencies (25th/25.5th value)",
+            point: "Identifies the median class as 10 ≤ t < 20 via cumulative frequencies (25th/25.5th value)",
             keywords: ["25th", "25.5", "cumulative", "10 <= t < 20", "10 ≤ t < 20"],
           },
           {
@@ -541,7 +541,7 @@ export const morePapers: Paper[] = [
           "Set {{(\"sum\" fx) / (\"sum\" f) = 3.9}}, cross-multiply, solve for {{k}}, and compare {{k}} with the other frequencies to find the modal class.",
         ],
         modelAnswer:
-          "Using midpoints 2.5, 3.5, 4.5, and 5.5, we have sum fx = 5(2.5) + 9(3.5) + 4.5k + 4(5.5) = 12.5 + 31.5 + 4.5k + 22 = 66 + 4.5k, and sum f = 5 + 9 + k + 4 = 18 + k. Setting (66 + 4.5k) / (18 + k) = 3.9 and cross-multiplying gives 66 + 4.5k = 3.9(18 + k) = 70.2 + 3.9k. Rearranging gives 0.6k = 4.2, so k = 7. Since the frequencies are now 5, 9, 7, and 4, the highest frequency is 9, so the modal class is 3 <= d < 4.",
+          "Using midpoints 2.5, 3.5, 4.5, and 5.5, we have sum fx = 5(2.5) + 9(3.5) + 4.5k + 4(5.5) = 12.5 + 31.5 + 4.5k + 22 = 66 + 4.5k, and sum f = 5 + 9 + k + 4 = 18 + k. Setting (66 + 4.5k) / (18 + k) = 3.9 and cross-multiplying gives 66 + 4.5k = 3.9(18 + k) = 70.2 + 3.9k. Rearranging gives 0.6k = 4.2, so k = 7. Since the frequencies are now 5, 9, 7, and 4, the highest frequency is 9, so the modal class is 3 ≤ d < 4.",
         markScheme: [
           {
             point: "Expresses sum fx = 66 + 4.5k and sum f = 18 + k using midpoints 2.5, 3.5, 4.5, 5.5",
@@ -556,7 +556,7 @@ export const morePapers: Paper[] = [
             keywords: ["k = 7", "k=7", "7"],
           },
           {
-            point: "States the modal class is 3 <= d < 4 because frequency 9 is highest",
+            point: "States the modal class is 3 ≤ d < 4 because frequency 9 is highest",
             keywords: ["3 <= d < 4", "3 ≤ d < 4"],
           },
         ],
@@ -570,17 +570,17 @@ export const morePapers: Paper[] = [
         guideRef: "scatter-diagrams",
         marks: 4,
         question:
-          "An engineer tests how ambient temperature {{x}} (from {{5°C}} to {{40°C}}) affects an electric scooter's battery range {{y}} (in km). The line of best fit passes through {{(10, 62)}} and {{(30, 46)}}. (a) Describe the type of correlation in context, (b) find the equation of the line of best fit, (c) estimate the ambient temperature when the battery range is {{50 km}}, and (d) state with a reason whether this estimate is reliable.",
+          "An engineer tests how the luggage load {{x}} (from {{5}} kg to {{40}} kg) affects an electric scooter's battery range {{y}} (in km). The line of best fit passes through {{(10, 62)}} and {{(30, 46)}}. (a) Describe the type of correlation in context, (b) find the equation of the line of best fit, (c) estimate the luggage load when the battery range is {{50 km}}, and (d) state with a reason whether this estimate is reliable.",
         hints: [
-          "State BOTH the correlation type and what happens to battery range as temperature rises.",
+          "State BOTH the correlation type and what happens to battery range as the load increases.",
           "Find {{m = (46 - 62) / (30 - 10)}} and {{c}}, then substitute {{y = 50}} and solve for {{x}}.",
-          "Compare your estimated temperature with the tested range {{5°C}} to {{40°C}}.",
+          "Compare your estimated load with the tested range {{5}} kg to {{40}} kg.",
         ],
         modelAnswer:
-          "(a) There is negative correlation: as ambient temperature increases, the scooter's battery range tends to decrease. (b) Gradient m = (46 - 62) / (30 - 10) = -16 / 20 = -0.8. Substituting (10, 62) into y = -0.8x + c gives 62 = -8 + c, so c = 70 and y = -0.8x + 70. (c) Setting 50 = -0.8x + 70 gives 0.8x = 20, so x = 25°C. (d) This estimate is reliable because 25°C lies inside the tested range of 5°C to 40°C, making it interpolation.",
+          "(a) There is negative correlation: as the luggage load increases, the scooter's battery range tends to decrease. (b) Gradient m = (46 - 62) / (30 - 10) = -16 / 20 = -0.8. Substituting (10, 62) into y = -0.8x + c gives 62 = -8 + c, so c = 70 and y = -0.8x + 70. (c) Setting 50 = -0.8x + 70 gives 0.8x = 20, so x = 25 kg. (d) This estimate is reliable because 25 kg lies inside the tested range of 5 kg to 40 kg, making it interpolation.",
         markScheme: [
           {
-            point: "States negative correlation in context (as temperature increases, battery range decreases)",
+            point: "States negative correlation in context (as the load increases, battery range decreases)",
             keywords: ["negative", "decreases", "drops", "falls"],
           },
           {
@@ -588,11 +588,11 @@ export const morePapers: Paper[] = [
             keywords: ["-0.8", "70", "-0.8x + 70"],
           },
           {
-            point: "Solves 50 = -0.8x + 70 to obtain 25°C",
+            point: "Solves 50 = -0.8x + 70 to obtain 25 kg",
             keywords: ["25"],
           },
           {
-            point: "Judges the estimate reliable because 25°C is interpolation inside 5°C to 40°C",
+            point: "Judges the estimate reliable because 25 kg is interpolation inside 5 kg to 40 kg",
             keywords: ["interpolat", "inside", "within", "reliable"],
           },
         ],
@@ -647,7 +647,7 @@ export const morePapers: Paper[] = [
           "For (c), locate the median position ({{0.50 * 160 = 80}}), find what fraction of the way {{80}} sits from CF {{56}} to CF {{120}}, and multiply by class width {{20}}.",
         ],
         modelAnswer:
-          "(a) The number of cyclists taking between 80 and 100 minutes is 120 - 56 = 64. (b) Cyclists taking more than 100 minutes = 160 - 120 = 40, which as a percentage is (40 / 160) × 100% = 25%. (c) The median lies at cumulative frequency 0.50 × 160 = 80. Across the 64 cyclists in 80 <= t < 100, position 80 is (80 - 56) / (120 - 56) = 24/64 = 3/8 (or 0.375) of the way through the 20-minute interval. Adding (3/8) × 20 = 7.5 to 80 gives an estimated median of 87.5 minutes.",
+          "(a) The number of cyclists taking between 80 and 100 minutes is 120 - 56 = 64. (b) Cyclists taking more than 100 minutes = 160 - 120 = 40, which as a percentage is (40 / 160) × 100% = 25%. (c) The median lies at cumulative frequency 0.50 × 160 = 80. Across the 64 cyclists in 80 ≤ t < 100, position 80 is (80 - 56) / (120 - 56) = 24/64 = 3/8 (or 0.375) of the way through the 20-minute interval. Adding (3/8) × 20 = 7.5 to 80 gives an estimated median of 87.5 minutes.",
         markScheme: [
           {
             point: "Calculates 120 - 56 = 64 cyclists between 80 and 100 minutes",

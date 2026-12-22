@@ -53,9 +53,10 @@ export const drills: Drill[] = [
         const step = a.den % 2 === 0 ? a.den / 2 : a.den;
         const mult = rng.int(1, tier === 1 ? 6 : 5);
         const r = step * mult;
-        const coeff = (a.num * 2 * r) / a.den;
+        const k = (a.num * 2 * r) / a.den;
+        const coeff = k === 1 ? "" : k; // write pi, not 1pi
         return {
-          prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **arc length** in terms of {{pi}} (e.g. \`6pi\`).`,
+          prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **arc length** in terms of {{pi}} (e.g. \`7pi\`).`,
           answer: { type: "expression", expr: `${coeff}pi`, display: `{{${coeff}pi}} cm` },
           hint: `Simplify {{${a.theta}/360 = ${a.num}/${a.den}}}, then multiply by {{2pi r}}.`,
           solution: [
@@ -69,10 +70,11 @@ export const drills: Drill[] = [
         const step = a.den % 2 === 0 ? a.den / 2 : a.den;
         const mult = rng.int(1, 5);
         const r = step * mult;
-        const coeff = (a.num * 2 * r) / a.den;
+        const k = (a.num * 2 * r) / a.den;
+        const coeff = k === 1 ? "" : k; // write pi, not 1pi
         const straight = 2 * r;
         return {
-          prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **total perimeter** in terms of {{pi}} (e.g. \`4pi + 12\`).`,
+          prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **total perimeter** in terms of {{pi}} (e.g. \`7pi + 5\`).`,
           answer: {
             type: "expression",
             expr: `${coeff}pi+${straight}`,
@@ -110,9 +112,10 @@ export const drills: Drill[] = [
       const baseStep = stepMap[a.den] ?? a.den;
       const mult = rng.int(1, tier === 1 ? 6 : 4);
       const r = baseStep * mult;
-      const coeff = (a.num * r * r) / a.den;
+      const k = (a.num * r * r) / a.den;
+      const coeff = k === 1 ? "" : k; // write pi, not 1pi
       return {
-        prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **area** in terms of {{pi}} (e.g. \`12pi\`).`,
+        prompt: `A sector of a circle has radius {{${r} cm}} and central angle {{${a.theta}°}}. Find its exact **area** in terms of {{pi}} (e.g. \`7pi\`).`,
         answer: { type: "expression", expr: `${coeff}pi`, display: `{{${coeff}pi}} cm²` },
         hint: `Simplify {{${a.theta}/360 = ${a.num}/${a.den}}}, then multiply by {{pi r^2}}.`,
         solution: [
@@ -176,7 +179,7 @@ export const drills: Drill[] = [
           const h = rng.int(3, 14);
           const coeff = r * r * h;
           return {
-            prompt: `A cylinder has base radius {{${r} cm}} and height {{${h} cm}}. Find its exact **volume** in terms of {{pi}} (e.g. \`90pi\`).`,
+            prompt: `A cylinder has base radius {{${r} cm}} and height {{${h} cm}}. Find its exact **volume** in terms of {{pi}} (e.g. \`7pi\`).`,
             answer: { type: "expression", expr: `${coeff}pi`, display: `{{${coeff}pi}} cm³` },
             hint: `Use {{V = pi r^2 h}} with {{r = ${r}}} and {{h = ${h}}}.`,
             solution: [`{{V = pi * ${r}^2 * ${h} = ${coeff}pi cm^3}}.`],
@@ -187,7 +190,7 @@ export const drills: Drill[] = [
           const h = rng.int(1, 6) * 3; // divisible by 3 for clean integer pi
           const coeff = (r * r * h) / 3;
           return {
-            prompt: `A cone has base radius {{${r} cm}} and perpendicular height {{${h} cm}}. Find its exact **volume** in terms of {{pi}} (e.g. \`48pi\`).`,
+            prompt: `A cone has base radius {{${r} cm}} and perpendicular height {{${h} cm}}. Find its exact **volume** in terms of {{pi}} (e.g. \`7pi\`).`,
             answer: { type: "expression", expr: `${coeff}pi`, display: `{{${coeff}pi}} cm³` },
             traps: [
               {
@@ -260,7 +263,7 @@ export const drills: Drill[] = [
       const h = rng.int(3, 14);
       const sa = 2 * r * r + 2 * r * h;
       return {
-        prompt: `A **closed** cylinder has radius {{${r} cm}} and height {{${h} cm}}. Find its exact **total surface area** in terms of {{pi}} (e.g. \`112pi\`).`,
+        prompt: `A **closed** cylinder has radius {{${r} cm}} and height {{${h} cm}}. Find its exact **total surface area** in terms of {{pi}} (e.g. \`7pi\`).`,
         answer: { type: "expression", expr: `${sa}pi`, display: `{{${sa}pi}} cm²` },
         traps: [
           {
@@ -338,7 +341,7 @@ export const drills: Drill[] = [
           prompt: `Convert {{${val} cm^3}} into **litres**.`,
           answer: { type: "number", value: ans, display: `${fmt(ans)} litres` },
           hint: "Divide by {{1,000}} because {{1 \"litre\" = 1,000 cm^3}}.",
-          solution: [`{{${val} / 1,000 = ${fmt(ans)} "litres"}}.`],
+          solution: [`{{${val} ÷ 1,000 = ${fmt(ans)} "litres"}}.`],
         };
       }
 
@@ -357,7 +360,7 @@ export const drills: Drill[] = [
               },
             ],
             hint: "{{1 m^2 = 10,000 cm^2}}, so divide by {{10,000}}.",
-            solution: [`{{${val} / 10,000 = ${fmt(ans)} m^2}}.`],
+            solution: [`{{${val} ÷ 10,000 = ${fmt(ans)} m^2}}.`],
           };
         }
         if (kind === "mm2-cm2") {
@@ -405,7 +408,7 @@ export const drills: Drill[] = [
           prompt: `Convert {{${val} cm^3}} into {{m^3}}.`,
           answer: { type: "number", value: ans, display: `${fmt(ans)} m³` },
           hint: "Divide by {{100^3 = 1,000,000}}.",
-          solution: [`{{${val} / 1,000,000 = ${fmt(ans)} m^3}}.`],
+          solution: [`{{${val} ÷ 1,000,000 = ${fmt(ans)} m^3}}.`],
         };
       }
       if (kind === "mm3-cm3") {
@@ -415,7 +418,7 @@ export const drills: Drill[] = [
           prompt: `Convert {{${val} mm^3}} into {{cm^3}}.`,
           answer: { type: "number", value: ans, display: `${fmt(ans)} cm³` },
           hint: "{{1 cm^3 = 10^3 = 1,000 mm^3}}, so divide by {{1,000}}.",
-          solution: [`{{${val} / 1,000 = ${fmt(ans)} cm^3}}.`],
+          solution: [`{{${val} ÷ 1,000 = ${fmt(ans)} cm^3}}.`],
         };
       }
       const val = clean(rng.int(5, 180) / 1000);
@@ -495,10 +498,10 @@ export const drills: Drill[] = [
         const half = unit / 2;
         const ans = askUpper ? val + half : val - half;
         return {
-          prompt: `A crowd size {{N}} is rounded to {{${val}}} correct to **1 significant figure**. Find the **${askUpper ? "upper" : "lower"} bound** of {{N}}.`,
-          answer: { type: "number", value: ans, display: `${ans}` },
+          prompt: `A distance {{d}} is given as {{${val} m}} correct to **1 significant figure**. Find the **${askUpper ? "upper" : "lower"} bound** of {{d}} in metres.`,
+          answer: { type: "number", value: ans, display: `${ans} m` },
           hint: `1 s.f. here means nearest {{${unit}}}, so half-unit is {{${half}}}.`,
-          solution: [`{{${val} ${askUpper ? "+" : "-"} ${half} = ${ans}}}.`],
+          solution: [`{{${val} ${askUpper ? "+" : "-"} ${half} = ${ans} m}}.`],
         };
       }
 

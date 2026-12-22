@@ -11,7 +11,8 @@ function bearingSpec(deg: number): { answer: AnswerSpec; traps?: Trap[] } {
   const s3 = String(norm).padStart(3, "0");
   const answer: AnswerSpec = {
     type: "text",
-    accept: [s3, `${s3}°`, `${s3} degrees`],
+    // Due North may be given as 000° or 360°.
+    accept: (norm === 0 ? [s3, "360"] : [s3]).flatMap((s) => [s, `${s}°`, `${s} degrees`]),
     display: `${s3}°`,
   };
   if (norm < 100) {
@@ -27,6 +28,11 @@ function bearingSpec(deg: number): { answer: AnswerSpec; traps?: Trap[] } {
     };
   }
   return { answer };
+}
+
+/** "3x + 20", "x - 5", "4x": never "4x + 0" or "1x". */
+function linear(k: number, b: number): string {
+  return `${k === 1 ? "" : k}x${b === 0 ? "" : b > 0 ? ` + ${b}` : ` - ${-b}`}`;
 }
 
 const REG_SIDES = [3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72] as const;
@@ -79,15 +85,15 @@ export const drills: Drill[] = [
           const b1 = clampedA1 - k1 * x;
           const a2 = 180 - clampedA1;
           const b2 = a2 - k2 * x;
-          const e1 = `${k1 === 1 ? "" : k1}x ${b1 >= 0 ? `+ ${b1}` : `- ${Math.abs(b1)}`}`;
-          const e2 = `${k2 === 1 ? "" : k2}x ${b2 >= 0 ? `+ ${b2}` : `- ${Math.abs(b2)}`}`;
+          const e1 = linear(k1, b1);
+          const e2 = linear(k2, b2);
           return {
             prompt: `Two **co-interior** angles between parallel lines measure {{(${e1})°}} and {{(${e2})°}}. Find the value of {{x}}.`,
             answer: { type: "number", value: x, display: String(x) },
             hint: "Add both expressions and set the total equal to {{180°}}.",
             solution: [
               `Co-interior angles sum to {{180°}}: {{(${e1}) + (${e2}) = 180}}.`,
-              `Collect like terms: {{${kSum}x ${b1 + b2 >= 0 ? `+ ${b1 + b2}` : `- ${Math.abs(b1 + b2)}`} = 180}} → {{${kSum}x = ${180 - (b1 + b2)}}} → {{x = ${x}}}.`,
+              `Collect like terms: {{${linear(kSum, b1 + b2)} = 180}}${b1 + b2 === 0 ? "" : ` → {{${kSum}x = ${180 - (b1 + b2)}}}`} → {{x = ${x}}}.`,
             ],
           };
         }
@@ -99,8 +105,8 @@ export const drills: Drill[] = [
         const angle = rng.int(40, 140);
         const b1 = angle - k1 * x;
         const b2 = angle - k2 * x;
-        const e1 = `${k1}x ${b1 >= 0 ? `+ ${b1}` : `- ${Math.abs(b1)}`}`;
-        const e2 = `${k2}x ${b2 >= 0 ? `+ ${b2}` : `- ${Math.abs(b2)}`}`;
+        const e1 = linear(k1, b1);
+        const e2 = linear(k2, b2);
         const kind = rng.bool() ? "alternate" : "corresponding";
         return {
           prompt: `Two **${kind}** angles on parallel lines measure {{(${e1})°}} and {{(${e2})°}}. Find the value of {{x}}.`,
@@ -108,7 +114,7 @@ export const drills: Drill[] = [
           hint: `${kind === "alternate" ? "Alternate" : "Corresponding"} angles on parallel lines are equal.`,
           solution: [
             `Equate both expressions: {{${e1} = ${e2}}}.`,
-            `Solve for {{x}}: {{${dk}x = ${b2 - b1}}} → {{x = ${x}}}.`,
+            `Solve for {{x}}: ${dk === 1 ? "" : `{{${dk}x = ${b2 - b1}}} → `}{{x = ${x}}}.`,
           ],
         };
       }
@@ -145,7 +151,7 @@ export const drills: Drill[] = [
           const n = rng.int(4, 24);
           const sum = (n - 2) * 180;
           return {
-            prompt: `Calculate the sum of the **interior angles** of a {{${n}}}-sided polygon (in degrees).`,
+            prompt: `Calculate the sum of the **interior angles** of ${n === 8 || n === 11 || n === 18 ? "an" : "a"} {{${n}}}-sided polygon (in degrees).`,
             answer: { type: "number", value: sum, display: `${sum}°` },
             hint: "Use {{(n - 2) * 180°}}.",
             traps: [

@@ -156,7 +156,7 @@ export const practice: TopicPractice = {
         },
       ],
       hints: ["{{1 \"litre\" = 1,000 cm^3}}, so divide by {{1,000}}."],
-      solution: ["{{7,500 / 1,000 = 7.5 \"litres\"}}."],
+      solution: ["{{7,500 ÷ 1,000 = 7.5 \"litres\"}}."],
     },
     {
       id: "surface-area-volume-quiz-q09",
@@ -499,7 +499,7 @@ export const practice: TopicPractice = {
             "{{1 m^2 = 10,000 cm^2}}.",
             "Divide {{85,000}} by {{10,000}}.",
           ],
-          solution: ["{{85,000 / 10,000 = 8.5 m^2}}."],
+          solution: ["{{85,000 ÷ 10,000 = 8.5 m^2}}."],
         },
         {
           id: "surface-area-volume-p1-q13",
@@ -572,7 +572,7 @@ export const practice: TopicPractice = {
             "Correct to 2 decimal places means the rounding unit is 0.01 m, so half of the rounding unit is 0.005 m. Subtracting and adding 0.005 gives lower bound 2.395 m and upper bound 2.405 m. The error interval is 2.395 <= d < 2.405.",
           markScheme: [
             {
-              point: "Identifies rounding unit 0.01 m and half-unit 0.005 m",
+              point: "States the rounding unit 0.01 m",
               keywords: ["0.01", "0.005"],
             },
             {
@@ -837,7 +837,7 @@ export const practice: TopicPractice = {
             "{{1 cm = 10 mm}}, so {{1 cm^3 = 10^3 = 1,000 mm^3}}.",
             "Divide {{5,400}} by {{1,000}}.",
           ],
-          solution: ["{{5,400 / 1,000 = 5.4 cm^3}}."],
+          solution: ["{{5,400 ÷ 1,000 = 5.4 cm^3}}."],
         },
         {
           id: "surface-area-volume-p2-q11",
@@ -1096,7 +1096,7 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "expression", expr: "72pi" },
-          feedback: "Halving a cone's height cuts its volume to {{(1/2)^3 = 1/8}} (not {{1/2}}!), so the frustum keeps {{7/8}} of the original volume.",
+          feedback: "The small cone has half the radius **and** half the height, so its volume is {{(1/2)^3 = 1/8}} of the big cone's (not {{1/2}}!), and the frustum keeps {{7/8}} of the original volume.",
         },
       ],
       hints: [

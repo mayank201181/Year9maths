@@ -205,7 +205,7 @@ export function ProgressView({ summaries }: { summaries: TopicSummary[] }) {
             🎓 Year 9 Maths Certificate
           </h2>
           <p className="mt-1 flex-1 text-sm text-ink-2">
-            A printable certificate showing your mastery across Paper 1 and Paper 2. Each topic also earns its own certificate once you reach {CERT_PCT}% mastery.
+            A printable certificate showing your mastery across the Year 9 Maths topics. Each topic also earns its own certificate once you reach {CERT_PCT}% mastery.
           </p>
           <div className="mt-3">
             <Link href="/certificate/year9" className="btn btn-secondary">
