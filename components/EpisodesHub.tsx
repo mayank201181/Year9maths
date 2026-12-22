@@ -42,7 +42,7 @@ export function EpisodesHub() {
           </div>
           <h1 className="mt-2 text-2xl font-black sm:text-3xl">Totally Raotional: Year 9 Maths</h1>
           <p className="text-sm text-ink-2">
-            One chaotic family, one sarcastic CPU mentor, every Year 9 Maths Mathematics topic — with Examiner Mark-Scheme Trap roasts and 3 pause challenges per episode.
+            One chaotic family, one sarcastic robot mentor, every Year 9 Maths topic — with Examiner Mark-Scheme Trap roasts and 3 pause challenges per episode.
           </p>
         </div>
         <label className="flex cursor-pointer items-center gap-2 text-sm font-bold">
