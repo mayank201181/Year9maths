@@ -110,7 +110,7 @@ scene('expand', S => {
 
   // 6. Sanity check at x = 1
   const cChk = ym9Card(d.fg,
-    '**SANITY CHECK WITH  x = 1:**\n•  Original:  (3(1) − 2)(2(1) − 5)  =  1 × (−3)  =  **−3**\n•  Expanded:  6(1)² − 19(1) + 10  =  6 − 19 + 10  =  **−3**\nBoth match → expansion is **VERIFIED**!',
+    '**SANITY CHECK WITH  x = 1:**\n•  Original:  (3(1) − 2)(2(1) − 5)  =  1 × (−3)  =  **−3**\n•  Expanded:  6(1)² − 19(1) + 10  =  6 − 19 + 10  =  **−3**\nBoth match → **no slip spotted** (not a proof)',
     { w: 690, size: 26, stroke: YM9.good, icon: 'tick', tab: 'SANITY CHECK', tabCol: '#0F766E', boldFill: '#56D69B' });
 
   // 7. Special Pattern 1: Perfect Square

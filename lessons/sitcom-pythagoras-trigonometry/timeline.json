@@ -237,7 +237,7 @@
    "short": "SOH CAH TOA",
    "card": true,
    "start": 362.339,
-   "end": 478.092,
+   "end": 478.028,
    "lines": [
     {
      "id": "disc",
@@ -284,8 +284,8 @@
     {
      "id": "world",
      "start": 461.107,
-     "end": 477.192,
-     "cap": "**Mr Goh:** Real-world trig: architects cut roof rafters with **tan θ**, airliners fly a **3°** glide slope with **sin 3°** and **tan 3°**, and Mount Everest was measured in **1852** with **theodolites** without climbing it!",
+     "end": 477.128,
+     "cap": "**Mr Goh:** Real-world trig: architects cut roof rafters with **tan θ**, airliners fly a **3°** glide slope with **sin 3°** and **tan 3°**, and Mount Everest's height was worked out in **1852** from **theodolite** angles, without climbing it!",
      "who": "mr_goh"
     }
    ]
@@ -295,62 +295,62 @@
    "title": "Missing lengths & inverse trig",
    "short": "Using trig",
    "card": true,
-   "start": 478.092,
-   "end": 607.372,
+   "start": 478.028,
+   "end": 607.308,
    "lines": [
     {
      "id": "deg",
-     "start": 479.892,
-     "end": 490.153,
+     "start": 479.828,
+     "end": 490.089,
      "cap": "**Mr Goh:** First check **D** or **DEG** (Degrees) on your calculator screen — NEVER **RAD** or **GRAD**! And always close the bracket around the angle!",
      "who": "mr_goh"
     },
     {
      "id": "disc",
-     "start": 490.453,
-     "end": 508.16,
+     "start": 490.389,
+     "end": 508.096,
      "cap": "**Trig:** Using **sin 30° = 0.5**: **sin 30° = x / 10** → **x = 10 × 0.5 = 5**; **sin 30° = 10 / y** → **y = 10 ÷ 0.5 = 20**! **High → Multiply · Low → Divide (Swap & Go!)**",
      "who": "trig"
     },
     {
      "id": "topex",
-     "start": 508.46,
-     "end": 527.297,
+     "start": 508.396,
+     "end": 527.233,
      "cap": "**Zoe:** Hypotenuse **14 cm**, angle **32°**, find opposite **x**: **sin 32° = x / 14**. **x** is high on top → multiply: **x = 14 × sin(32°) = 7.4 cm** (1 d.p.). Check: **7.4 < 14 ✓**!",
      "who": "zoe"
     },
     {
      "id": "botex",
-     "start": 527.597,
-     "end": 545.901,
+     "start": 527.533,
+     "end": 545.837,
      "cap": "**Slope:** Opposite **9 cm**, **35°**, find hypotenuse **y**: **sin 35° = 9 / y** → **y · sin 35° = 9** → **y = 9 ÷ sin(35°) = 15.7 cm**! Zoe's **5.2 cm** fails instantly — a hypotenuse must beat **9**!",
      "who": "slope"
     },
     {
      "id": "tanex",
-     "start": 546.201,
-     "end": 561.561,
+     "start": 546.137,
+     "end": 561.497,
      "cap": "**Quad:** Opposite to **31°** is **8 cm**, find adjacent **a** to **1** d.p. **O** and **A** pick **tan**: **tan 31° = 8 / a**. Swap and divide: **a = 8 ÷ tan(31°) = 13.3 cm**!",
      "who": "quad"
     },
     {
      "id": "ans",
-     "start": 561.861,
-     "end": 574.384,
+     "start": 561.797,
+     "end": 574.32,
      "cap": "**Mr Goh:** Joined right triangles? Store the unrounded shared side with **ANS** — rounding **sin 35°** to **0.57** mid-way wrecks the final decimal digit!",
      "who": "mr_goh"
     },
     {
      "id": "invex",
-     "start": 574.684,
-     "end": 589.959,
+     "start": 574.62,
+     "end": 589.895,
      "cap": "**Trig:** **Extension** — finding a missing **angle θ** from two sides! If **O = 7** and **H = 11 cm**, write **sin θ = 7 / 11**, then press **SHIFT + sin**: **θ = sin⁻¹(7 / 11) = 39.5°** (1 d.p.)!",
      "who": "trig"
     },
     {
      "id": "invcaut",
-     "start": 590.259,
-     "end": 606.472,
+     "start": 590.195,
+     "end": 606.408,
      "cap": "**Mr Goh:** Caution: **sin⁻¹** means **inverse sine** (**sin⁻¹(0.5) = 30°**), NEVER **1 ÷ sin**! And write **θ = 39.5°** — NEVER **sin θ = 39.5°**!",
      "who": "mr_goh"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 607.372,
-   "end": 683.809,
+   "start": 607.308,
+   "end": 683.745,
    "lines": [
     {
      "id": "intro",
-     "start": 609.172,
-     "end": 615.572,
+     "start": 609.108,
+     "end": 615.508,
      "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 Pythagoras and trig exam traps!",
      "who": "mr_goh"
     },
     {
      "id": "hooks",
-     "start": 615.872,
-     "end": 623.787,
+     "start": 615.808,
+     "end": 623.723,
      "cap": "**Zoe:** **Hypotenuse is Huge → Add · Shorter Side → Subtract**! **SOH · CAH · TOA**! And **High → Multiply · Low → Divide (Swap & Go!)**",
      "who": "zoe"
     },
     {
      "id": "t1",
-     "start": 624.087,
-     "end": 633.303,
+     "start": 624.023,
+     "end": 633.239,
      "cap": "**Slope:** Trap 1: leaving your calculator in **RAD** instead of **DEG**! Spot **D** or **DEG** before every single trig calculation!",
      "who": "slope"
     },
     {
      "id": "t2",
-     "start": 633.603,
-     "end": 642.2,
+     "start": 633.539,
+     "end": 642.136,
      "cap": "**Trig:** Trap 2: calling the bottom side 'Adjacent' on a tilted triangle! Label **H** opposite **90°** first, **O** across from **θ** second, **A** last!",
      "who": "trig"
     },
     {
      "id": "t3",
-     "start": 642.5,
-     "end": 653.487,
+     "start": 642.436,
+     "end": 653.423,
      "cap": "**Quad:** Trap 3: stopping at **c² = 169** without rooting (**c = 13**), writing **√(3² + 4²) = 7**, or adding squares on a shorter leg!",
      "who": "quad"
     },
     {
      "id": "t4",
-     "start": 653.787,
-     "end": 661.829,
+     "start": 653.723,
+     "end": 661.765,
      "cap": "**Zoe:** Trap 4: forgetting to **halve the base** of an isosceles triangle or halve a rhombus's diagonals before applying Pythagoras!",
      "who": "zoe"
     },
     {
      "id": "t5",
-     "start": 662.129,
-     "end": 670.023,
+     "start": 662.065,
+     "end": 669.959,
      "cap": "**Slope:** Trap 5: multiplying when **x** is on the **bottom** (**sin 35° = 9 / x** → divide!) — or rounding early instead of using **ANS**!",
      "who": "slope"
     },
     {
      "id": "t6",
-     "start": 670.323,
-     "end": 682.909,
+     "start": 670.259,
+     "end": 682.845,
      "cap": "**Mr Goh:** Trap 6: treating **sin⁻¹** as **1 ÷ sin**, or writing **sin θ = 39.5°** instead of **θ = 39.5°** after inverse sine!",
      "who": "mr_goh"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 683.809,
-   "end": 814.987,
+   "start": 683.745,
+   "end": 814.923,
    "lines": [
     {
      "id": "intro",
-     "start": 685.609,
-     "end": 690.729,
+     "start": 685.545,
+     "end": 690.665,
      "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "zoe"
     },
     {
      "id": "q1",
-     "start": 691.029,
-     "end": 701.931,
+     "start": 690.965,
+     "end": 701.867,
      "cap": "**Trig:** Question 1: Triangle **XYZ** has **∠Y = 90°**, **XY = 8**, **YZ = 15**, **XZ = 17 cm**. Relative to **∠X**, how long is the **opposite** side?",
      "who": "trig"
     },
     {
      "id": "a1",
-     "start": 706.231,
-     "end": 711.735,
+     "start": 706.167,
+     "end": 711.671,
      "cap": "**Trig:** **15 cm**! Stand at **X** and look straight across to side **YZ = 15 cm**.",
      "who": "trig"
     },
     {
      "id": "q2",
-     "start": 712.035,
-     "end": 720.205,
+     "start": 711.971,
+     "end": 720.141,
      "cap": "**Quad:** Question 2: A right triangle has hypotenuse **15 cm** and shorter leg **9 cm**. Find the other shorter leg.",
      "who": "quad"
     },
     {
      "id": "a2",
-     "start": 724.505,
-     "end": 733.316,
+     "start": 724.441,
+     "end": 733.252,
      "cap": "**Quad:** **12 cm**! Subtract squares: **15² − 9² = 225 − 81 = 144**, and **√144 = 12 cm**!",
      "who": "quad"
     },
     {
      "id": "q3",
-     "start": 733.616,
-     "end": 742.427,
+     "start": 733.552,
+     "end": 742.363,
      "cap": "**Slope:** Question 3: A right triangle has sides **6, 8, 10 cm**, with **θ** opposite **6 cm**. Write **cos θ** in simplest form.",
      "who": "slope"
     },
     {
      "id": "a3",
-     "start": 746.727,
-     "end": 753.361,
+     "start": 746.663,
+     "end": 753.297,
      "cap": "**Slope:** **4/5**! **H = 10**, **O = 6**, so **A = 8**. **cos θ = A / H = 8 / 10 = 4/5**!",
      "who": "slope"
     },
     {
      "id": "q4",
-     "start": 753.661,
-     "end": 762.067,
+     "start": 753.597,
+     "end": 762.003,
      "cap": "**Mr Goh:** Question 4: Given **sin 30° = 0.5**, solve **sin 30° = 10 / y** for hypotenuse **y**.",
      "who": "mr_goh"
     },
     {
      "id": "a4",
-     "start": 766.367,
-     "end": 774.772,
+     "start": 766.303,
+     "end": 774.708,
      "cap": "**Mr Goh:** **y = 20**! Unknown on bottom → swap and divide: **y = 10 ÷ 0.5 = 20** — longer than **10 ✓**!",
      "who": "mr_goh"
     },
     {
      "id": "q5",
-     "start": 775.072,
-     "end": 782.795,
+     "start": 775.008,
+     "end": 782.731,
      "cap": "**Zoe:** Question 5 (Extension): What acute angle **θ** satisfies **θ = sin⁻¹(0.5)**?",
      "who": "zoe"
     },
     {
      "id": "a5",
-     "start": 787.095,
-     "end": 794.945,
+     "start": 787.031,
+     "end": 794.881,
      "cap": "**Trig:** **30°**! **sin⁻¹** undoes **sin 30° = 0.5** to recover **30°** — NEVER **1 ÷ sin(0.5)**!",
      "who": "trig"
     },
     {
      "id": "outro",
-     "start": 795.245,
-     "end": 800.195,
+     "start": 795.181,
+     "end": 800.131,
      "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
      "who": "mr_goh"
     },
     {
      "id": "sting1",
-     "start": 800.495,
-     "end": 807.513,
+     "start": 800.431,
+     "end": 807.449,
      "cap": "**Zoe:** Wait, Trig — if I spin my exam paper upside down to find the hypotenuse, will Mr Goh think I'm lost?",
      "who": "zoe"
     },
     {
      "id": "sting2",
-     "start": 807.813,
-     "end": 813.787,
+     "start": 807.749,
+     "end": 813.723,
      "cap": "**Trig:** Never, Zoe — spinning the paper to spot the **90°** box is an official black-belt move in Room M5!",
      "who": "trig"
     }
    ]
   }
  ],
- "total": 814.987
+ "total": 814.923
 }

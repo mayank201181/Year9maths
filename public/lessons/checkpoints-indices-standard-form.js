@@ -39,7 +39,7 @@
         ["zero index", "Any non-zero base raised to the power of 0 equals 1."],
         ["bracket scope", "5x⁰ equals 5 because only x gets power 0, whereas (5x)⁰ equals 1."],
         ["reciprocal", "One divided by a number, obtained by flipping a fraction upside down."],
-        ["negative index", "Turns a base into the reciprocal of its positive power, never negative."],
+        ["negative index", "Gives the reciprocal of the positive power; it never changes the sign."],
         ["fraction base flip", "Flip the fraction inside brackets first, then apply the positive power."]
       ],
       qs: [

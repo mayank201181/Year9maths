@@ -17,9 +17,9 @@ scene('combined', S => {
   // 1. SHOWPIECE 1: Animated inside-out Venn (Class 30: Music 18, Art 15, Both 7)
   const vDisc = G(d.fg);
   E('rect', { x: -355, y: -200, width: 710, height: 400, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: YM9.gold, 'stroke-width': 4 }, vDisc);
-  T(vDisc, 0, -158, 'INSIDE-OUT VENN:  MUSIC (18) & ART (15)  IN ξ = 30', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(vDisc, 0, -158, 'INSIDE-OUT VENN:  MUSIC (18) & ART (15)  WITH n(ξ) = 30', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -322, y: -124, width: 356, height: 244, rx: 14, fill: 'rgba(30,41,59,0.9)', stroke: '#64748B', 'stroke-width': 2.5 }, vDisc);
-  T(vDisc, -304, 104, 'ξ = 30', { size: 19, weight: 800, fill: '#94A3B8' });
+  T(vDisc, -304, 104, 'n(ξ) = 30', { size: 19, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -196, cy: 6, r: 84, fill: 'rgba(56,189,248,0.22)', stroke: YM9.sky, 'stroke-width': 3.5 }, vDisc);
   E('circle', { cx: -92, cy: 6, r: 84, fill: 'rgba(86,214,155,0.22)', stroke: YM9.good, 'stroke-width': 3.5 }, vDisc);
   T(vDisc, -220, -92, 'Music (18)', { size: 19, weight: 800, anchor: 'middle', fill: YM9.sky });
@@ -184,10 +184,10 @@ scene('combined', S => {
     T(g, sd.cx, 84, sd.sub, { size: 16, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
     return g;
   });
-  T(vRule, 0, 152, 'Inclusion–Exclusion:  |A ∪ B| = |A| + |B| − |A ∩ B|', { size: 21, weight: 800, anchor: 'middle', fill: YM9.sky });
+  T(vRule, 0, 152, 'Inclusion–Exclusion:  n(A ∪ B) = n(A) + n(B) − n(A ∩ B)', { size: 21, weight: 800, anchor: 'middle', fill: YM9.sky });
 
   // 7. Worked Venn example: Maths (18) & Physics (15), 7 both
-  const vEx = ym9Steps(d.fg, 'WORKED VENN:  MATHS (18), PHYSICS (15), ξ = 30', [
+  const vEx = ym9Steps(d.fg, 'WORKED VENN:  MATHS (18), PHYSICS (15), n(ξ) = 30', [
     ['1. OVERLAP', 'Put **7** in **M ∩ P** (both) FIRST!'],
     ['2. ONLY', 'M only: 18−7 = **11** · P only: 15−7 = **8**'],
     ['3. NEITHER', 'Circles: 11+7+8 = **26** → outside = **4**'],

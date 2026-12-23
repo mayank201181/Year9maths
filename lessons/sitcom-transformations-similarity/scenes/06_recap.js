@@ -33,7 +33,7 @@ scene('recap', S => {
   // 6 Exam Traps
   const traps = [
     { id: 't1', who: 'slope', mood: 'shock',
-      text: '**TRAP 1 · SINGLE TRANSFORMATION & VECTORS**\n✗  Naming TWO moves (“rotate then translate”) → **0 marks!**\n✗  Writing “move 4 right and 2 down” without vector notation\n✓  Write **Translation by column vector (4, −2)**!' },
+      text: '**TRAP 1 · SINGLE TRANSFORMATION & VECTORS**\n✗  Naming TWO moves (“rotate then translate”) → **0 marks!**\n✗  Writing “move 4 right and 2 down” without vector notation\n✓  Write **Translation by column vector: 4 above −2**!' },
     { id: 't2', who: 'trig', mood: 'annoyed',
       text: '**TRAP 2 · SIDEWAYS x = 3 & DIAGONAL y = x**\n✗  Drawing x = 3 horizontally, or keeping y fixed in y = x\n✓  **x = 3** is **VERTICAL** through (3, 0); **y = 3** is horizontal\n✓  Diagonal **y = x** SWAPS coordinates: **(x, y) → (y, x)**!' },
     { id: 't3', who: 'quad', mood: 'annoyed',

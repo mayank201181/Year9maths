@@ -189,7 +189,7 @@ CHAPTERS = [
         "short": "Error intervals",
         "lines": [
             {"id": "disc", "who": "mr_goh",
-             "cap": "**Mr Goh:** A pencil measures **14 cm** to the nearest cm. **13.5 cm** rounds up to **14** (**lower bound**); **14.4999…** rounds down, while **14.5** jumps to **15** → **13.5 ≤ x < 14.5**!",
+             "cap": "**Mr Goh:** A pencil measures **14 cm** to the nearest cm. **13.5 cm** rounds up to **14** (**lower bound**); **14.499** rounds down, while **14.5** jumps to **15** → **13.5 ≤ x < 14.5**!",
              "say": "A pencil measures fourteen centimetres to the nearest centimetre. Thirteen point five rounds up to fourteen; fourteen point four nine nine rounds down, while fourteen point five jumps to fifteen. That gives thirteen point five less than or equal to X, strictly under fourteen point five!"},
             {"id": "why", "who": "slope",
              "cap": "**Slope:** NEVER write **14.49** as the upper bound — **14.499** is larger and STILL rounds to **14**! Filled dot (**≤**) includes **13.5**; open dot (**<**) excludes **14.5**!",

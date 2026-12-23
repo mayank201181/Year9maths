@@ -88,17 +88,17 @@ scene('backbear', S => {
   northLine(chG, -275, 42, 100, 20);
   // Right explanation card
   E('rect', { x: 18, y: -102, width: 312, height: 244, rx: 14, fill: 'rgba(30,41,59,0.92)', stroke: YM9.gold, 'stroke-width': 2.5 }, chG);
-  T(chG, 174, -64, 'Runway numbers = bearing ÷ 10!', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(chG, 174, -64, 'Runway number ≈ bearing ÷ 10!', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: 36, y: -38, width: 276, height: 68, rx: 10, fill: 'rgba(86,214,155,0.16)', stroke: YM9.good, 'stroke-width': 2 }, chG);
   T(chG, 174, -8, 'Runway 02  →  020°', { size: 22, weight: 800, anchor: 'middle', fill: YM9.good });
-  T(chG, 174, 18, 'Takeoff heading North-East', { size: 16, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(chG, 174, 18, 'Takeoff: a little east of North', { size: 16, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   const ch20 = G(chG);
   E('rect', { x: 36, y: 46, width: 276, height: 76, rx: 10, fill: 'rgba(56,189,248,0.16)', stroke: YM9.sky, 'stroke-width': 2 }, ch20);
   T(ch20, 174, 76, 'Runway 20  →  200°', { size: 22, weight: 800, anchor: 'middle', fill: YM9.sky });
-  T(ch20, 174, 106, 'Exact back bearing: 020° + 180°!', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
+  T(ch20, 174, 106, 'Back bearing: 020° + 180°', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // 4. Worked reflex back bearing steps (254 -> 074)
-  const w1St = ym9Steps(d.fg, 'BACK BEARING OF Q FROM P = 254°  (FIND P FROM Q)', [
+  const w1St = ym9Steps(d.fg, 'BEARING OF Q FROM P = 254°  (FIND P FROM Q)', [
     ['1. CHECK', '254° ≥ 180°  →  **subtract 180°**'],
     ['2. SUBTRACT', '254° − 180°  =  **74°**'],
     ['3. 3 DIGITS', 'Pad leading zero  ⇒  **074°**'],

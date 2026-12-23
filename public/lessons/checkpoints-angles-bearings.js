@@ -22,7 +22,7 @@
         ],
         [
           "Back bearing",
-          "The reverse direction between two points, staying strictly between 000° and 359°."
+          "The reverse direction between two points, always written from 000° up to 359°."
         ]
       ],
       "qs": [
@@ -116,7 +116,7 @@
         ],
         [
           "Reflex angle",
-          "An angle larger than 180°, such as 360° minus interior, NOT the exterior angle."
+          "An angle between 180° and 360°, such as 360° minus interior, NOT the exterior angle."
         ],
         [
           "Diagonal",
@@ -210,7 +210,7 @@
         ],
         [
           "Reflex bearing",
-          "A bearing over 180°, measured past South or anticlockwise from North."
+          "A bearing over 180°. To draw it, measure 360° minus it anticlockwise from North."
         ],
         [
           "Map scale",

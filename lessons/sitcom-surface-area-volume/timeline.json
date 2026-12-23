@@ -323,7 +323,7 @@
      "id": "disc",
      "start": 493.784,
      "end": 512.429,
-     "cap": "**Mr Goh:** A pencil measures **14 cm** to the nearest cm. **13.5 cm** rounds up to **14** (**lower bound**); **14.4999…** rounds down, while **14.5** jumps to **15** → **13.5 ≤ x < 14.5**!",
+     "cap": "**Mr Goh:** A pencil measures **14 cm** to the nearest cm. **13.5 cm** rounds up to **14** (**lower bound**); **14.499** rounds down, while **14.5** jumps to **15** → **13.5 ≤ x < 14.5**!",
      "who": "mr_goh"
     },
     {

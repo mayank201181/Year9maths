@@ -13,7 +13,7 @@ scene('cold', S => {
 
   // Establishing shot: 4 whiteboard emergencies + location chip
   const cFile = ym9Card(d.fg,
-    '**WHITEBOARD EMERGENCIES:**\n1.  (x − 5)² = x² − 25   ✗\n2.  Pool border: L + 1 instead of L + 2   ✗\n3.  Calculator: −3² = −9   (no brackets!)   ✗\n4.  y = 4t + mt − 7   (t on BOTH sides!)   ✗',
+    '**WHITEBOARD EMERGENCIES:**\n1.  (x − 5)² = x² − 25   ✗\n2.  Pool border: L + 1 instead of L + 2   ✗\n3.  (−3)² typed as −3²   (no brackets!)   ✗\n4.  t = (y + 7 − mt)/4   (t on BOTH sides!)   ✗',
     { w: 640, size: 25, stroke: YM9.bad, tab: 'CASE FILE · M5', tabCol: '#DC2626', boldFill: '#FFE45C' });
   const loc = chip(d.fg, 'Room M5 · Year 9 Maths Studio · Singapore', { size: 24, fill: 'rgba(13,21,40,0.94)', stroke: YM9.sky, sw: 3, color: '#FFFFFF' });
 

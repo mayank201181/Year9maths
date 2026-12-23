@@ -179,7 +179,7 @@ scene('reftrans', S => {
     ['1. MATCH', 'Top vertex **A(−2, 3)**  →  matching **B(4, −1)**'],
     ['2. FORMULA', 'Subtract **Image − Object** = (x′ − x,  y′ − y)'],
     ['3. SHIFT x, y', 'dx = 4 − (−2) = **+6**   ·   dy = −1 − 3 = **−4**'],
-    ['4. VECTOR', 'Translation by column vector **(6, −4)**  ✓'],
+    ['4. VECTOR', 'Translation by column vector: **6 above −4**  ✓'],
   ], { w: 720, stroke: YM9.sky });
 
   // 8. Track ONE vertex + inverse (-6, 4) + R-L / T-V badges

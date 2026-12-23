@@ -168,8 +168,8 @@ CHAPTERS = [
              "cap": "**Zoe:** Angle **38°**, adjacent **A = 14 cm**, unknown opposite **O = x**. Tick the two sides involved — **O** and **A**, no hypotenuse! That picks **TOA**: **tan 38° = x / 14**!",
              "say": "Angle thirty eight degrees, adjacent eh fourteen centimetres, unknown opposite X. Tick the two sides involved, O and eh, no hypotenuse! That picks toa: tan thirty eight degrees equals X over fourteen!"},
             {"id": "world", "who": "mr_goh",
-             "cap": "**Mr Goh:** Real-world trig: architects cut roof rafters with **tan θ**, airliners fly a **3°** glide slope with **sin 3°** and **tan 3°**, and Mount Everest was measured in **1852** with **theodolites** without climbing it!",
-             "say": "Real-world trig: architects cut roof rafters with tan theta, airliners fly a three degree glide slope with sine three and tan three, and Mount Everest was measured in eighteen fifty two using angle instruments called theodolites, without climbing it!"},
+             "cap": "**Mr Goh:** Real-world trig: architects cut roof rafters with **tan θ**, airliners fly a **3°** glide slope with **sin 3°** and **tan 3°**, and Mount Everest's height was worked out in **1852** from **theodolite** angles, without climbing it!",
+             "say": "Real-world trig: architects cut roof rafters with tan theta, airliners fly a three degree glide slope with sine three and tan three, and Mount Everest's height was worked out in eighteen fifty two from angles measured with theodolites, without climbing it!"},
         ],
     },
 

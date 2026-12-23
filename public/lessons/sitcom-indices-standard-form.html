@@ -2408,7 +2408,7 @@ scene('recap', S => {
   T(hooksG, 0, -148, 'THREE MEMORY HOOKS', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const hData = [
     ['1.  MAD – SPM', 'Multiply Add · Divide Subtract · Power Multiply', YM9.sky],
-    ['2.  NEGATIVE POWER FLIPS, NEVER MINUS', 'a⁻ⁿ = 1/aⁿ  (reciprocal, never a negative answer!)', '#F06A8A'],
+    ['2.  NEGATIVE POWER FLIPS, NEVER MINUS', 'a⁻ⁿ = 1/aⁿ  (one over it: 2⁻³ = 1/8, not −8!)', '#F06A8A'],
     ['3.  SEE-SAW BALANCE: FRONT DOWN → POWER UP', 'Front ÷10 ⇒ Power +1   ·   Front ×10 ⇒ Power −1', '#56D69B'],
   ];
   const hRows = hData.map(([h, sub, col], i) => {
@@ -2900,7 +2900,7 @@ scene('quiz', S => {
   /* ---------- lock screen controls, screen wake ---------- */
   function mediaMeta(i) {
     if (!('mediaSession' in navigator)) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 English Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 9 Maths Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
   }
   if ('mediaSession' in navigator) {
     const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* unsupported */ } };

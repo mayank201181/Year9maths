@@ -63,7 +63,7 @@ scene('prob', S => {
   const theorG = ym9Steps(d.fg, 'THEORETICAL PROBABILITY (EQUALLY LIKELY)', [
     ['FORMULA', '**P(A) = favourable ÷ total** outcomes'],
     ['COMPLEMENT', '**P(not A) = 1 − P(A)**  (happens or not)'],
-    ['SUM TO 1', 'All mutually exclusive outcomes sum to **1**'],
+    ['SUM TO 1', 'Mutually exclusive & **exhaustive** → sum to **1**'],
     ['SHORTCUT', 'Messy “not red”? Use **1 − P(Red)**!'],
   ], { w: 720, stroke: YM9.sky });
 

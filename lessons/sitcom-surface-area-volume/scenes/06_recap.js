@@ -41,7 +41,7 @@ scene('recap', S => {
     { id: 't4', who: 'zoe', mood: 'shock',
       text: '**TRAP 4 · SQUARED / CUBED UNITS & MIXED UNITS**\n✗  Converting m² by ×100 (or m³ by ×100), or mixing m & cm\n✓  **1 m² = 10,000 cm²** (100²)  ·  **1 m³ = 1,000,000 cm³** (100³)\n✓  Convert all lengths into the **SAME unit** first!' },
     { id: 't5', who: 'slope', mood: 'deadpan',
-      text: '**TRAP 5 · UPPER BOUND INEQUALITY & .49**\n✗  Writing ≤ 12.49 or ≤ 12.5 on an error interval\n✓  Always write **LB ≤ x < UB** (inclusive **≤**, strict **<**!)\n✓  Strict **< 12.5** includes 12.4999… while excluding 12.5!' },
+      text: '**TRAP 5 · UPPER BOUND INEQUALITY & .49**\n✗  Writing ≤ 12.49 or ≤ 12.5 on an error interval\n✓  Always write **LB ≤ x < UB** (inclusive **≤**, strict **<**!)\n✓  Strict **< 12.5** includes 12.499 while excluding 12.5!' },
     { id: 't6', who: 'mr_goh', mood: 'happy',
       text: '**TRAP 6 · TRUNCATION & EARLY ROUNDING**\n✗  Treating truncated 6.3 s like rounded 6.3 s (6.25 ✗)\n✓  Truncated 6.3 s to 1 d.p. = **6.3 ≤ t < 6.4**\n✓  Keep full calculator precision until the very **FINAL** line!' },
   ];

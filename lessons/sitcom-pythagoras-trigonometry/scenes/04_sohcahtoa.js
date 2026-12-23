@@ -176,7 +176,7 @@ scene('sohcahtoa', S => {
   const rws = [
     { x: -224, col: YM9.gold, title: 'ROOF PITCH', l1: 'Architects cut', l2: 'roof rafters with', l3: 'Pythagoras & tan θ' },
     { x: 0, col: YM9.sky, title: '3° GLIDE SLOPE', l1: 'Airliners descend', l2: 'to runways using', l3: 'sin 3° & tan 3°' },
-    { x: 224, col: YM9.good, title: 'EVEREST (1852)', l1: 'Measured from', l2: 'miles away via', l3: 'theodolites & trig!' },
+    { x: 224, col: YM9.good, title: 'EVEREST (1852)', l1: 'Worked out from', l2: 'miles away via', l3: 'theodolites & trig!' },
   ].map(r_ => {
     const g = G(rwG);
     E('rect', { x: r_.x - 102, y: -112, width: 204, height: 248, rx: 16, fill: 'rgba(30,41,59,0.94)', stroke: r_.col, 'stroke-width': 3 }, g);

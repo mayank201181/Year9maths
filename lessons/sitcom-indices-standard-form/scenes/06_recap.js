@@ -15,7 +15,7 @@ scene('recap', S => {
   T(hooksG, 0, -148, 'THREE MEMORY HOOKS', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const hData = [
     ['1.  MAD – SPM', 'Multiply Add · Divide Subtract · Power Multiply', YM9.sky],
-    ['2.  NEGATIVE POWER FLIPS, NEVER MINUS', 'a⁻ⁿ = 1/aⁿ  (reciprocal, never a negative answer!)', '#F06A8A'],
+    ['2.  NEGATIVE POWER FLIPS, NEVER MINUS', 'a⁻ⁿ = 1/aⁿ  (one over it: 2⁻³ = 1/8, not −8!)', '#F06A8A'],
     ['3.  SEE-SAW BALANCE: FRONT DOWN → POWER UP', 'Front ÷10 ⇒ Power +1   ·   Front ×10 ⇒ Power −1', '#56D69B'],
   ];
   const hRows = hData.map(([h, sub, col], i) => {

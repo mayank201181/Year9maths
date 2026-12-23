@@ -37,10 +37,10 @@ scene('cold', S => {
   // Mini bar chart for 0..40 min
   E('line', { x1: -290, y1: 36, x2: 295, y2: 36, stroke: '#94A3B8', 'stroke-width': 3 }, quadG);
   const bars = [
-    { x: -270, h: 36, lbl: '0–10', f: '4' },
-    { x: -170, h: 74, lbl: '10–20', f: '10' },
+    { x: -270, h: 28, lbl: '0–10', f: '4' },
+    { x: -170, h: 70, lbl: '10–20', f: '10' },
     { x: -70, h: 112, lbl: '20–30', f: '16' },
-    { x: 30, h: 74, lbl: '30–40', f: '10' },
+    { x: 30, h: 70, lbl: '30–40', f: '10' },
   ];
   const barEls = bars.map(b => {
     const g = G(quadG);
@@ -63,7 +63,7 @@ scene('cold', S => {
   E('rect', { x: -345, y: -175, width: 690, height: 350, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: YM9.rose, 'stroke-width': 4 }, slopeG);
   T(slopeG, 0, -132, 'VENN ALERT:  CLASS OF 30 STUDENTS', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -290, y: -98, width: 320, height: 204, rx: 14, fill: 'rgba(30,41,59,0.9)', stroke: '#64748B', 'stroke-width': 2.5 }, slopeG);
-  T(slopeG, -274, 92, 'ξ = 30', { size: 18, weight: 800, fill: '#94A3B8' });
+  T(slopeG, -282, 98, 'n(ξ) = 30', { size: 18, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -178, cy: 14, r: 72, fill: 'rgba(56,189,248,0.24)', stroke: YM9.sky, 'stroke-width': 3 }, slopeG);
   E('circle', { cx: -86, cy: 14, r: 72, fill: 'rgba(86,214,155,0.24)', stroke: YM9.good, 'stroke-width': 3 }, slopeG);
   T(slopeG, -206, -70, 'Music (18)', { size: 18, weight: 800, anchor: 'middle', fill: YM9.sky });

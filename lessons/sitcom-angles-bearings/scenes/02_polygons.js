@@ -147,15 +147,15 @@ scene('polygons', S => {
   E('rect', { x: -355, y: -195, width: 710, height: 390, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: YM9.gold, 'stroke-width': 4 }, irrG);
   T(irrG, 0, -152, 'IRREGULAR HEXAGON  (n = 6)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Custom irregular hexagon on left
-  const ihPts = [[-225, -82], [-88, -94], [-35, 8], [-82, 114], [-238, 102], [-294, -4]];
+  const ihPts = [[-231.8, -92.1], [-83.2, -68.6], [-26.8, 25.3], [-92, 92.8], [-229.6, 112.1], [-302.2, 12.2]];
   E('polygon', { points: ihPts.map(p => p.join(',')).join(' '), fill: 'rgba(245,183,49,0.16)', stroke: YM9.gold, 'stroke-width': 3.5 }, irrG);
   const ihLbls = [
-    [-210, -52, '115°', '#FFFFFF'],
-    [-108, -62, '130°', '#FFFFFF'],
-    [-70, 14, '105°', '#FFFFFF'],
-    [-108, 92, '142°', '#FFFFFF'],
-    [-218, 82, '118°', '#FFFFFF'],
-    [-256, 4, 'x° ?', YM9.good],
+    [-215, -47, '115°', '#FFFFFF'],
+    [-104, -30, '130°', '#FFFFFF'],
+    [-69, 28, '105°', '#FFFFFF'],
+    [-109, 66, '142°', '#FFFFFF'],
+    [-213, 80, '118°', '#FFFFFF'],
+    [-260, 18, 'x° ?', YM9.good],
   ];
   ihLbls.forEach(([x, y, txt, col]) => T(irrG, x, y, txt, { size: 20, weight: 800, anchor: 'middle', fill: col }));
   // Right formula panel

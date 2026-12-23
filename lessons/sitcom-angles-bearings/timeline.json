@@ -303,7 +303,7 @@
    "short": "Back bearings",
    "card": true,
    "start": 429.795,
-   "end": 537.911,
+   "end": 538.316,
    "lines": [
     {
      "id": "disc",
@@ -322,35 +322,35 @@
     {
      "id": "changi",
      "start": 462.765,
-     "end": 476.632,
-     "cap": "**Trig:** Spot it at Singapore's **Changi Airport**: Runway **02C / 20C**! Runway **02** faces **020°**, and the opposite landing direction uses its exact back bearing **200°** — Runway **20**!",
+     "end": 477.037,
+     "cap": "**Trig:** Spot it at Singapore's **Changi Airport**: Runway **02C / 20C**! Runway **02** runs roughly along **020°**, and the opposite landing direction is its back bearing, roughly **200°** — Runway **20**!",
      "who": "trig"
     },
     {
      "id": "work1",
-     "start": 476.932,
-     "end": 492.207,
+     "start": 477.337,
+     "end": 492.612,
      "cap": "**Quad:** Airport **Q** from **P** is **254°**. Find **P from Q**! Since **254° ≥ 180°**, subtract **180°**: **74°** → pad the zero: **074°**! Parallel-North check: **360° − 254° = 106°**, co-interior **74° ✓**!",
      "who": "quad"
     },
     {
      "id": "method",
-     "start": 492.507,
-     "end": 505.776,
+     "start": 492.912,
+     "end": 506.181,
      "cap": "**Mr Goh:** Multi-leg method: draw **North at EVERY vertex**, transfer angles by **co-interior** or **alternate** rules, use **360°** around a point or **180°** in a triangle — and spot **isosceles** **AB = BC**!",
      "who": "mr_goh"
     },
     {
      "id": "yacht1",
-     "start": 506.076,
-     "end": 520.433,
+     "start": 506.481,
+     "end": 520.838,
      "cap": "**Zoe:** A yacht sails **A → B** on **065°**, then **B → C** on **140°**. At **B**, co-interior left of North is **180° − 65° = 115°**, and bearing to **C** on the right is **140°**.",
      "who": "zoe"
     },
     {
      "id": "yacht2",
-     "start": 520.733,
-     "end": 537.011,
+     "start": 521.138,
+     "end": 537.416,
      "cap": "**Slope:** Angles around **B** sum to **360°**: **∠ABC = 360° − 115° − 140° = 105°**! Back-bearing check: **A from B** is **245°**, and **245° − 140° = 105° ✓**!",
      "who": "slope"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 537.911,
-   "end": 619.191,
+   "start": 538.316,
+   "end": 619.596,
    "lines": [
     {
      "id": "intro",
-     "start": 539.711,
-     "end": 545.769,
+     "start": 540.116,
+     "end": 546.174,
      "cap": "**Mr Goh:** Before the bell — lock in three memory hooks and six Year 9 angle-and-bearing exam traps!",
      "who": "mr_goh"
     },
     {
      "id": "hooks",
-     "start": 546.069,
-     "end": 559.211,
+     "start": 546.474,
+     "end": 559.616,
      "cap": "**Zoe:** **F, Z, C** privately — write **Corresponding, Alternate, Co-interior**! **Exit via Exterior** (**360° ÷ Ext = n**)! And **N – C – 3**: **North, Clockwise, 3 digits**!",
      "who": "zoe"
     },
     {
      "id": "t1",
-     "start": 559.511,
-     "end": 568.151,
+     "start": 559.916,
+     "end": 568.556,
      "cap": "**Slope:** Trap 1: writing **Z-angle**, **F-angle**, or **C-angle** earns **0 marks** — and NEVER use parallel rules without matching **parallel arrows** or wording!",
      "who": "slope"
     },
     {
      "id": "t2",
-     "start": 568.451,
-     "end": 577.304,
+     "start": 568.856,
+     "end": 577.709,
      "cap": "**Trig:** Trap 2: calling **co-interior angles** equal! They **sum to 180°** (equal only at **90° + 90°**). Always write your exact geometric reason!",
      "who": "trig"
     },
     {
      "id": "t3",
-     "start": 577.604,
-     "end": 589.572,
+     "start": 578.009,
+     "end": 589.977,
      "cap": "**Quad:** Trap 3: using **n × 180°** instead of **(n − 2) × 180°**, calling reflex **360° − I** the exterior, or dividing **360°** by the **interior** angle!",
      "who": "quad"
     },
     {
      "id": "t4",
-     "start": 589.872,
-     "end": 600.453,
+     "start": 590.277,
+     "end": 600.858,
      "cap": "**Zoe:** Trap 4: forgetting the leading zero under **100°** (**65°** instead of **065°**), or turning **anticlockwise** (**050°** instead of **310°**)!",
      "who": "zoe"
     },
     {
      "id": "t5",
-     "start": 600.753,
-     "end": 606.812,
+     "start": 601.158,
+     "end": 607.217,
      "cap": "**Slope:** Trap 5: swapping 'bearing of **A from B**' with '**B from A**'! Always circle **FROM** and draw your North arrow there first!",
      "who": "slope"
     },
     {
      "id": "t6",
-     "start": 607.112,
-     "end": 618.291,
+     "start": 607.517,
+     "end": 618.696,
      "cap": "**Mr Goh:** Trap 6: adding **180°** past **360°** (**240° + 180° = 420°**)! When **≥ 180°**, **subtract 180°** (**060°**) and keep three digits!",
      "who": "mr_goh"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 619.191,
-   "end": 753.205,
+   "start": 619.596,
+   "end": 753.61,
    "lines": [
     {
      "id": "intro",
-     "start": 620.991,
-     "end": 626.111,
+     "start": 621.396,
+     "end": 626.516,
      "cap": "**Zoe:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "zoe"
     },
     {
      "id": "q1",
-     "start": 626.411,
-     "end": 634.411,
+     "start": 626.816,
+     "end": 634.816,
      "cap": "**Slope:** Question 1: Two **alternate** angles on parallel lines measure **(4x − 10)°** and **(2x + 36)°**. Find **x**.",
      "who": "slope"
     },
     {
      "id": "a1",
-     "start": 638.711,
-     "end": 647.927,
+     "start": 639.116,
+     "end": 648.332,
      "cap": "**Slope:** **x = 23**! Equal alternate angles: **4x − 10 = 2x + 36** → **2x = 46** → **x = 23** (both **82°**).",
      "who": "slope"
     },
     {
      "id": "q2",
-     "start": 648.227,
-     "end": 653.624,
+     "start": 648.632,
+     "end": 654.029,
      "cap": "**Quad:** Question 2: Find the **interior angle sum** of a **12-sided** polygon (dodecagon).",
      "who": "quad"
     },
     {
      "id": "a2",
-     "start": 657.924,
-     "end": 664.388,
+     "start": 658.329,
+     "end": 664.793,
      "cap": "**Quad:** **1800°**! **(12 − 2) × 180° = 10 × 180° = 1800°**.",
      "who": "quad"
     },
     {
      "id": "q3",
-     "start": 664.688,
-     "end": 672.112,
+     "start": 665.093,
+     "end": 672.517,
      "cap": "**Mr Goh:** Question 3: Each interior angle of a **regular** polygon is **140°**. How many sides does it have?",
      "who": "mr_goh"
     },
     {
      "id": "a3",
-     "start": 676.412,
-     "end": 686.225,
+     "start": 676.817,
+     "end": 686.63,
      "cap": "**Mr Goh:** **9 sides** (regular nonagon)! Exterior **= 180° − 140° = 40°**, so **n = 360° ÷ 40° = 9**.",
      "who": "mr_goh"
     },
     {
      "id": "q4",
-     "start": 686.525,
-     "end": 693.267,
+     "start": 686.93,
+     "end": 693.672,
      "cap": "**Trig:** Question 4: Ship **S** is **25°** east of South from Port **P**. Write the bearing of **S from P**.",
      "who": "trig"
     },
     {
      "id": "a4",
-     "start": 697.567,
-     "end": 706.164,
+     "start": 697.972,
+     "end": 706.569,
      "cap": "**Trig:** **155°**! South is **180°**; **25°** back toward East gives **180° − 25° = 155°**.",
      "who": "trig"
     },
     {
      "id": "q5",
-     "start": 706.464,
-     "end": 713.867,
+     "start": 706.869,
+     "end": 714.272,
      "cap": "**Mr Goh:** Question 5: The bearing of Tower **B** from Tower **A** is **218°**. Find the bearing of **A from B**.",
      "who": "mr_goh"
     },
     {
      "id": "a5",
-     "start": 718.167,
-     "end": 726.572,
+     "start": 718.572,
+     "end": 726.977,
      "cap": "**Zoe:** **038°**! Since **218° ≥ 180°**, **218° − 180° = 38°** → pad the zero: **038°**!",
      "who": "zoe"
     },
     {
      "id": "outro",
-     "start": 726.872,
-     "end": 731.821,
+     "start": 727.277,
+     "end": 732.226,
      "cap": "**Mr Goh:** Brilliant work! Head to **Practise** for the Quick check and skill drills to lock it in.",
      "who": "mr_goh"
     },
     {
      "id": "sting1",
-     "start": 732.121,
-     "end": 742.596,
+     "start": 732.526,
+     "end": 743.001,
      "cap": "**Zoe:** Wait, Mr Goh — if Changi's Runway **02** is **020°** and Runway **20** is **200°**, can I book Runway **42** for my **420°** bearing?",
      "who": "zoe"
     },
     {
      "id": "sting2",
-     "start": 742.896,
-     "end": 752.005,
+     "start": 743.301,
+     "end": 752.41,
      "cap": "**Mr Goh:** Only if you plan to spin a **360°** loop on the tarmac, Zoe — stick to **000°–359°**, and pack your leading zero!",
      "who": "mr_goh"
     }
    ]
   }
  ],
- "total": 753.205
+ "total": 753.61
 }

@@ -14,7 +14,7 @@
         ],
         [
           "Counter-example",
-          "A chosen number showing two algebraic expressions are not equal."
+          "One example that proves a statement false, such as x = 10 here."
         ],
         [
           "Uniform border",
@@ -35,7 +35,7 @@
             "Left is 5, right is 75"
           ],
           "a": 2,
-          "e": "At x = 10, (10 − 5)² = 5² = 25 whereas 10² − 25 = 75, proving the −10x middle term is missing."
+          "e": "At x = 10, (10 − 5)² = 5² = 25 whereas 10² − 25 = 75, so they are not equal: the correct expansion is x² − 10x + 25."
         },
         {
           "q": "Why was Zoe's outer pool dimension wrong when she added 1 m only once for a uniform 1 m tiled path?",
