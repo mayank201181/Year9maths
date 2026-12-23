@@ -212,12 +212,10 @@ function roundedTooFar(typed: number, target: number): boolean {
 }
 
 function checkNumber(spec: Extract<AnswerSpec, { type: "number" }>, input: string): CheckResult {
-  // "pH 13", "minus 1", "plus 7" and charges written "2+" or "1−" are the same numbers in other words.
+  // "minus 1" and "plus 7" are the same numbers in words.
   const said = input
-    .replace(/^\s*pH\s*(?:=|is|of)?\s*(?=[\d.])/i, "")
     .replace(/^\s*(?:minus|negative)\s+(?=[\d.])/i, "-")
-    .replace(/^\s*(?:plus|positive)\s+(?=[\d.])/i, "")
-    .replace(/^\s*(\d+)\s*([+\-−–])\s*$/, (_m, n: string, sign: string) => (sign === "+" ? n : `-${n}`));
+    .replace(/^\s*(?:plus|positive)\s+(?=[\d.])/i, "");
   if (said !== input) return checkNumber(spec, said);
   // "±0.3" for an uncertainty of 0.3, "16% decrease" for 16: the right number with something added.
   const twoToOne = input.match(/^\s*(\d+(?:\.\d+)?)\s*:\s*1\s*$/); // "2 : 1" for a ratio of 2
